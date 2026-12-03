@@ -16,7 +16,8 @@
 - **2 CTL-Leiste:** Alle sechs Baummäntel stehen in einer Leiste, 210/400 in einer eigenen. „mit Ring“ ist aus der
   Auswahl. 4 × 200 Klicks in fünf Sprachen ohne Fehler, 232 von 232 Seiten live gleich der Vorschau.
 - **Für die Asset-Instanz** ES geprüft: kein „Multicolor彩在线“ mehr. Dabei gefunden: `familie` an drei OLG-Produkten
-  auf ES maschinell als „Tribunal Superior de Justicia“ übersetzt, gemeldet.
+  auf ES maschinell als „Tribunal Superior de Justicia“ übersetzt, gemeldet. Die Asset-Instanz fand dazu vier auf FR
+  (RGB, RPM), die Korrektur wartet auf dich (Offen 4).
 - **Neues Vorschau-Theme:** #200356659533 „zz-vorschau Teil T Variantenwechsel (kann weg)“.
 
 ## Ablauf
@@ -302,10 +303,16 @@ R und S stehen weiter, darüber entscheidest du.
 2. **Bauweise pec-150g/pvc-150g:** „Teile, die einrasten“ ist nicht belegt (Abschnitt 4). So lassen oder bei Tyler
    nachfragen?
 3. **Vorschau-Theme #200356659533** löschen.
+4. **`heipard.familie` in den Übersetzungen** (Nachtrag 04:55): Die Asset-Instanz hat danach alle 119 Felder in
+   EN/ES/FR/IT gegen DE geprüft, nur lesend. 7 weichen ab: ES „Tribunal Superior de Justicia“ an hp-olg-200m, -200w,
+   -800; FR „RVB“ an hp-rgb-200a, -300a, -500a; FR „Tr/min“ an hp-rpm-200.
+   - An der Storefront fehlen dadurch auf ES die Leisten der drei OLG und an den übrigen OLG die Karte „80 m“.
+   - Auf FR fehlt die Leiste an allen drei RGB, DE zeigt dort 20 m, 33 m gesamt, 50 m.
+   - hp-rpm-200 ist nicht betroffen, seine Leiste kommt aus den Varianten.
+   - familie liegt außerhalb von Auftrag 40, deshalb wartet die Asset-Instanz auf dein Wort: Sollen alle sieben auf den
+     DE-Code gesetzt werden? Danach prüfe ich ES und FR nach.
 
 ## Hinweise
 
-- `familie` OLG auf ES (Abschnitt 2) liegt bei der Asset-Instanz. Nach ihrer Korrektur prüfe ich die OLG-Leisten auf
-  ES nach.
 - Die Asset-Instanz meldet: An hp-ol-s11-50 sind die Beschreibungen ES/FR/IT veraltet (`outdated: true`). Das ist
   Text, also Sache für Daniel. Die Seite zeigt dort bis zur Erneuerung die alte Übersetzung (D4).
