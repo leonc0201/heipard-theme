@@ -47,3 +47,17 @@ hp-vam-400l-eu-1 genommen, das Metaobjekt bleibt unverändert bestehen (DE wie o
 Daniels Liste.
 
 **Rückweg ohne Tyler** (falls Leon es anders entscheidet): `heipard.fragen` auf den Wert „vorher“ setzen.
+
+## Seite „Hilfe & Kontakt“: Fragen an Shenzhen (Teil U, Nachtrag 2, Abschnitt 5.3)
+
+Der Bereich „Schnelle Hilfe“ ist vor dem Launch leer geblieben: Kein Satz aus den Pflege-Texten und Fragen stimmt für
+jedes Produkt (Begründung je Kandidat in `docs/data/hilfe-entwurf.md`). Damit die Seite Hilfe bieten kann, die zum
+Produkt passt, braucht es aus Shenzhen:
+
+| Frage | Wofür | Form |
+|---|---|---|
+| Die häufigsten Kundenfragen je Familie (z. B. OLG, ISL, CTL, Solar, Batterie) | Einträge „Schnelle Hilfe“ und Fragen an den Produkten | Liste je Familie, Frage und belegte Antwort |
+| Die häufigsten Rücksendegründe je Familie | Hilfe zu typischen Problemen (Aufbau, Timer, Fernbedienung, Solar lädt nicht) | Liste je Familie mit Anteil |
+| Bedienungsanleitungen als PDF | Verlinkung auf der Produktseite und auf der Hilfe-Seite | eine PDF je Produkt oder Familie, mit Artikelnummer im Namen |
+
+Erst mit diesen Angaben werden Einträge geschrieben (DE und EN, Quelle je Satz), vorher nichts.
