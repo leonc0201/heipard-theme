@@ -1,69 +1,69 @@
-﻿alt;neu;grund;quelle;status_alt;titel_alt;redirect_id
-/produkt/3-in-1-camping-lichterkette-hp-cl-1/;/products/hp-cl-1-eu;Produkt, Artikelnummer HP-CL-1;Sitemap;200;3-in-1 Camping Lichterkette HP-CL-1 - HeiPard;
-/produkt/4-in-1-camping-lichterkette-hp-cl-2/;/products/hp-cl-2-eu;Produkt, Artikelnummer HP-CL-2;Sitemap;200;4-in-1 Camping Lichterkette HP-CL-2 - HeiPard;
-/produkt/garten-lichterkette-hp-ol-25-30-50/;/products/hp-ol-30;"Produkt, Sammelseite HP-OL-25/30/50; 30 und 50 sind eine Familie (G40) mit Serienleiste, 25 hat eine eigene Seite (hp-ol-25)";Sitemap;200;Garten-Lichterkette HP-OL-25/-30/-50 - HeiPard;
-/produkt/led-eiszapfen-lichterkette-hp-isl-108-264-486-648/;/products/hp-isl-264;"Produkt, Sammelseite HP-ISL-108/264/486/648; HP-ISL-108 gibt es nicht mehr, erste vorhandene Artikelnummer HP-ISL-264";Sitemap;200;LED-Eiszapfen-Lichterkette HP-ISL-108/-264/-486/-648 - HeiPard;
-/produkt/led-lichterkette-hp-olg-200-400-600/;/products/hp-olg-200;"Produkt, Sammelseite HP-OLG-200/400/600; erste Artikelnummer HP-OLG-200 (400 und 600 gibt es im neuen Shop nicht)";Sitemap;200;LED-Lichterkette HP-OLG-200/-400/600 - HeiPard;
-/produkt/led-lichterkette-hp-olt-100-150-200-400-600-800/;/products/hp-olt-100;"Produkt, Sammelseite HP-OLT-100 bis 800; erste Artikelnummer, die Serienleiste dort führt zu den übrigen Längen";Sitemap;200;LED-Lichterkette HP-OLT-100/-150/-200/-400/-600/-800 - HeiPard;
-/produkt/weihnachts-led-lichterkette-hp-ctl-180-240-300-360/;/products/hp-ctl-180;"Produkt, Sammelseite HP-CTL-180/240/300/360; neu je Größe eine Seite, erste Artikelnummer, die Serienleiste dort führt zu 240, 300 und 360";Sitemap;200;Weihnachts-LED-Lichterkette HP-CTL-180/-240/-300/-360 - HeiPard;
-/produkt/klimaanlage-ot-ac-9000H/;;keine Weiterleitung: toter Link auf der alten Seite, schon heute 404, kein HeiPard-Produkt;verlinkt;404;;
-/led-leuchtmittel/25-led-leuchtmittel/;/products/hp-ol-25;Variantenfilter 25 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-25;Sitemap;200;25 LED-Leuchtmittel Archive - HeiPard;
-/led-leuchtmittel/30-led-leuchtmittel/;/products/hp-ol-30;Variantenfilter 30 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-30;Sitemap;200;30 LED-Leuchtmittel Archive - HeiPard;
-/led-leuchtmittel/50-led-leuchtmittel/;/products/hp-ol-50;Variantenfilter 50 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-50;Sitemap;200;50 LED-Leuchtmittel Archive - HeiPard;
-/produkt-kategorie/lichterketten/;/collections/lichterketten;Kategorie Lichterketten;Sitemap;200;Lichterketten von HeiPard;
-/produkt-kategorie/lichterketten/dekorative-lichterketten/;/collections/lichterketten;Kategorie ohne Gegenstück, Oberkategorie Lichterketten;Sitemap;200;Dekorative Lichterketten Archive - HeiPard;
-/produkt-kategorie/lichterketten/dekorative-lichterketten/klassische-lichterketten/;/collections/led-string-lights;Kategorie klassische Lichterketten (HP-OL, HP-OLG, HP-OLT);Sitemap;200;Klassische Lichterketten Archive - HeiPard;
-/produkt-kategorie/lichterketten/outdoor/;/collections/led-string-lights;"Kategorie ohne Gegenstück (Kollektion outdoor ist leer); ihre Produkte HP-CL und HP-OL stehen unter LED String Lights";Sitemap;200;Outdoor - HeiPard;
-/produkt-kategorie/lichterketten/outdoor/campinglichter/;/collections/led-string-lights;"Kategorie ohne Gegenstück (Kollektion camping ist leer); HP-CL-1/-2 stehen unter LED String Lights, wie im Menüpunkt Camping & Unterwegs";Sitemap;200;Campinglichter Archive - HeiPard;
-/produkt-kategorie/lichterketten/outdoor/gartenlichter/;/collections/solar-garten;Kategorie Gartenlichter, Kollektion Solar & Garten;Sitemap;200;Gartenlichter Archive - HeiPard;
-/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/;/collections/weihnachten;Kategorie saisonale und festliche Beleuchtung, Kollektion Weihnachten;Sitemap;200;Saisonale & Festliche Beleuchtung Archive - HeiPard;
-/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/eiszapfenlichter/;/collections/icicle;Kategorie Eiszapfenlichter, Kollektion Icicle;Sitemap;200;Eiszapfenlichter Archive - HeiPard;
-/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/weihnachtslichter/;/collections/christmas-tree-lights;Kategorie Weihnachtslichter (HP-CTL), Kollektion Christmas Tree Lights wie im Menüpunkt Weihnachten;Sitemap;200;Weihnachtslichter Archive - HeiPard;
-/agb/;/policies/terms-of-service;Rechtstext AGB;Sitemap;200;AGB von HeiPard;
-/author/daniel/;/;Autorenseite, Startseite;verlinkt;200;Daniel, Autor bei HeiPard;
-/datenschutzerklaerung/;/policies/privacy-policy;Rechtstext Datenschutzerklärung;Sitemap;200;Datenschutzerklärung von HeiPard;
-/element_category/columns/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/element_category/elements/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/element_category/mega_menus/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/element_category/post_cards/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/element_category/sections/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/faq-items/;/pages/contact;FAQ-Übersicht, keine FAQ-Seite im neuen Shop, Seite Kontakt;Sitemap;200;FAQs Archiv - HeiPard;
-/faq-items/habe-ich-einen-bestimmten-ansprechpartner/;/pages/contact;FAQ Ansprechpartner, Seite Kontakt;Sitemap;200;Habe ich einen bestimmten Ansprechpartner? - HeiPard;
-/faq-items/haben-cl-produkte-eine-garantie/;/pages/contact;FAQ Gewährleistung, Seite Kontakt;Sitemap;200;Haben C&L Produkte eine Gewährleistungsfrist? - HeiPard;
-/faq-items/kann-ich-den-status-meiner-bestellung-verfolgen/;/pages/contact;FAQ Bestellstatus, Seite Kontakt;Sitemap;200;Kann ich den Status meiner Bestellung verfolgen? - HeiPard;
-/faq-items/kann-ich-sehen-ob-die-ware-verfuegbar-ist/;/;FAQ Verfügbarkeit, im Showroom ohne Gegenstück, Startseite;Sitemap;200;Kann ich sehen, ob die Ware verfügbar ist? - HeiPard;
-/faq-items/mit-welchen-transportunternehmen-arbeitet-die-cl-handels-gmbh-zusammen/;/policies/shipping-policy;FAQ Versanddienstleister, Rechtstext Versand;Sitemap;200;Mit welchen Transportunternehmen arbeitet die C&L Handels GmbH zusammen? - HeiPard;
-/faq-items/page/2/;/pages/contact;FAQ-Übersicht Seite 2, Seite Kontakt;verlinkt;200;FAQs Archiv - Seite 2 von 2 - HeiPard;
-/faq-items/was-zeichnet-produkte-von-cl-aus/;/collections/lichterketten;FAQ Produkte, Kollektion Lichterketten;Sitemap;200;Was zeichnet Produkte von C&L aus? - HeiPard;
-/faq-items/wer-kann-produkte-von-cl-kaufen/;/;FAQ Käufer, Startseite;Sitemap;200;Wer kann Produkte von C&L kaufen? - HeiPard;
-/faq-items/wie-kann-ich-bestellen/;/;FAQ Bestellen, im Showroom ohne Gegenstück, Startseite;Sitemap;200;Wie kann ich bestellen? - HeiPard;
-/faq-items/wie-lange-sind-die-durchschnittlichen-lieferzeiten/;/policies/shipping-policy;FAQ Lieferzeiten, Rechtstext Versand;Sitemap;200;Wie lange sind die durchschnittlichen Lieferzeiten? - HeiPard;
-/faq-items/wie-und-wann-kann-ich-die-cl-handels-gmbh-erreichen/;/pages/contact;FAQ Erreichbarkeit, Seite Kontakt;Sitemap;200;Wie und wann kann ich die C&L Handels GmbH erreichen? - HeiPard;
-/faq-items/wo-kann-ich-produkte-von-cl-kaufen/;/;FAQ Bezugsquellen, Startseite;Sitemap;200;Wo kann ich Produkte von C&L kaufen? - HeiPard;
-/faq_category/bestellungen/;/pages/contact;FAQ-Kategorie Bestellungen, Seite Kontakt;Sitemap;200;Bestellungen Archive - HeiPard;
-/faq_category/garantie/;/pages/contact;FAQ-Kategorie Gewährleistung, Seite Kontakt;Sitemap;200;Garantie Archive - HeiPard;
-/faq_category/kontakt/;/pages/contact;FAQ-Kategorie Kontakt, Seite Kontakt;Sitemap;200;Kontakt Archive - HeiPard;
-/faq_category/produkte/;/collections/lichterketten;FAQ-Kategorie Produkte, Kollektion Lichterketten;Sitemap;200;Produkte Archive - HeiPard;
-/faq_category/versand/;/policies/shipping-policy;FAQ-Kategorie Versand, Rechtstext Versand;Sitemap;200;Versand Archive - HeiPard;
-/fusion_tb_category/content/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/fusion_tb_category/footer/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/fusion_tb_category/header/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/fusion_tb_category/page_title_bar/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/impressum/;/policies/legal-notice;Rechtstext Impressum;verlinkt;200;Impressum von HeiPard;
-/kasse/;/cart;Kasse, im Showroom gibt es keine, Warenkorb zeigt den Showroom-Hinweis;Sitemap;200;Warenkorb von HeiPard;
-/kontaktformular/;/pages/contact;Kontaktformular, Seite Kontakt;Sitemap;200;Kontaktformular von HeiPard;
-/mein-konto/;/;Kundenkonto ohne Gegenstück im Showroom, Startseite;Sitemap;200;Mein Konto von HeiPard;
-/mein-konto/lost-password/;/;Kundenkonto ohne Gegenstück im Showroom, Startseite;verlinkt;200;Mein Konto von HeiPard;
-/rezepte-blog/;/;Blog war leer, Startseite;Sitemap;200;Rezepte-Blog von HeiPard;
-/services/;/pages/contact;Seite „Sie haben Fragen?“ (FAQ), keine FAQ-Seite im neuen Shop, Seite Kontakt;Sitemap;200;Services von HeiPard;
-/shop/;/collections/all;Shop-Übersicht, alle Produkte;Sitemap;200;Shop - HeiPard;
-/slide-page/mobileslider/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/slide-page/startseite/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/ueber-uns/;/;Über uns ohne eigene Seite, die Geschichte steht auf der Startseite;Sitemap;200;Über uns von HeiPard;
-/unsere-haendler/;/;Händlerliste ohne Gegenstück, Startseite;Sitemap;200;Unsere Händler von HeiPard;
-/warenkorb/;/cart;Warenkorb;Sitemap;200;Warenkorb von HeiPard;
-/widerrufsbutton/;/pages/vertrag-widerrufen;Online-Widerruf, Seite Vertrag widerrufen;verlinkt;200;Widerrufsbutton von HeiPard;
-/;;keine Weiterleitung: Startseite bleibt Startseite, keine Weiterleitung nötig;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;
-/agb;;keine Weiterleitung: gleiche Seite wie /agb/ ohne Schrägstrich, siehe Hinweis Schrägstrich;verlinkt;200;AGB von HeiPard;
-/datenschutzerklaerung;;keine Weiterleitung: gleiche Seite wie /datenschutzerklaerung/ ohne Schrägstrich, siehe Hinweis Schrägstrich;verlinkt;200;Datenschutzerklärung von HeiPard;
-/impressum;;keine Weiterleitung: gleiche Seite wie /impressum/ ohne Schrägstrich, siehe Hinweis Schrägstrich;verlinkt;200;Impressum von HeiPard;
+﻿alt;neu;grund;quelle;status_alt;titel_alt;redirect_id;geprueft_myshopify_04_12
+/produkt/3-in-1-camping-lichterkette-hp-cl-1/;/products/hp-cl-1-eu;Produkt, Artikelnummer HP-CL-1;Sitemap;200;3-in-1 Camping Lichterkette HP-CL-1 - HeiPard;gid://shopify/UrlRedirect/1123914907981;301 nach /products/hp-cl-1-eu, dort 200
+/produkt/4-in-1-camping-lichterkette-hp-cl-2/;/products/hp-cl-2-eu;Produkt, Artikelnummer HP-CL-2;Sitemap;200;4-in-1 Camping Lichterkette HP-CL-2 - HeiPard;gid://shopify/UrlRedirect/1123914940749;301 nach /products/hp-cl-2-eu, dort 200
+/produkt/garten-lichterkette-hp-ol-25-30-50/;/products/hp-ol-30;"Produkt, Sammelseite HP-OL-25/30/50; 30 und 50 sind eine Familie (G40) mit Serienleiste, 25 hat eine eigene Seite (hp-ol-25)";Sitemap;200;Garten-Lichterkette HP-OL-25/-30/-50 - HeiPard;gid://shopify/UrlRedirect/1123914973517;301 nach /products/hp-ol-30, dort 200
+/produkt/led-eiszapfen-lichterkette-hp-isl-108-264-486-648/;/products/hp-isl-264;"Produkt, Sammelseite HP-ISL-108/264/486/648; HP-ISL-108 gibt es nicht mehr, erste vorhandene Artikelnummer HP-ISL-264";Sitemap;200;LED-Eiszapfen-Lichterkette HP-ISL-108/-264/-486/-648 - HeiPard;gid://shopify/UrlRedirect/1123915006285;301 nach /products/hp-isl-264, dort 200
+/produkt/led-lichterkette-hp-olg-200-400-600/;/products/hp-olg-200;"Produkt, Sammelseite HP-OLG-200/400/600; erste Artikelnummer HP-OLG-200 (400 und 600 gibt es im neuen Shop nicht)";Sitemap;200;LED-Lichterkette HP-OLG-200/-400/600 - HeiPard;gid://shopify/UrlRedirect/1123915039053;301 nach /products/hp-olg-200, dort 200
+/produkt/led-lichterkette-hp-olt-100-150-200-400-600-800/;/products/hp-olt-100;"Produkt, Sammelseite HP-OLT-100 bis 800; erste Artikelnummer, die Serienleiste dort führt zu den übrigen Längen";Sitemap;200;LED-Lichterkette HP-OLT-100/-150/-200/-400/-600/-800 - HeiPard;gid://shopify/UrlRedirect/1123915071821;301 nach /products/hp-olt-100, dort 200
+/produkt/weihnachts-led-lichterkette-hp-ctl-180-240-300-360/;/products/hp-ctl-180;"Produkt, Sammelseite HP-CTL-180/240/300/360; neu je Größe eine Seite, erste Artikelnummer, die Serienleiste dort führt zu 240, 300 und 360";Sitemap;200;Weihnachts-LED-Lichterkette HP-CTL-180/-240/-300/-360 - HeiPard;gid://shopify/UrlRedirect/1123915104589;301 nach /products/hp-ctl-180, dort 200
+/produkt/klimaanlage-ot-ac-9000H/;;keine Weiterleitung: toter Link auf der alten Seite, schon heute 404, kein HeiPard-Produkt;verlinkt;404;;;
+/led-leuchtmittel/25-led-leuchtmittel/;/products/hp-ol-25;Variantenfilter 25 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-25;Sitemap;200;25 LED-Leuchtmittel Archive - HeiPard;gid://shopify/UrlRedirect/1123915137357;301 nach /products/hp-ol-25, dort 200
+/led-leuchtmittel/30-led-leuchtmittel/;/products/hp-ol-30;Variantenfilter 30 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-30;Sitemap;200;30 LED-Leuchtmittel Archive - HeiPard;gid://shopify/UrlRedirect/1123915170125;301 nach /products/hp-ol-30, dort 200
+/led-leuchtmittel/50-led-leuchtmittel/;/products/hp-ol-50;Variantenfilter 50 Birnen der Garten-Lichterkette, Artikelnummer HP-OL-50;Sitemap;200;50 LED-Leuchtmittel Archive - HeiPard;gid://shopify/UrlRedirect/1123915202893;301 nach /products/hp-ol-50, dort 200
+/produkt-kategorie/lichterketten/;/collections/lichterketten;Kategorie Lichterketten;Sitemap;200;Lichterketten von HeiPard;gid://shopify/UrlRedirect/1123915235661;301 nach /collections/lichterketten, dort 200
+/produkt-kategorie/lichterketten/dekorative-lichterketten/;/collections/lichterketten;Kategorie ohne Gegenstück, Oberkategorie Lichterketten;Sitemap;200;Dekorative Lichterketten Archive - HeiPard;gid://shopify/UrlRedirect/1123915268429;301 nach /collections/lichterketten, dort 200
+/produkt-kategorie/lichterketten/dekorative-lichterketten/klassische-lichterketten/;/collections/led-string-lights;Kategorie klassische Lichterketten (HP-OL, HP-OLG, HP-OLT);Sitemap;200;Klassische Lichterketten Archive - HeiPard;gid://shopify/UrlRedirect/1123915301197;301 nach /collections/led-string-lights, dort 200
+/produkt-kategorie/lichterketten/outdoor/;/collections/led-string-lights;"Kategorie ohne Gegenstück (Kollektion outdoor ist leer); ihre Produkte HP-CL und HP-OL stehen unter LED String Lights";Sitemap;200;Outdoor - HeiPard;gid://shopify/UrlRedirect/1123915333965;301 nach /collections/led-string-lights, dort 200
+/produkt-kategorie/lichterketten/outdoor/campinglichter/;/collections/led-string-lights;"Kategorie ohne Gegenstück (Kollektion camping ist leer); HP-CL-1/-2 stehen unter LED String Lights, wie im Menüpunkt Camping & Unterwegs";Sitemap;200;Campinglichter Archive - HeiPard;gid://shopify/UrlRedirect/1123915366733;301 nach /collections/led-string-lights, dort 200
+/produkt-kategorie/lichterketten/outdoor/gartenlichter/;/collections/solar-garten;Kategorie Gartenlichter, Kollektion Solar & Garten;Sitemap;200;Gartenlichter Archive - HeiPard;gid://shopify/UrlRedirect/1123915399501;301 nach /collections/solar-garten, dort 200
+/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/;/collections/weihnachten;Kategorie saisonale und festliche Beleuchtung, Kollektion Weihnachten;Sitemap;200;Saisonale & Festliche Beleuchtung Archive - HeiPard;gid://shopify/UrlRedirect/1123915432269;301 nach /collections/weihnachten, dort 200
+/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/eiszapfenlichter/;/collections/icicle;Kategorie Eiszapfenlichter, Kollektion Icicle;Sitemap;200;Eiszapfenlichter Archive - HeiPard;gid://shopify/UrlRedirect/1123915465037;301 nach /collections/icicle, dort 200
+/produkt-kategorie/lichterketten/saisonale-und-festliche-beleuchtung/weihnachtslichter/;/collections/christmas-tree-lights;Kategorie Weihnachtslichter (HP-CTL), Kollektion Christmas Tree Lights wie im Menüpunkt Weihnachten;Sitemap;200;Weihnachtslichter Archive - HeiPard;gid://shopify/UrlRedirect/1123915497805;301 nach /collections/christmas-tree-lights, dort 200
+/agb/;/policies/terms-of-service;Rechtstext AGB;Sitemap;200;AGB von HeiPard;gid://shopify/UrlRedirect/1123914842445;301 nach /policies/terms-of-service, dort 200
+/author/daniel/;/;Autorenseite, Startseite;verlinkt;200;Daniel, Autor bei HeiPard;gid://shopify/UrlRedirect/1123915530573;301 nach /, dort 200
+/datenschutzerklaerung/;/policies/privacy-policy;Rechtstext Datenschutzerklärung;Sitemap;200;Datenschutzerklärung von HeiPard;gid://shopify/UrlRedirect/1123915563341;301 nach /policies/privacy-policy, dort 200
+/element_category/columns/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123915596109;301 nach /, dort 200
+/element_category/elements/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123915628877;301 nach /, dort 304
+/element_category/mega_menus/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123915661645;301 nach /, dort 200
+/element_category/post_cards/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123915694413;301 nach /, dort 304
+/element_category/sections/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123915727181;301 nach /, dort 200
+/faq-items/;/pages/contact;FAQ-Übersicht, keine FAQ-Seite im neuen Shop, Seite Kontakt;Sitemap;200;FAQs Archiv - HeiPard;gid://shopify/UrlRedirect/1123915759949;301 nach /pages/contact, dort 200
+/faq-items/habe-ich-einen-bestimmten-ansprechpartner/;/pages/contact;FAQ Ansprechpartner, Seite Kontakt;Sitemap;200;Habe ich einen bestimmten Ansprechpartner? - HeiPard;gid://shopify/UrlRedirect/1123915792717;301 nach /pages/contact, dort 304
+/faq-items/haben-cl-produkte-eine-garantie/;/pages/contact;FAQ Gewährleistung, Seite Kontakt;Sitemap;200;Haben C&L Produkte eine Gewährleistungsfrist? - HeiPard;gid://shopify/UrlRedirect/1123915825485;301 nach /pages/contact, dort 200
+/faq-items/kann-ich-den-status-meiner-bestellung-verfolgen/;/pages/contact;FAQ Bestellstatus, Seite Kontakt;Sitemap;200;Kann ich den Status meiner Bestellung verfolgen? - HeiPard;gid://shopify/UrlRedirect/1123915858253;301 nach /pages/contact, dort 304
+/faq-items/kann-ich-sehen-ob-die-ware-verfuegbar-ist/;/;FAQ Verfügbarkeit, im Showroom ohne Gegenstück, Startseite;Sitemap;200;Kann ich sehen, ob die Ware verfügbar ist? - HeiPard;gid://shopify/UrlRedirect/1123915891021;301 nach /, dort 304
+/faq-items/mit-welchen-transportunternehmen-arbeitet-die-cl-handels-gmbh-zusammen/;/policies/shipping-policy;FAQ Versanddienstleister, Rechtstext Versand;Sitemap;200;Mit welchen Transportunternehmen arbeitet die C&L Handels GmbH zusammen? - HeiPard;gid://shopify/UrlRedirect/1123915923789;301 nach /policies/shipping-policy, dort 200
+/faq-items/page/2/;/pages/contact;FAQ-Übersicht Seite 2, Seite Kontakt;verlinkt;200;FAQs Archiv - Seite 2 von 2 - HeiPard;gid://shopify/UrlRedirect/1123915956557;301 nach /pages/contact, dort 200
+/faq-items/was-zeichnet-produkte-von-cl-aus/;/collections/lichterketten;FAQ Produkte, Kollektion Lichterketten;Sitemap;200;Was zeichnet Produkte von C&L aus? - HeiPard;gid://shopify/UrlRedirect/1123915989325;301 nach /collections/lichterketten, dort 200
+/faq-items/wer-kann-produkte-von-cl-kaufen/;/;FAQ Käufer, Startseite;Sitemap;200;Wer kann Produkte von C&L kaufen? - HeiPard;gid://shopify/UrlRedirect/1123916022093;301 nach /, dort 200
+/faq-items/wie-kann-ich-bestellen/;/;FAQ Bestellen, im Showroom ohne Gegenstück, Startseite;Sitemap;200;Wie kann ich bestellen? - HeiPard;gid://shopify/UrlRedirect/1123916054861;301 nach /, dort 304
+/faq-items/wie-lange-sind-die-durchschnittlichen-lieferzeiten/;/policies/shipping-policy;FAQ Lieferzeiten, Rechtstext Versand;Sitemap;200;Wie lange sind die durchschnittlichen Lieferzeiten? - HeiPard;gid://shopify/UrlRedirect/1123916087629;301 nach /policies/shipping-policy, dort 304
+/faq-items/wie-und-wann-kann-ich-die-cl-handels-gmbh-erreichen/;/pages/contact;FAQ Erreichbarkeit, Seite Kontakt;Sitemap;200;Wie und wann kann ich die C&L Handels GmbH erreichen? - HeiPard;gid://shopify/UrlRedirect/1123916120397;301 nach /pages/contact, dort 304
+/faq-items/wo-kann-ich-produkte-von-cl-kaufen/;/;FAQ Bezugsquellen, Startseite;Sitemap;200;Wo kann ich Produkte von C&L kaufen? - HeiPard;gid://shopify/UrlRedirect/1123916153165;301 nach /, dort 200
+/faq_category/bestellungen/;/pages/contact;FAQ-Kategorie Bestellungen, Seite Kontakt;Sitemap;200;Bestellungen Archive - HeiPard;gid://shopify/UrlRedirect/1123916185933;301 nach /pages/contact, dort 200
+/faq_category/garantie/;/pages/contact;FAQ-Kategorie Gewährleistung, Seite Kontakt;Sitemap;200;Garantie Archive - HeiPard;gid://shopify/UrlRedirect/1123916218701;301 nach /pages/contact, dort 304
+/faq_category/kontakt/;/pages/contact;FAQ-Kategorie Kontakt, Seite Kontakt;Sitemap;200;Kontakt Archive - HeiPard;gid://shopify/UrlRedirect/1123916251469;301 nach /pages/contact, dort 200
+/faq_category/produkte/;/collections/lichterketten;FAQ-Kategorie Produkte, Kollektion Lichterketten;Sitemap;200;Produkte Archive - HeiPard;gid://shopify/UrlRedirect/1123916284237;301 nach /collections/lichterketten, dort 200
+/faq_category/versand/;/policies/shipping-policy;FAQ-Kategorie Versand, Rechtstext Versand;Sitemap;200;Versand Archive - HeiPard;gid://shopify/UrlRedirect/1123916317005;301 nach /policies/shipping-policy, dort 200
+/fusion_tb_category/content/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916349773;301 nach /, dort 304
+/fusion_tb_category/footer/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916382541;301 nach /, dort 200
+/fusion_tb_category/header/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916415309;301 nach /, dort 304
+/fusion_tb_category/page_title_bar/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916448077;301 nach /, dort 200
+/impressum/;/policies/legal-notice;Rechtstext Impressum;verlinkt;200;Impressum von HeiPard;gid://shopify/UrlRedirect/1123916480845;301 nach /policies/legal-notice, dort 200
+/kasse/;/cart;Kasse, im Showroom gibt es keine, Warenkorb zeigt den Showroom-Hinweis;Sitemap;200;Warenkorb von HeiPard;gid://shopify/UrlRedirect/1123916513613;301 nach /cart, dort 200
+/kontaktformular/;/pages/contact;Kontaktformular, Seite Kontakt;Sitemap;200;Kontaktformular von HeiPard;gid://shopify/UrlRedirect/1123916546381;301 nach /pages/contact, dort 304
+/mein-konto/;/;Kundenkonto ohne Gegenstück im Showroom, Startseite;Sitemap;200;Mein Konto von HeiPard;gid://shopify/UrlRedirect/1123916579149;301 nach /, dort 304
+/mein-konto/lost-password/;/;Kundenkonto ohne Gegenstück im Showroom, Startseite;verlinkt;200;Mein Konto von HeiPard;gid://shopify/UrlRedirect/1123916611917;301 nach /, dort 200
+/rezepte-blog/;/;Blog war leer, Startseite;Sitemap;200;Rezepte-Blog von HeiPard;gid://shopify/UrlRedirect/1123916644685;301 nach /, dort 304
+/services/;/pages/contact;Seite „Sie haben Fragen?“ (FAQ), keine FAQ-Seite im neuen Shop, Seite Kontakt;Sitemap;200;Services von HeiPard;gid://shopify/UrlRedirect/1123916677453;301 nach /pages/contact, dort 200
+/shop/;/collections/all;Shop-Übersicht, alle Produkte. Hinweis: Shopify liefert unter /shop selbst die Startseite aus (canonical /), die Weiterleitung greift dort nicht;Sitemap;200;Shop - HeiPard;gid://shopify/UrlRedirect/1123916710221;200 ohne Weiterleitung, Startseite
+/slide-page/mobileslider/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916742989;301 nach /, dort 200
+/slide-page/startseite/;/;Baukasten-Adresse (Avada), kein Inhalt, Startseite;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;gid://shopify/UrlRedirect/1123916775757;301 nach /, dort 304
+/ueber-uns/;/;Über uns ohne eigene Seite, die Geschichte steht auf der Startseite;Sitemap;200;Über uns von HeiPard;gid://shopify/UrlRedirect/1123916808525;301 nach /, dort 200
+/unsere-haendler/;/;Händlerliste ohne Gegenstück, Startseite;Sitemap;200;Unsere Händler von HeiPard;gid://shopify/UrlRedirect/1123916841293;301 nach /, dort 304
+/warenkorb/;/cart;Warenkorb;Sitemap;200;Warenkorb von HeiPard;gid://shopify/UrlRedirect/1123916874061;301 nach /cart, dort 304
+/widerrufsbutton/;/pages/vertrag-widerrufen;Online-Widerruf, Seite Vertrag widerrufen;verlinkt;200;Widerrufsbutton von HeiPard;gid://shopify/UrlRedirect/1123916906829;301 nach /pages/vertrag-widerrufen, dort 200
+/;;keine Weiterleitung: Startseite bleibt Startseite, keine Weiterleitung nötig;Sitemap;200;HeiPard - Lasse deine Welt erleuchten!;;
+/agb;;keine eigene Weiterleitung nötig: Shopify speichert /agb/ ohne Schrägstrich und leitet beide Schreibweisen weiter (geprüft 04.12. an /agb und /agb/);verlinkt;200;AGB von HeiPard;;301 nach /policies/terms-of-service, dort 200
+/datenschutzerklaerung;;keine eigene Weiterleitung nötig: Shopify speichert /datenschutzerklaerung/ ohne Schrägstrich und leitet beide Schreibweisen weiter (geprüft 04.12. an /agb und /agb/);verlinkt;200;Datenschutzerklärung von HeiPard;;301 nach /policies/privacy-policy, dort 304
+/impressum;;keine eigene Weiterleitung nötig: Shopify speichert /impressum/ ohne Schrägstrich und leitet beide Schreibweisen weiter (geprüft 04.12. an /agb und /agb/);verlinkt;200;Impressum von HeiPard;;301 nach /policies/legal-notice, dort 304
