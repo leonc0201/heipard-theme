@@ -704,6 +704,13 @@ zu leeren, weil der Block dort ganz wegfällt. Einen zweiten Test macht sie nur 
   - Ausgangsstand 12:48 bis 12:49: **0 Befunde.** ES, FR und IT zeigen in allen zehn Produkten dieselbe Blockfolge wie
     DE.
   - Läufe 18:00 und Samstag 9:00 sind in dieser Sitzung eingeplant.
+  - **Lauf 18:00** (17:58:53 bis 18:00:42, Shop HeiPard geprüft, 50 Seiten): **0 Befunde.**
+    - ES, FR und IT zeigen in allen zehn Produkten dieselbe Blockfolge, Serienleiste, dasselbe Zeitband und dieselben
+      Symbole wie DE. Sichtbare Codes, Platzhalter oder `&#39;` gibt es in keiner Sprache.
+    - EN gegen 12:48: In neun Produkten ist der Text gleich. An pvc-150g fehlen Titel und Text von B2, weil der Block
+      seit 15:05 ausgeblendet ist (N3.4). Fremder EN-Text ist keiner aufgetaucht, deshalb ging nichts an Leon.
+    - Den Text von ES, FR und IT habe ich ebenfalls gegen 12:48 verglichen. Außer den zwei B2-Zeilen an pvc-150g ist er
+      gleich, der Lauf von Translate & Adapt hat diese zehn Produktseiten also bis 18:00 noch nicht sichtbar verändert.
 - **EN (3.3):** Meine EN-Schreibvorgänge seit 05:00 (nur die Blocktexte oben) habe ich der Asset-Instanz genannt. Sie
   zählen bei ihrer Wache nicht als fremde Änderung.
 
@@ -774,7 +781,7 @@ Keine Theme-Datei geändert.
 Erledigt seit 15:00: Long-Tail B2 (N3.4, 1), Galerie-Alt-Texte (N3.4, 2).
 
 **Bei mir:**
-- 18:00 und Samstag 9:00 Zwischenmessung.
+- Samstag 9:00 Zwischenmessung (18:00 erledigt, 0 Befunde).
 - Samstag Launch-Prüfung DE und EN, mit Nachprüfung der Bildprodukte und den 30 Maß-Fällen.
 - Nach jeder Fertig-Meldung einer Sprache der Lauf nach Nachtrag 1, 5.2.
 - Sonntag 16:00 Schlussmessung.
