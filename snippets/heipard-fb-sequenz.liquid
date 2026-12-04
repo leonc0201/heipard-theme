@@ -19,8 +19,8 @@
   if images != blank
     assign total = images.size | at_most: 4
   endif
-  assign default_kicker = 'heipard.blocks.sequenz.kicker' | t
-  assign default_title = 'heipard.blocks.sequenz.title' | t
+  assign default_kicker = 'heipard.blocks.sequenz.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.sequenz.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
 -%}
@@ -36,7 +36,8 @@
         {%- liquid
           assign caption = lines[forloop.index0] | strip
           assign step_label = 'heipard.blocks.sequenz.step' | t: n: forloop.index
-          assign alt_text = caption | default: step_label
+          assign step_alt = step_label | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+          assign alt_text = caption | default: step_alt
         -%}
         <li class="heipard-seq__step">
           <div class="heipard-seq__media">

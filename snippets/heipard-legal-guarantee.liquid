@@ -31,7 +31,7 @@
   endcase
 
   assign guarantee_image = images[guarantee_file]
-  assign guarantee_alt = 'products.product.heipard.guarantee_tab.image_alt' | t
+  assign guarantee_alt = 'products.product.heipard.guarantee_tab.image_alt' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
 -%}
 
 <div class="heipard-legal-guarantee">

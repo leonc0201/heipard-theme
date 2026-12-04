@@ -28,10 +28,10 @@
 {%- if entry != blank -%}
   {%- liquid
     # t liefert „&“ bereits maskiert, heipard-fb-head maskiert erneut: hier entmaskieren
-    assign care_kicker = 'heipard.blocks.pflege.kicker' | t | replace: '&amp;', '&'
+    assign care_kicker = 'heipard.blocks.pflege.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     assign care_title = entry.titel.value | default: ''
     if care_title == blank
-      assign care_title = 'heipard.blocks.pflege.title' | t
+      assign care_title = 'heipard.blocks.pflege.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     endif
     assign lines = entry.text.value | newline_to_br | split: '<br />'
   -%}

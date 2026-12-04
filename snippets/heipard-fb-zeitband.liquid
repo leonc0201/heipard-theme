@@ -32,15 +32,15 @@
     if akku == blank or akku <= 0
       assign missing = 'heipard.akkulaufzeit_h'
     endif
-    assign default_kicker = 'heipard.blocks.zeitband.kicker_solar' | t
-    assign default_title = 'heipard.blocks.zeitband.title_solar' | t
+    assign default_kicker = 'heipard.blocks.zeitband.kicker_solar' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+    assign default_title = 'heipard.blocks.zeitband.title_solar' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   else
     assign variant = 'timer'
     if timer == blank or timer.size == 0
       assign missing = 'heipard.timer_dauer_h'
     endif
-    assign default_kicker = 'heipard.blocks.zeitband.kicker_timer' | t
-    assign default_title = 'heipard.blocks.zeitband.title_timer' | t
+    assign default_kicker = 'heipard.blocks.zeitband.kicker_timer' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+    assign default_title = 'heipard.blocks.zeitband.title_timer' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   endif
 
   assign head_kicker = kicker | default: default_kicker

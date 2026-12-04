@@ -64,7 +64,7 @@
           if hours != blank and hours.size > 0
             assign tile_label = 'heipard.blocks.icon_grid.timer' | t
             assign hours_txt = hours | sort | join: ' / '
-            assign tile_value = 'heipard.blocks.icon_grid.timer_value' | t: hours: hours_txt
+            assign tile_value = 'heipard.blocks.icon_grid.timer_value' | t: hours: hours_txt | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           else
             assign timer_flag = vmf.timer_funktion.value | default: mf.timer_funktion.value
           endif
@@ -106,23 +106,23 @@
           assign modes = vmf.anzahl_leuchtmodi.value | default: mf.anzahl_leuchtmodi.value
           if modes != blank and modes > 1
             assign tile_label = 'heipard.blocks.icon_grid.modes' | t
-            assign tile_value = 'heipard.blocks.icon_grid.modes_value' | t: count: modes
+            assign tile_value = 'heipard.blocks.icon_grid.modes_value' | t: count: modes | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           endif
         when 'dimmbar'
           assign levels = vmf.dimmstufen.value | default: mf.dimmstufen.value
           assign level_count = vmf.dimmstufen_anzahl.value | default: mf.dimmstufen_anzahl.value
           if levels != blank and levels.size > 1
             assign tile_label = 'heipard.blocks.icon_grid.dimmable' | t
-            assign tile_value = 'heipard.blocks.icon_grid.dimmable_value' | t: count: levels.size
+            assign tile_value = 'heipard.blocks.icon_grid.dimmable_value' | t: count: levels.size | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           elsif level_count != blank and level_count > 1
             assign tile_label = 'heipard.blocks.icon_grid.dimmable' | t
-            assign tile_value = 'heipard.blocks.icon_grid.dimmable_value' | t: count: level_count
+            assign tile_value = 'heipard.blocks.icon_grid.dimmable_value' | t: count: level_count | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           endif
         when 'koppelbar'
           assign chains = vmf.koppelbar_bis.value | default: mf.koppelbar_bis.value
           if chains != blank and chains > 1
             assign tile_label = 'heipard.blocks.icon_grid.connectable' | t
-            assign tile_value = 'heipard.blocks.icon_grid.connectable_value' | t: count: chains
+            assign tile_value = 'heipard.blocks.icon_grid.connectable_value' | t: count: chains | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           else
             assign conn_flag = vmf.connectable.value | default: mf.connectable.value
           endif

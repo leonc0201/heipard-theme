@@ -234,7 +234,7 @@
                   # in allen Sprachen korrekt.
                   assign tab_heading = block.settings.heading | default: block.settings.page.title
                   if tab_heading == blank and block.settings.heipard_dynamic == 'legal_guarantee'
-                    assign tab_heading = 'products.product.heipard.guarantee_tab.heading' | t
+                    assign tab_heading = 'products.product.heipard.guarantee_tab.heading' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
                   endif
                 -%}
                 <div class="product__accordion accordion quick-add-hidden" {{ block.shopify_attributes }}>
@@ -315,7 +315,7 @@
                     <quantity-input class="quantity" data-url="{{ product.url }}" data-section="{{ section.id }}">
                       <button class="quantity__button" name="minus" type="button">
                         <span class="visually-hidden">
-                          {{- 'products.product.quantity.decrease' | t: product: product.title | escape -}}
+                          {{- 'products.product.quantity.decrease' | t: product: product.title -}}
                         </span>
                         <span class="svg-wrapper">
                           {{- 'icon-minus.svg' | inline_asset_content -}}
@@ -339,7 +339,7 @@
                       >
                       <button class="quantity__button" name="plus" type="button">
                         <span class="visually-hidden">
-                          {{- 'products.product.quantity.increase' | t: product: product.title | escape -}}
+                          {{- 'products.product.quantity.increase' | t: product: product.title -}}
                         </span>
                         <span class="svg-wrapper">
                           {{- 'icon-plus.svg' | inline_asset_content -}}

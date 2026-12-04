@@ -114,9 +114,9 @@
   data-clips="{% if hero_clip_paar %}true{% else %}false{% endif %}"
   data-tempo="{{ section.settings.tempo | default: 'normal' }}"
   data-tag="{{ section.settings.tag_modus | default: 'aus' }}"
-  data-text-an="{{ 'heipard.hero.hinweis_an' | t | escape }}"
-  data-text-aus="{{ 'heipard.hero.hinweis_aus' | t | escape }}"
-  data-text-ansage="{{ 'heipard.hero.ansage_abend' | t | escape }}"
+  data-text-an="{{ 'heipard.hero.hinweis_an' | t }}"
+  data-text-aus="{{ 'heipard.hero.hinweis_aus' | t }}"
+  data-text-ansage="{{ 'heipard.hero.ansage_abend' | t }}"
   data-bild="abend"
 >
   {%- if hero_mode != 'aus' -%}

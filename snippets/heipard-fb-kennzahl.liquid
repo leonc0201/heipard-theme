@@ -41,7 +41,7 @@
     endcapture
     assign value_key = 'heipard.blocks.kennzahl.felder.' | append: field | append: '.value'
     assign label_key = 'heipard.blocks.kennzahl.felder.' | append: field | append: '.label'
-    assign kpi_label = label_key | t
+    assign kpi_label = label_key | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     if kicker != blank
       assign kpi_label = kicker
     endif

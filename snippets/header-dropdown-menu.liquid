@@ -83,7 +83,7 @@
                       assign hl_alt = section.settings.mega_highlight_heading
                       if section.settings.mega_highlight_heading == blank
                         assign hl_text = 'heipard.mega_menu.highlight' | t
-                        assign hl_alt = hl_text | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&amp;', '&'
+                        assign hl_alt = hl_text | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
                       endif
                     -%}
                     <a class="heipard-mega__highlight" href="{{ section.settings.mega_highlight_link | default: link.url }}">

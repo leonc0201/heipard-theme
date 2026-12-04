@@ -8,11 +8,11 @@
 {%- liquid
   assign sr_text = settings.showroom_text
   if sr_text == blank
-    assign sr_text = 'heipard.showroom.text' | t
+    assign sr_text = 'heipard.showroom.text' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   endif
   assign sr_label = settings.showroom_button_label
   if sr_label == blank
-    assign sr_label = 'heipard.showroom.button' | t
+    assign sr_label = 'heipard.showroom.button' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   endif
   assign sr_url = settings.showroom_button_url
   if sr_url == blank

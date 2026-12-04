@@ -44,8 +44,8 @@
     assign has_ce = true
   endif
 
-  assign default_kicker = 'heipard.blocks.nachweise.kicker' | t
-  assign default_title = 'heipard.blocks.nachweise.title' | t
+  assign default_kicker = 'heipard.blocks.nachweise.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.nachweise.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
 -%}

@@ -1,6 +1,8 @@
 {%- comment -%}
   Kopf eines Baukasten-Blocks: Kicker, Titel, optional ein kurzer Text.
-  Parameter: kicker, title, body (alle optional)
+  Parameter: kicker, title, body (alle optional), immer als Rohtext. Dieses Snippet maskiert selbst.
+  Sprachtexte aus `t` sind schon maskiert: vorher zurückverwandeln (replace &#39; &quot; &lt; &gt;, zuletzt &amp;),
+  sonst steht auf FR/IT sichtbar „&#39;“ (Teil U, Nachtrag 2).
 {%- endcomment -%}
 {%- if kicker != blank or title != blank or body != blank -%}
   <div class="heipard-fb__head">

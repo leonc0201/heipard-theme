@@ -29,8 +29,8 @@
     assign missing = missing | append: ', JSON punkte' | remove_first: ', '
   endif
 
-  assign default_kicker = 'heipard.blocks.hotspot.kicker' | t
-  assign default_title = 'heipard.blocks.hotspot.title' | t
+  assign default_kicker = 'heipard.blocks.hotspot.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.hotspot.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
 -%}
@@ -48,7 +48,7 @@
         endif
         if text == blank and known_keys contains pt.key
           assign label_key = 'heipard.blocks.hotspot.labels.' | append: pt.key
-          assign text = label_key | t
+          assign text = label_key | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
         endif
         if text == blank
           continue

@@ -44,8 +44,8 @@
   endif
   assign base_hue = data.basis_farbton | default: 0
 
-  assign default_kicker = 'heipard.blocks.farbwechsel.kicker' | t
-  assign default_title = 'heipard.blocks.farbwechsel.title' | t
+  assign default_kicker = 'heipard.blocks.farbwechsel.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.farbwechsel.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
   # Leise Fassung ohne Bedienelemente: keine Standard-Aufforderung als Titel

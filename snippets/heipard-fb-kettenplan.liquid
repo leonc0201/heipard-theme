@@ -49,7 +49,7 @@
       if hoehe == blank
         assign missing = missing | append: ', heipard.hoehe_m'
       endif
-      assign default_title = 'heipard.blocks.kettenplan.title_area' | t
+      assign default_title = 'heipard.blocks.kettenplan.title_area' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     when 'koppel'
       if laenge == blank
         assign missing = missing | append: ', heipard.beleuchtete_laenge_m'
@@ -57,17 +57,17 @@
       if koppel == blank or koppel < 2
         assign missing = missing | append: ', heipard.koppelbar_bis'
       endif
-      assign default_title = 'heipard.blocks.kettenplan.title_couple' | t
+      assign default_title = 'heipard.blocks.kettenplan.title_couple' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     else
       assign variant = 'linie'
       if laenge == blank and gesamt == blank
         assign missing = missing | append: ', heipard.beleuchtete_laenge_m, heipard.gesamtlaenge_m'
       endif
-      assign default_title = 'heipard.blocks.kettenplan.title_line' | t
+      assign default_title = 'heipard.blocks.kettenplan.title_line' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   endcase
   assign missing = missing | remove_first: ', '
 
-  assign default_kicker = 'heipard.blocks.kettenplan.kicker' | t
+  assign default_kicker = 'heipard.blocks.kettenplan.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
 -%}

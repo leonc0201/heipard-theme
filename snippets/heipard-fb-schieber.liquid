@@ -18,8 +18,8 @@
   Parameter: image, image_2, kicker, title, body, label, uid, allow_loud
 {%- endcomment -%}
 {%- liquid
-  assign default_kicker = 'heipard.blocks.schieber.kicker' | t
-  assign default_title = 'heipard.blocks.schieber.title' | t
+  assign default_kicker = 'heipard.blocks.schieber.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.schieber.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
   # Leise Fassung ohne Bedienelemente: keine Standard-Aufforderung als Titel

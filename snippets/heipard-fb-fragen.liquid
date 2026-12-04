@@ -18,8 +18,8 @@
 {%- liquid
   assign questions = product.selected_or_first_available_variant.metafields.heipard.fragen.value | default: product.metafields.heipard.fragen.value
   assign shown = 0
-  assign default_kicker = 'heipard.blocks.fragen.kicker' | t
-  assign default_title = 'heipard.blocks.fragen.title' | t
+  assign default_kicker = 'heipard.blocks.fragen.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+  assign default_title = 'heipard.blocks.fragen.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   assign head_kicker = kicker | default: default_kicker
   assign head_title = title | default: default_title
 

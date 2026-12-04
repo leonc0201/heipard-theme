@@ -74,8 +74,8 @@
 {%- assign rows = rows | strip -%}
 {%- if rows != blank -%}
   {%- liquid
-    assign tech_kicker = 'heipard.blocks.technik.kicker' | t
-    assign tech_title = 'heipard.blocks.technik.title' | t
+    assign tech_kicker = 'heipard.blocks.technik.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+    assign tech_title = 'heipard.blocks.technik.title' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
   -%}
   <div class="heipard-fb heipard-fb--technik">
     {%- render 'heipard-fb-head', kicker: tech_kicker, title: tech_title -%}

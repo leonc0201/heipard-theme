@@ -324,7 +324,7 @@
             capture h_txt
               render 'heipard-num', value: p_len
             endcapture
-            assign p_label = 'heipard.blocks.serienleiter.size' | t: width: b_txt, height: h_txt
+            assign p_label = 'heipard.blocks.serienleiter.size' | t: width: b_txt, height: h_txt | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
           endif
         endif
         if p_len == blank
@@ -457,11 +457,11 @@
               capture v_gl_txt
                 render 'heipard-num', value: v_gl
               endcapture
-              assign v_gl_label = 'heipard.blocks.serienleiter.length' | t: value: v_gl_txt | replace: ' ', ''
+              assign v_gl_label = 'heipard.blocks.serienleiter.length' | t: value: v_gl_txt | replace: ' ', '' | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
               # Vergleich ohne Leerzeichen und geschützte Leerzeichen (EN-Optionswerte).
               assign p_cmp = p_label | replace: ' ', '' | replace: ' ', ''
               if p_cmp == v_gl_label
-                assign p_label = 'heipard.blocks.serienleiter.length_total' | t: value: v_gl_txt
+                assign p_label = 'heipard.blocks.serienleiter.length_total' | t: value: v_gl_txt | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
               endif
             endif
           elsif p_len == blank
@@ -565,8 +565,8 @@
       # Teil Q 5: Rückfall wie vor Teil P, alle Stufen gleich lang (z. B. CL-1/CL-2): wie Teil O ohne Leiste.
       assign aus = 'gleiche Werte'
     endif
-    assign default_kicker = 'heipard.blocks.serienleiter.kicker' | t
-    assign default_title = title_key | t
+    assign default_kicker = 'heipard.blocks.serienleiter.kicker' | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
+    assign default_title = title_key | t | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&amp;', '&'
     assign head_kicker = kicker | default: default_kicker
     assign head_title = title | default: default_title
   -%}
