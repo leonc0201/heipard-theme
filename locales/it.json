@@ -577,6 +577,40 @@
     }
   },
   "heipard": {
+    "kontakt": {
+      "zeiten": "Mon to Fri, 9 a.m. to 4 p.m."
+    },
+    "hilfe": {
+      "intro": "Find help with your HeiPard product here, or write to us directly.",
+      "sprachen": "Language",
+      "einstieg_produkt": "Help with my product",
+      "einstieg_nachricht": "Write a message",
+      "produkt_titel": "Your product",
+      "produkt_text": "Enter the name or item number to go to your product's page.",
+      "such_label": "Product name or item number",
+      "such_button": "Search",
+      "such_leer": "No product found. Check the spelling or write to us.",
+      "nachricht_titel": "Write to us",
+      "thema": "Topic",
+      "thema_produkt": "Help with a product",
+      "thema_shop": "Question about products or the shop",
+      "thema_anderes": "Something else",
+      "name": "Name",
+      "email": "Email",
+      "produkt": "Product or item number",
+      "bestellung": "Order number and where you bought it",
+      "nachricht": "Message",
+      "pflicht": "Required",
+      "foto": "A photo often helps. You can attach it when you reply to our email.",
+      "senden": "Send message",
+      "erfolg": "Thank you, your message has reached us.",
+      "fehler": "Please check the highlighted fields.",
+      "direkt_titel": "Direct contact",
+      "telefon": "Phone",
+      "rueckgabe_titel": "Returns",
+      "rueckgabe_text": "Here you'll find the cancellation policy and the withdrawal form.",
+      "widerrufsrecht": "Right of withdrawal"
+    },
     "mega_menu": {
       "desc_led_string_lights": "The all-rounder for indoors & outdoors",
       "desc_christmas_tree_lights": "Made for the tree",

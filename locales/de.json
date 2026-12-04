@@ -9,6 +9,40 @@
  */
 {
   "heipard": {
+    "kontakt": {
+      "zeiten": "Mo. bis Fr., 9 bis 16 Uhr"
+    },
+    "hilfe": {
+      "intro": "Hier findest du Hilfe zu deinem HeiPard-Produkt und schreibst uns direkt.",
+      "sprachen": "Sprache",
+      "einstieg_produkt": "Hilfe zu meinem Produkt",
+      "einstieg_nachricht": "Nachricht schreiben",
+      "produkt_titel": "Dein Produkt",
+      "produkt_text": "Gib den Namen oder die Artikelnummer ein, dann kommst du zur Seite deines Produkts.",
+      "such_label": "Produktname oder Artikelnummer",
+      "such_button": "Suchen",
+      "such_leer": "Kein Produkt gefunden. Prüf die Schreibweise oder schreib uns.",
+      "nachricht_titel": "Schreib uns",
+      "thema": "Thema",
+      "thema_produkt": "Hilfe zu einem Produkt",
+      "thema_shop": "Frage zu Produkten oder zum Shop",
+      "thema_anderes": "Etwas anderes",
+      "name": "Name",
+      "email": "E-Mail",
+      "produkt": "Produkt oder Artikelnummer",
+      "bestellung": "Bestellnummer und wo gekauft",
+      "nachricht": "Nachricht",
+      "pflicht": "Pflichtfeld",
+      "foto": "Ein Foto hilft uns oft weiter. Du kannst es an unsere Antwort-Mail anhängen.",
+      "senden": "Nachricht senden",
+      "erfolg": "Danke, deine Nachricht ist bei uns angekommen.",
+      "fehler": "Bitte prüf die markierten Felder.",
+      "direkt_titel": "Direkter Kontakt",
+      "telefon": "Telefon",
+      "rueckgabe_titel": "Rückgabe",
+      "rueckgabe_text": "Hier findest du die Widerrufsbelehrung und das Formular zum Widerruf.",
+      "widerrufsrecht": "Widerrufsrecht"
+    },
     "mega_menu": {
       "desc_led_string_lights": "Der Allrounder für drinnen & draußen",
       "desc_christmas_tree_lights": "Für den Baum gemacht",

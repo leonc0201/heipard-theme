@@ -41,6 +41,34 @@
     ]
   },
   {
+    "name": "Kontakt",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Eine Quelle für den Fuß jeder Seite und die Seite Hilfe & Kontakt (heipard.com/help). Die Servicezeiten stehen in den Sprachdateien (heipard.kontakt.zeiten), damit sie übersetzt werden können."
+      },
+      {
+        "type": "text",
+        "id": "kontakt_email_support",
+        "label": "E-Mail Support",
+        "default": "service@heipard.com"
+      },
+      {
+        "type": "text",
+        "id": "kontakt_telefon",
+        "label": "Telefon (Anzeige)",
+        "default": "02154 953 65 30"
+      },
+      {
+        "type": "text",
+        "id": "kontakt_telefon_link",
+        "label": "Telefon (Wählnummer)",
+        "info": "Für den tel:-Link, international mit Ländervorwahl. Leer = Anzeigenummer ohne Leerzeichen.",
+        "default": "+4921549536530"
+      }
+    ]
+  },
+  {
     "name": "Videoclips",
     "settings": [
       {

@@ -1,0 +1,239 @@
+{%- comment -%}
+  Seite „Hilfe & Kontakt“ (Teil U, Nachtrag 2, Abschnitt 5). Ziel des QR-Codes auf der Verpackung
+  (heipard.com/help, Weiterleitung auf /pages/contact) und des Showroom-Kastens. Fast alle Besucher kommen vom Handy.
+  Reihenfolge: Sprachzeile, Titel, zwei Einstiege, Dein Produkt (Suche nur nach Produkten), Schreib uns (Formular),
+  Direkter Kontakt (eine Quelle mit dem Fuß: Theme-Einstellungen „Kontakt“ + heipard.kontakt.zeiten), Rückgabe.
+  Nicht auf diese Seite: Bitte um Bewertungen, Gutscheine, Rabatte, Newsletter, Werbeblöcke (Amazon-Regel für Beileger).
+{%- endcomment -%}
+{{ 'heipard-hilfe.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign wurzel = routes.root_url
+  if wurzel == '/'
+    assign wurzel = ''
+  endif
+  assign seite_pfad = '/pages/' | append: page.handle
+  assign mail = settings.kontakt_email_support
+  assign telefon = settings.kontakt_telefon
+  assign telefon_link = settings.kontakt_telefon_link
+  if telefon_link == blank
+    assign telefon_link = telefon | remove: ' ' | remove: '/' | remove: '-'
+  endif
+  assign zeiten = 'heipard.kontakt.zeiten' | t
+-%}
+<div class="heipard-hilfe page-width" data-heipard-hilfe data-hauptsprache="{{ shop.locale | slice: 0, 2 }}">
+  {%- if localization.available_languages.size > 1 -%}
+    <nav class="heipard-hilfe__sprachen" aria-label="{{ 'heipard.hilfe.sprachen' | t }}">
+      <ul role="list">
+        {%- for language in localization.available_languages -%}
+          {%- liquid
+            assign l_wurzel = language.root_url
+            if l_wurzel == '/'
+              assign l_wurzel = ''
+            endif
+          -%}
+          <li>
+            <a
+              href="{{ l_wurzel }}{{ seite_pfad }}"
+              hreflang="{{ language.iso_code }}"
+              lang="{{ language.iso_code }}"
+              data-heipard-sprache="{{ language.iso_code }}"
+              {% if language.iso_code == request.locale.iso_code %}aria-current="true"{% endif %}
+            >{{ language.endonym_name | capitalize }}</a>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+  {%- endif -%}
+
+  <header class="heipard-hilfe__kopf">
+    <h1 class="heipard-hilfe__titel">{{ page.title | escape }}</h1>
+    <p class="heipard-hilfe__intro">{{ 'heipard.hilfe.intro' | t }}</p>
+  </header>
+
+  <div class="heipard-hilfe__einstiege">
+    <a class="heipard-hilfe__einstieg" href="#produkt">{{ 'heipard.hilfe.einstieg_produkt' | t }}</a>
+    <a class="heipard-hilfe__einstieg heipard-hilfe__einstieg--zwei" href="#nachricht">{{ 'heipard.hilfe.einstieg_nachricht' | t }}</a>
+  </div>
+
+  <section class="heipard-hilfe__teil" id="produkt" aria-labelledby="HilfeProduktTitel">
+    <h2 class="heipard-hilfe__h2" id="HilfeProduktTitel">{{ 'heipard.hilfe.produkt_titel' | t }}</h2>
+    <p>{{ 'heipard.hilfe.produkt_text' | t }}</p>
+    <form class="heipard-hilfe__suche" action="{{ routes.search_url }}" method="get" role="search" data-heipard-hilfe-suche data-suggest="{{ routes.predictive_search_url }}.json">
+      <label class="heipard-hilfe__label" for="HilfeSuche">{{ 'heipard.hilfe.such_label' | t }}</label>
+      <div class="heipard-hilfe__suchzeile">
+        <input class="heipard-hilfe__input" type="search" id="HilfeSuche" name="q" autocomplete="off" aria-controls="HilfeTreffer" aria-describedby="HilfeTrefferStatus">
+        <input type="hidden" name="type" value="product">
+        <input type="hidden" name="options[prefix]" value="last">
+        <button class="button heipard-hilfe__knopf" type="submit">{{ 'heipard.hilfe.such_button' | t }}</button>
+      </div>
+      <p class="heipard-hilfe__status" id="HilfeTrefferStatus" role="status" aria-live="polite" hidden data-leer="{{ 'heipard.hilfe.such_leer' | t }}"></p>
+      <ul class="heipard-hilfe__treffer" id="HilfeTreffer" role="list" hidden></ul>
+    </form>
+  </section>
+
+  <section class="heipard-hilfe__teil" id="nachricht" aria-labelledby="HilfeNachrichtTitel">
+    <h2 class="heipard-hilfe__h2" id="HilfeNachrichtTitel">{{ 'heipard.hilfe.nachricht_titel' | t }}</h2>
+    {%- form 'contact', id: 'HeipardHilfeForm', class: 'heipard-hilfe__form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="heipard-hilfe__meldung heipard-hilfe__meldung--ok" role="status" tabindex="-1" autofocus>{{ 'heipard.hilfe.erfolg' | t }}</p>
+      {%- elsif form.errors -%}
+        <div class="heipard-hilfe__meldung heipard-hilfe__meldung--fehler" role="alert" tabindex="-1" autofocus>
+          <p>{{ 'heipard.hilfe.fehler' | t }}</p>
+          {{ form.errors | default_errors }}
+        </div>
+      {%- endif -%}
+      {%- comment -%} Feldnamen und Themen-Werte fest auf Deutsch, damit die Mail an den Service gleich aussieht {%- endcomment -%}
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeThema">{{ 'heipard.hilfe.thema' | t }}</label>
+        <select class="heipard-hilfe__input" id="HilfeThema" name="contact[Thema]">
+          <option value="Hilfe zu einem Produkt">{{ 'heipard.hilfe.thema_produkt' | t }}</option>
+          <option value="Frage zu Produkten oder zum Shop">{{ 'heipard.hilfe.thema_shop' | t }}</option>
+          <option value="Etwas anderes">{{ 'heipard.hilfe.thema_anderes' | t }}</option>
+        </select>
+      </div>
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeName">{{ 'heipard.hilfe.name' | t }}</label>
+        <input class="heipard-hilfe__input" type="text" id="HilfeName" name="contact[name]" autocomplete="name" value="{{ form.name }}">
+      </div>
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeEmail">{{ 'heipard.hilfe.email' | t }} <span class="heipard-hilfe__pflicht">({{ 'heipard.hilfe.pflicht' | t }})</span></label>
+        <input class="heipard-hilfe__input" type="email" id="HilfeEmail" name="contact[email]" autocomplete="email" spellcheck="false" autocapitalize="off" required aria-required="true" value="{{ form.email }}"{% if form.errors contains 'email' %} aria-invalid="true"{% endif %}>
+      </div>
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeProdukt">{{ 'heipard.hilfe.produkt' | t }}</label>
+        <input class="heipard-hilfe__input" type="text" id="HilfeProdukt" name="contact[Produkt oder Artikelnummer]">
+      </div>
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeBestellung">{{ 'heipard.hilfe.bestellung' | t }}</label>
+        <input class="heipard-hilfe__input" type="text" id="HilfeBestellung" name="contact[Bestellnummer und wo gekauft]">
+      </div>
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeNachricht">{{ 'heipard.hilfe.nachricht' | t }} <span class="heipard-hilfe__pflicht">({{ 'heipard.hilfe.pflicht' | t }})</span></label>
+        <textarea class="heipard-hilfe__input heipard-hilfe__input--text" id="HilfeNachricht" name="contact[body]" rows="6" required aria-required="true"{% if form.errors contains 'body' %} aria-invalid="true"{% endif %}>{{ form.body }}</textarea>
+      </div>
+      <p class="heipard-hilfe__hinweis">{{ 'heipard.hilfe.foto' | t }}</p>
+      <button class="button heipard-hilfe__senden" type="submit">{{ 'heipard.hilfe.senden' | t }}</button>
+    {%- endform -%}
+  </section>
+
+  {%- if mail != blank or telefon != blank or zeiten != blank -%}
+    <section class="heipard-hilfe__teil" aria-labelledby="HilfeDirektTitel">
+      <h2 class="heipard-hilfe__h2" id="HilfeDirektTitel">{{ 'heipard.hilfe.direkt_titel' | t }}</h2>
+      <ul class="heipard-hilfe__direkt" role="list">
+        {%- if mail != blank -%}
+          <li><span class="heipard-hilfe__direkt-icon" aria-hidden="true">{{- 'icon-mail.svg' | inline_asset_content -}}</span><a href="mailto:{{ mail }}">{{ mail | escape }}</a></li>
+        {%- endif -%}
+        {%- if telefon != blank -%}
+          <li><span class="heipard-hilfe__direkt-icon" aria-hidden="true">{{- 'icon-phone.svg' | inline_asset_content -}}</span><a href="tel:{{ telefon_link }}"><span class="visually-hidden">{{ 'heipard.hilfe.telefon' | t }}: </span>{{ telefon | escape }}</a></li>
+        {%- endif -%}
+        {%- if zeiten != blank -%}
+          <li><span class="heipard-hilfe__direkt-icon" aria-hidden="true">{{- 'icon-clock.svg' | inline_asset_content -}}</span><span>{{ zeiten }}</span></li>
+        {%- endif -%}
+      </ul>
+    </section>
+  {%- endif -%}
+
+  <section class="heipard-hilfe__teil" aria-labelledby="HilfeRueckgabeTitel">
+    <h2 class="heipard-hilfe__h2" id="HilfeRueckgabeTitel">{{ 'heipard.hilfe.rueckgabe_titel' | t }}</h2>
+    <p>{{ 'heipard.hilfe.rueckgabe_text' | t }}</p>
+    <ul class="heipard-hilfe__links" role="list">
+      <li><a href="{{ wurzel }}/policies/refund-policy">{{ 'heipard.hilfe.widerrufsrecht' | t }}</a></li>
+      <li><a href="{{ wurzel }}/pages/vertrag-widerrufen">{{ 'heipard.footer.withdraw_contract' | t }}</a></li>
+    </ul>
+  </section>
+</div>
+
+<script>
+  (function () {
+    var root = document.querySelector('[data-heipard-hilfe]');
+    if (!root) return;
+    var links = Array.prototype.slice.call(root.querySelectorAll('[data-heipard-sprache]'));
+    // Eigene Wahl merken: Klick auf eine Sprache in der Zeile
+    links.forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('heipard-sprache-gewaehlt', a.getAttribute('data-heipard-sprache')); } catch (e) {}
+      });
+    });
+    // Einmal in die Browsersprache: nur ohne Sprachpfad, ohne eigene Wahl, wenn der Besuch nicht aus dem Shop kommt
+    try {
+      var pfad = location.pathname;
+      var codes = links.map(function (a) { return a.getAttribute('data-heipard-sprache').toLowerCase(); });
+      var hat_pfad = codes.some(function (c) { return pfad.toLowerCase().indexOf('/' + c + '/') === 0; });
+      var haupt = (root.getAttribute('data-hauptsprache') || 'de').toLowerCase();
+      var aus_shop = document.referrer && new URL(document.referrer).host === location.host;
+      if (!hat_pfad && !aus_shop && !localStorage.getItem('heipard-sprache-gewaehlt') && !sessionStorage.getItem('heipard-sprache-umgeleitet')) {
+        var wunsch = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+        for (var i = 0; i < wunsch.length; i++) {
+          if (wunsch[i] === haupt) break;
+          var ziel = links.filter(function (a) { return a.getAttribute('data-heipard-sprache').toLowerCase() === wunsch[i]; })[0];
+          if (ziel) {
+            sessionStorage.setItem('heipard-sprache-umgeleitet', '1');
+            location.replace(ziel.href + location.search + location.hash);
+            return;
+          }
+        }
+      }
+    } catch (e) {}
+
+    // Produktsuche: nur Produkte (Name oder Artikelnummer), Treffer führen zum Abschnitt Installation & Pflege
+    var form = root.querySelector('[data-heipard-hilfe-suche]');
+    if (!form || !window.fetch) return;
+    var input = form.querySelector('input[name="q"]');
+    var liste = form.querySelector('#HilfeTreffer');
+    var status = form.querySelector('#HilfeTrefferStatus');
+    var timer = null, nr = 0;
+    function zeige(produkte) {
+      liste.innerHTML = '';
+      produkte.forEach(function (p) {
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = p.url.split('?')[0] + '#pflege';
+        a.className = 'heipard-hilfe__treffer-link';
+        if (p.image) {
+          var img = document.createElement('img');
+          img.src = p.image + (p.image.indexOf('?') > -1 ? '&' : '?') + 'width=120';
+          img.alt = ''; img.width = 56; img.height = 56; img.loading = 'lazy';
+          a.appendChild(img);
+        }
+        var s = document.createElement('span');
+        s.textContent = p.title;
+        a.appendChild(s);
+        li.appendChild(a);
+        liste.appendChild(li);
+      });
+      liste.hidden = produkte.length === 0;
+      status.hidden = produkte.length !== 0;
+      status.textContent = produkte.length ? '' : status.getAttribute('data-leer');
+    }
+    function suche() {
+      var q = input.value.trim();
+      if (q.length < 2) { liste.hidden = true; status.hidden = true; return; }
+      var meine = ++nr;
+      var url = form.getAttribute('data-suggest') + '?q=' + encodeURIComponent(q) +
+        '&resources[type]=product&resources[limit]=6&resources[options][unavailable_products]=show' +
+        '&resources[options][fields]=title,variants.sku,variants.title,product_type';
+      fetch(url, { headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (meine !== nr) return;
+          var p = (d && d.resources && d.resources.results && d.resources.results.products) || [];
+          zeige(p.map(function (x) { return { url: x.url, title: x.title, image: x.image || (x.featured_image && x.featured_image.url) }; }));
+        })
+        .catch(function () {});
+    }
+    input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(suche, 250); });
+    form.addEventListener('submit', function (e) {
+      var erster = liste.querySelector('a');
+      if (erster && !liste.hidden) { e.preventDefault(); location.href = erster.href; }
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Hilfe & Kontakt",
+  "tag": "section",
+  "class": "section heipard-hilfe-section",
+  "settings": []
+}
+{% endschema %}

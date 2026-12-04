@@ -35,7 +35,7 @@
     endif
     assign lines = entry.text.value | newline_to_br | split: '<br />'
   -%}
-  <div class="heipard-fb heipard-fb--pflege">
+  <div class="heipard-fb heipard-fb--pflege" id="pflege">
     {%- render 'heipard-fb-head', kicker: care_kicker, title: care_title -%}
     <div class="heipard-fb__prose">
       {%- for line in lines -%}

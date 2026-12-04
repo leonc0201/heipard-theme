@@ -57,37 +57,42 @@
             </span>
           </li>
         {%- endif -%}
-        {%- if section.settings.service_email_support != blank -%}
+        {%- comment -%}
+          Support-Mail, Telefon und Zeiten: eine Quelle für Fuß und Seite Hilfe & Kontakt (Teil U, Nachtrag 2, 5.3):
+          Theme-Einstellungen „Kontakt“ und Sprachschlüssel heipard.kontakt.zeiten.
+        {%- endcomment -%}
+        {%- if settings.kontakt_email_support != blank -%}
           <li class="heipard-footer__contact-row">
             <span class="heipard-footer__contact-icon" aria-hidden="true">
               {{- 'icon-mail.svg' | inline_asset_content -}}
             </span>
             <span>
               {{ 'heipard.footer.email_support' | t }}:
-              <a href="mailto:{{ section.settings.service_email_support }}">{{ section.settings.service_email_support | escape }}</a>
+              <a href="mailto:{{ settings.kontakt_email_support }}">{{ settings.kontakt_email_support | escape }}</a>
             </span>
           </li>
         {%- endif -%}
-        {%- if section.settings.service_phone != blank -%}
+        {%- if settings.kontakt_telefon != blank -%}
           {%- liquid
-            assign phone_href = section.settings.service_phone_link
+            assign phone_href = settings.kontakt_telefon_link
             if phone_href == blank
-              assign phone_href = section.settings.service_phone | remove: ' ' | remove: '/' | remove: '-'
+              assign phone_href = settings.kontakt_telefon | remove: ' ' | remove: '/' | remove: '-'
             endif
           -%}
           <li class="heipard-footer__contact-row">
             <span class="heipard-footer__contact-icon" aria-hidden="true">
               {{- 'icon-phone.svg' | inline_asset_content -}}
             </span>
-            <span><a href="tel:{{ phone_href }}">{{ section.settings.service_phone | escape }}</a></span>
+            <span><a href="tel:{{ phone_href }}">{{ settings.kontakt_telefon | escape }}</a></span>
           </li>
         {%- endif -%}
-        {%- if section.settings.service_hours != blank -%}
+        {%- assign kontakt_zeiten = 'heipard.kontakt.zeiten' | t -%}
+        {%- if kontakt_zeiten != blank -%}
           <li class="heipard-footer__contact-row">
             <span class="heipard-footer__contact-icon" aria-hidden="true">
               {{- 'icon-clock.svg' | inline_asset_content -}}
             </span>
-            <span>{{ section.settings.service_hours | escape }}</span>
+            <span>{{ kontakt_zeiten }}</span>
           </li>
         {%- endif -%}
         {%- if section.settings.help_link != blank -%}
@@ -160,10 +165,7 @@
     { "type": "link_list", "id": "categories_menu", "label": "Spalte 2: Menü", "default": "main-menu" },
     { "type": "text", "id": "service_heading", "label": "Spalte 3: Überschrift", "default": "Service" },
     { "type": "text", "id": "service_email_business", "label": "Kontakt: E-Mail Business", "default": "info@heipard.com" },
-    { "type": "text", "id": "service_email_support", "label": "Kontakt: E-Mail Support", "default": "service@heipard.com" },
-    { "type": "text", "id": "service_phone", "label": "Kontakt: Telefon", "default": "02154 953 65 30" },
-    { "type": "text", "id": "service_phone_link", "label": "Kontakt: Telefon (Wählnummer)", "info": "Für den tel:-Link, international mit Ländervorwahl. Leer = Anzeigenummer ohne Leerzeichen.", "default": "+4921549536530" },
-    { "type": "text", "id": "service_hours", "label": "Kontakt: Zeiten", "default": "Mo. bis Fr., 9 bis 16 Uhr" },
+    { "type": "paragraph", "content": "Support-Mail, Telefon und Servicezeiten stehen in den Theme-Einstellungen unter „Kontakt“ (eine Quelle für Fuß und Hilfe-Seite)." },
     { "type": "url", "id": "help_link", "label": "Service: Hilfe & FAQ Link", "info": "Leer = Eintrag wird ausgeblendet (statt Link ins Leere)." },
     { "type": "url", "id": "dealer_link", "label": "Service: Händler-werden Link", "info": "Leer = Eintrag wird ausgeblendet (statt Link ins Leere)." },
     { "type": "url", "id": "legal_notice_link", "label": "Impressum-Link (Bottom-Bar)", "info": "Pflichtangabe. Shopify liefert das Impressum nicht über shop.policies aus, hier die Richtlinie bzw. Seite auswählen." },

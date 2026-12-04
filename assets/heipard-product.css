@@ -599,3 +599,6 @@
   gap: 1.2rem;
   margin-top: 2.4rem;
 }
+
+/* Sprungziel aus der Seite Hilfe & Kontakt (Teil U, Nachtrag 2): Abstand unter dem festen Kopf */
+#pflege { scroll-margin-top: 9rem; }
