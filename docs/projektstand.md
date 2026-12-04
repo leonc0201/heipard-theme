@@ -75,6 +75,20 @@ Vor jeder Session: **`git pull --ff-only`** (Daniel arbeitet parallel).
 - **PDP-Galerie** (2026-10-19): Vorschaubilder als Spalte links, Farbfilter über `heipard.galerie_medien`,
   live geprüft. Details im Abschnitt „PDP-Galerie" unten.
 
+## Gedruckte Adressen
+
+Diese Adressen stehen gedruckt auf Verpackungen (QR-Code aus Shenzhen) und dürfen **nie ins Leere führen**.
+
+| Adresse | führt heute auf | Weiterleitung | seit |
+|---|---|---|---|
+| `heipard.com/help` | Seite „Hilfe & Kontakt“ (`/pages/contact`, Vorlage `page.contact`, Sektion `heipard-hilfe`) | URL-Weiterleitung `/help` → `/pages/contact`, ID in `docs/data/launch-weiterleitungen.csv` | Teil U, Nachtrag 2 (Dezember 2026) |
+
+Regeln:
+- `/help` wird **nie gelöscht**. Zieht die Seite um, ändert sich nur das Ziel der Weiterleitung.
+- Den Handle `contact` nicht ändern, ohne vorher das Ziel von `/help` umzustellen (auch Showroom-Kasten und
+  Warenkorb-Hinweis zeigen auf diese Seite).
+- Nach jeder Änderung `heipard.com/help` in allen veröffentlichten Sprachen aufrufen.
+
 ## Pflicht vor dem Ende des Showroom-Modus
 
 - [ ] **Preise für 16 Varianten ohne Preis** (angelegt 22.11.2026 von der Asset-Instanz, Auftrag 30, Abschnitt 3). Sie stehen auf
