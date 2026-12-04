@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Freitag, 04.12.2026, 03:20 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben.
+**Stand:** Freitag, 04.12.2026, 03:00 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 

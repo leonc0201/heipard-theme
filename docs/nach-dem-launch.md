@@ -1,6 +1,6 @@
 # Nach dem Launch
 
-**Stand:** Freitag, 04.12.2026, 03:15 Uhr (deutsche Zeit). Angelegt in Teil U.
+**Stand:** Freitag, 04.12.2026, 03:00 Uhr (deutsche Zeit). Angelegt in Teil U.
 
 **Wozu:** Im Launch-Modus (Teil U) mache ich nur, was im Auftrag steht. Alles andere, was mir dabei auffällt, steht
 hier, mit Fundstelle und Vorschlag. Nichts davon ist umgesetzt. Funde, die vor dem Launch wichtig sind, stehen

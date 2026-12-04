@@ -1,6 +1,6 @@
 # Liste für Daniel: Spanisch, Französisch und Italienisch vor dem Launch
 
-**Stand:** Freitag, 04.12.2026, 03:10 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
+**Stand:** Freitag, 04.12.2026, 02:50 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
 **Neu seit der ersten Fassung (04.12. nachts):**
 - Die festen Texte im Kopf und Fuß stehen jetzt in 15 Sprachschlüsseln (`heipard.mega_menu.*`,
