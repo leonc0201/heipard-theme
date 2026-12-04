@@ -512,6 +512,10 @@ Showroom-Kasten (Produktseite) und Warenkorb-Hinweis führen auf `/pages/contact
   | 04:13 | BLM, BLT ×2, CTL-210, CTL-400 | in Ordnung, Lichtfarbe beim Variantenwechsel richtig (CTL: Warmweiß 16, Multicolor 9/10 Bilder) |
   | 04:23 | BSL ×4, CL ×2 | in Ordnung |
   | 04:28 | DGM-001/-002/-048, pvc-150g, BSM, BSX | in Ordnung (Galerie und Blöcke); pvc-150g siehe unten |
+  | 04:33 | hp-ucp-200 (letzter Galerie-Lauf) | in Ordnung, alle 6 Varianten: Warmweiß je 5 Bilder, Kaltweiß/Multicolor je 1 eigenes, keine fremde Lichtfarbe |
+
+  Damit sind alle Galerie-Läufe der Asset-Instanz nachgeprüft. Ihre Prüfung der Feature-Bilder (nur Urteil und
+  Ersatzvorschlag) läuft; die Nachprüfung am Samstag folgt nach ihrer letzten Meldung (Nachtrag 2, 6.4).
 
 - **Gefunden an pvc-150g:** Bei Variante 1,8 m oder 2,1 m zeigen Höhe-Kachel, Kennzahl und Technik 1,5 m. Die drei
   Varianten haben kein eigenes `heipard.hoehe_m`, nur das Produkt hat 1.5. Das Theme schaltet richtig um, wie
