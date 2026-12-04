@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Freitag, 04.12.2026, 04:30 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh) steht am Ende.
+**Stand:** Freitag, 04.12.2026, 12:55 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh) und der dritte (04.12. mittags) stehen am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -566,5 +566,169 @@ IT-Tippfehler „PortapBatterie“ (drei BSL-Produkte, steht in Daniels Liste).
 **Bei mir:** Samstag die Launch-Prüfung der ganzen Seite (Teil U 4), danach die Nachprüfung der Bildprodukte
 (Nachtrag 2, 6.4). Den Test für Daniel, sobald du meldest. Sonntag 16 Uhr die Schlussmessung. Montag Teil U 6 mit
 `heipard.com/help` in fünf Sprachen.
+
+Nichts ging an Shenzhen oder Tyler.
+
+---
+
+# Dritter Nachtrag (04.12.2026 mittags)
+
+**Auftrag:** `heipard-theme-nachtrag-3-teil-u.md`. Reihenfolge nach dessen Abschnitt 4. Stand dieses Teils: 12:55 Uhr.
+
+**Kurz:**
+- **„Mit Ring“** (2.1): Die Asset-Instanz hat um 12:34:52 an CTL-210 und CTL-400 `CTL_B2_03` gesetzt. Beide Seiten
+  geprüft, DE und EN. Der Alt-Text am Block beschrieb noch das alte Bild, ich habe ihn nachgezogen.
+- **Test „Feld leeren“** (2.2): an hp-rit-280 (Standard), `feature_b2`. **Nicht sauber:** Der Block bleibt mit Text
+  stehen, daneben eine leere Bildfläche, in allen fünf Sprachen. Die Asset-Instanz hat zurückgesetzt, das Bild ist
+  wieder da. Am Theme habe ich nichts geändert. Die Nahaufnahmen bleiben bis zum Neu-Erzeugen.
+- **Blocktexte** (2.3): hp-bsx-002 nach dem echten Foto neu (eine Lichtlinie statt doppelter Kontur), hp-dgm-048 ohne
+  die karierte Schleife. DE und EN, live seit 12:33 bzw. 12:39, an der Storefront geprüft, in Daniels Liste.
+- **Maße** (1.3): Serienleiste an CTL-210 und die Höhen an pvc-150g stimmen, dazu hp-rmp-180.
+- **Übersetzung** (3): Daniels Liste sagt oben, was nach dem Lauf Handarbeit bleibt. Die Zwischenmessung ist gebaut,
+  der Ausgangsstand von 12:48 hat 0 Befunde. Läufe um 18:00 und Samstag 9:00 sind eingeplant.
+
+## Zeitleiste (Nachtrag 3)
+
+| Uhrzeit | Was |
+|---|---|
+| 12:30 | `git pull` (main 5adefa4, nichts Neues), Shop-Name HeiPard |
+| 12:3x | Prognose aus dem Theme-Code an die Asset-Instanz: Was beim Leeren je Feld und Dramaturgie passiert |
+| 12:32 | Liste Blocktexte hp-dgm-048 vorher/nachher (`ef7db5a`) |
+| 12:33 | hp-dgm-048 DE und EN geschrieben, 12:34 Storefront geprüft |
+| 12:33:59 | Asset-Instanz: Maße an hp-ctl-400-eu-1, Höhen an pvc-150g und hp-rmp-180 |
+| 12:34:52 | Asset-Instanz: `CTL_B2_03` an CTL-210 und CTL-400 |
+| 12:35 | hp-rit-280 vorher gemessen (5 Sprachen mobil, DE/EN Desktop) |
+| 12:35:48 | Asset-Instanz leert `feature_b2` an hp-rit-280 |
+| 12:36 | Maße, Serienleiste und „Mit Ring“ geprüft |
+| 12:36:59 | hp-rit-280 nachher gemessen: nicht sauber, gemeldet |
+| 12:37:38 | Asset-Instanz setzt zurück, 12:38:45 geprüft |
+| 12:38 | Liste hp-bsx-002 und Alt-Text ctl-b2 (`4edff96`) |
+| 12:39 bis 12:40 | hp-bsx-002 und ctl-b2 DE und EN geschrieben, 12:40 Storefront geprüft |
+| 12:4x | Daniels Liste (`2d714b6`) |
+| 12:48 | Zwischenmessung Ausgangsstand, 0 Befunde |
+
+## N3.1 Maße (Abschnitt 1, Punkt 3)
+
+Gesetzt von der Asset-Instanz um 12:33:59. Geprüft am Desktop, je Variante über `?variant=`:
+
+| Produkt | Variante | Kennzahl DE | EN |
+|---|---|---|---|
+| pvc-150g | 1,5 m | 1,5 m Höhe | |
+| pvc-150g | 1,8 m | 1,8 m Höhe | 1.8 m height |
+| pvc-150g | 2,1 m | 2,1 m Höhe | |
+| hp-rmp-180 | 1,8 m | 1,8 m Höhe | |
+| hp-rmp-180 | 2,5 m | 2,5 m Höhe | 2.5 m height |
+
+Serienleiste: An CTL-210 heißt die Karte für ctl-400 jetzt „2,5 m · 400 Lichtpunkte“ (vorher der Produkttitel), EN
+„2.5 m · 400 light points“. An CTL-400 steht ctl-210 mit „1,5 m · 210 Lichtpunkte“. Die Karte zeigt die beleuchtete
+Länge (2,5 m), nicht die Gesamtlänge (5,5 m).
+
+## N3.2 Feature-Bilder und Blocktexte (Abschnitt 2)
+
+**Vorab aus dem Theme-Code (an die Asset-Instanz, damit sie das Testprodukt bewusst wählt).** Was passiert, wenn ein
+Produktfeld leer wird und der Block kein eigenes Bild hat:
+
+| Feld | Seite | Ergebnis |
+|---|---|---|
+| `feature_b2` | Long-Tail (pvc-150g, hp-bsm-002, hp-bsx-002, hp-dgm-048, hp-rsp-180) | Block fällt samt Text weg (Regel der Sektion) |
+| `feature_b2` | Standard und Hero (BSL, CL, OLS-G40, RIT, RNM, UCP, BLM/BLT, CTL) | Block bleibt mit Text, daneben leere 16:9-Fläche |
+| `feature_r2`, `feature_r3` | alle | Block fällt still weg |
+| `feature_r1` | alle | Block bleibt als schmaler Text ohne Bild, keine Lücke |
+| `feature_b1` | alle | B1 bleibt mit leerer Fläche |
+
+**Gruppe 1, „Mit Ring“.** `feature_b2` an hp-ctl-210-eu-1 und hp-ctl-400-eu-1 seit 12:34:52 `CTL_B2_03` (vorher
+`CTL_B2_02`). Geprüft 12:36, DE und EN mobil: 5 Blöcke wie vorher, Block 2 „Mit Ring / With ring“ zeigt `CTL_B2_03`.
+Gefunden: Der Alt-Text steht am Block (`ctl-b2`) und beschrieb das alte Bild („an einer kleinen Tanne vor einer
+Holzwand“). Das neue Bild zeigt die Baumspitze mit grünem Ring vor einem Wohnzimmer mit Kamin. Alt-Text DE und EN
+neu, 12:39/12:40, siehe Liste.
+
+**Test „Feld leeren“, hp-rit-280** (Standard, `feature_b2`, Datei `RIT_B2_01`):
+
+| Messung | Uhrzeit | Ergebnis |
+|---|---|---|
+| vorher | 12:35 | 5 Blöcke in DE, EN, ES, FR, IT (mobil 390), DE/EN Desktop 1440. B2 „Für draußen“ mit Bild |
+| nach dem Leeren | 12:36:59 | **nicht sauber.** B2 bleibt mit Text an Platz 2, daneben leere Fläche mit Schatten: mobil 360×203 in allen fünf Sprachen, Desktop 630×354. Blockzahl 5 überall, B1 vorn, Reihenfolge gleich |
+| nach dem Zurücksetzen | 12:38:45 | `RIT_B2_01` wieder da, 5 Sprachen gleich wie vorher (der erste Abruf 12:38:18 kam noch aus dem Cache) |
+
+Damit gilt Abschnitt 2, Punkt 4: Am Theme ändere ich nichts, die Nahaufnahmen bleiben bis zum Neu-Erzeugen. Die
+Asset-Instanz schlägt Leon vor, die B2-Nahaufnahmen an den drei Long-Tail-Produkten (pvc-150g, hp-bsm-002, hp-bsx-002)
+zu leeren, weil der Block dort ganz wegfällt. Einen zweiten Test macht sie nur mit Leons Wort.
+
+**Blocktexte.** Liste vorher/nachher: `docs/data/teilu-n3-blocktexte.csv` (Rückweg: Werte aus Spalte „vorher“).
+
+| Produkt | Block | Feld | vorher (DE) | nachher (DE) |
+|---|---|---|---|---|
+| hp-bsx-002 | bsx-b2 | Titel | Doppelte Kontur | Eine Linie aus Licht |
+| hp-bsx-002 | bsx-b2 | Text | … mit seiner doppelten Lichtkontur … | Vor dem dunklen Fenster hängt der Stern an seinem Faden, draußen schimmern die Lichter der Stadt. Dicht an dicht sitzen die warmweißen Mikro-LEDs auf dem dünnen Drahtrahmen und ziehen eine Lichtlinie um die fünf Zacken. |
+| hp-bsx-002 | bsx-b2, bsx-r1 | Alt | … mit doppelter Kontur … | ohne die Kontur |
+| hp-dgm-048 | dgm-w1-048-b2 | Titel | Mit karierter Schleife | Aus der Nähe |
+| hp-dgm-048 | dgm-w1-048-b2 | Text | … rot-weiß karierte Schleife … helle Hülle | Auf der kleineren Geschenkbox sitzt eine Schleife, darunter schimmert das Licht durch die Hülle. |
+| hp-dgm-048 | dgm-w1-048-b1 | Alt | … mit rot-weißer Schleife … | … mit Schleife … |
+| CTL-210, CTL-400 | ctl-b2 | Alt | … kleine Tanne vor einer Holzwand … | Baumspitze mit grünem Ring, Wohnzimmer mit Kamin |
+
+- Grundlage hp-bsx-002: das echte Foto `71EPMh0I9bL.jpg` nach Beschreibung der Asset-Instanz (flacher Stern, fünf
+  Zacken, eine Kontur aus dünnem Draht mit Mikro-LEDs dicht an dicht, innen leer, kleiner Ring oben, hängt am Faden).
+  Das Bild am Block (`BSX_B2_02`) zeigt weiter die doppelte Kontur, bis es neu erzeugt ist. Text und Alt-Text nennen
+  sie nicht mehr.
+- Grundlage hp-dgm-048: Laut Asset-Instanz ist die echte Schleife dunkelrot ohne Weiß. Welche verkauft wird, klärt
+  Leon am Karton. Der Text nennt deshalb nur „eine Schleife“, ohne Farbe und Muster, und keine Farbe der Hülle.
+- Zusatz zum Auftrag: Dasselbe Detail stand auch in den Alt-Texten von `bsx-r1` und `dgm-w1-048-b1`. Ich habe sie
+  mitgenommen, weil sie zum selben Block-Inhalt gehören.
+- EN in US-Schreibung, keine Gedankenstriche. ES, FR und IT gab es an diesen Blöcken noch nicht, der Lauf von
+  Translate & Adapt übersetzt also gleich den neuen Text.
+- Storefront DE und EN mobil nach dem Schreiben: hp-dgm-048 12:34, hp-bsx-002 und CTL 12:40. Blockzahl jeweils
+  unverändert (5).
+- **Rest in den Galerie-Alt-Texten (Bereich der Asset-Instanz):** HP-BSX-002_GAL_02 („doppelter Kontur“) und ein
+  Galeriebild an hp-dgm-048 („rot-weißer Schleife“), jeweils DE und EN. Die Asset-Instanz darf Medien-Alt-Texte und
+  hp-dgm-048 nach Auftrag 44 nicht anfassen. Sie gibt meine Formulierungen als Vorschlag an Leon weiter.
+
+## N3.3 Übersetzung über Translate & Adapt (Abschnitt 3)
+
+- **Repo (3.1):** `git pull` vor jedem Commit. Seit 12:30 kam nichts vom Shop ins Repo. ES, FR und IT habe ich nicht
+  angefasst.
+- **Daniels Liste (3.5), `2d714b6`:** Oben steht jetzt, was nach dem Lauf Handarbeit bleibt:
+  - 45 Sprachschlüssel mit englischem Platzhalter (15 Kopf und Fuß, 30 Hilfe-Seite), dazu der veraltete Seitentitel
+    der Hilfe-Seite. SEO-Titel und SEO-Beschreibung der Hilfe-Seite fehlen, die füllt der Lauf vermutlich.
+  - der Abschnitt „Genau so übernehmen“,
+  - die Rechtstexte.
+  
+  Die 8 Zeilen der neuen Blocktexte haben den neuen deutschen Text und den Hinweis „DE neu 04.12.“.
+- **Zwischenmessung (3.2):** zehn Produkte aus zehn Familien, je DE, EN, ES, FR und IT am Desktop: hp-ctl-210-eu-1,
+  hp-sblb-100l-ww-new, hp-bsl-100-1p, hp-cl-1-eu, hp-csl-200-c, hp-ol-30, pvc-150g, hp-dfm-400-eu-2, hp-isl-264,
+  hp-rit-280.
+  - Geprüft wird gegen DE: Blockfolge mit Layout (Vollbild, Bild-Text-Zeile samt Variante, Bausteine), Karten der
+    Serienleiste, Zeitband (Knöpfe, Ansichten) und Symbole (Fingerabdruck des SVG je Kachel).
+  - Dazu sichtbare Codes in allen Sprachen: Entitäten wie `&#39;`, „translation missing“, Liquid-Fehler, Klammern,
+    Platzhalter, Sprachschlüssel, `gid://`, Steuerwerte.
+  - Den EN-Text der Seiten vergleiche ich gegen den Ausgangsstand (3.3).
+  - Ausgangsstand 12:48 bis 12:49: **0 Befunde.** ES, FR und IT zeigen in allen zehn Produkten dieselbe Blockfolge wie
+    DE.
+  - Läufe 18:00 und Samstag 9:00 sind in dieser Sitzung eingeplant.
+- **EN (3.3):** Meine EN-Schreibvorgänge seit 05:00 (nur die Blocktexte oben) habe ich der Asset-Instanz genannt. Sie
+  zählen bei ihrer Wache nicht als fremde Änderung.
+
+## Commits (dritter Nachtrag)
+
+| Commit | Inhalt |
+|---|---|
+| `ef7db5a` | Liste Blocktexte hp-dgm-048 (vor dem Schreiben) |
+| `4edff96` | Liste Blocktexte hp-bsx-002, Alt-Text ctl-b2 (vor dem Schreiben) |
+| `2d714b6` | Daniels Liste: Ablauf Translate & Adapt, neue DE-Texte |
+
+Keine Theme-Datei geändert.
+
+## Offen nach dem dritten Nachtrag
+
+**Bei Leon:**
+1. Satz für Amazon-Käufer und Empfänger des Formulars (Nachtrag 3, 1.2).
+2. Long-Tail-Vorschlag der Asset-Instanz: B2-Nahaufnahmen an pvc-150g, hp-bsm-002, hp-bsx-002 leeren (der Block fällt
+   dort ganz weg).
+3. Galerie-Alt-Texte HP-BSX-002_GAL_02 und hp-dgm-048 (Vorschlag über die Asset-Instanz).
+4. hp-dgm-048: welche Schleife am Karton.
+5. Vorschau-Theme #200416035149 löschen (Leon oder Asset-Instanz mit Freigabe).
+
+**Bei mir:** 18:00 und Samstag 9:00 Zwischenmessung. Samstag Launch-Prüfung DE und EN mit Nachprüfung der
+Bildprodukte. Nach jeder Fertig-Meldung einer Sprache der Lauf nach Nachtrag 1, 5.2. Sonntag 16:00 Schlussmessung.
+Montag Teil U 6 mit `heipard.com/help`.
 
 Nichts ging an Shenzhen oder Tyler.
