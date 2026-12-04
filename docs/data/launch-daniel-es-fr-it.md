@@ -1,6 +1,6 @@
 # Liste für Daniel: Spanisch, Französisch und Italienisch vor dem Launch
 
-**Stand:** Freitag, 04.12.2026, 02:50 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
+**Stand:** Freitag, 04.12.2026, 04:25 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
 **Neu seit der ersten Fassung (04.12. nachts):**
 - Die festen Texte im Kopf und Fuß stehen jetzt in 15 Sprachschlüsseln (`heipard.mega_menu.*`,
@@ -10,6 +10,9 @@
   endgültigen deutschen Text. Du kannst sie übersetzen.
 - `vam-frage-1` ist bis zu Tylers Antwort nicht mehr auf der Seite. Die zwei Zeilen sind raus.
 - Rechtstexte: Leon korrigiert zuerst die deutschen Fassungen. Bis er Bescheid gibt, bitte nicht übersetzen.
+- Neu um 04:15: Seite „Hilfe & Kontakt“ (Ziel des QR-Codes heipard.com/help). 30 Sprachschlüssel (`heipard.hilfe.*`,
+  `heipard.kontakt.zeiten`, die Servicezeiten im Fuß kommen jetzt auch von dort) und Seitentitel, SEO-Titel und
+  SEO-Beschreibung der Seite. Dazu ein Tippfehler im IT-Lieferumfang („PortapBatterie“, 3 Zeilen).
 
 **Für:** Daniel. HeiPard geht am Montag, 07.12., als Showroom live (ohne Preise, ohne Kauf). ES, FR und IT sollen bis
 dahin fertig sein.
@@ -46,12 +49,13 @@ nach Rang und Bereich. Innerhalb eines Bereichs stehen die Zeilen zuerst, die ma
 | Rang | Inhalt | Zeilen | davon an der Storefront gesehen | ES fehlt / veraltet / falsch | FR fehlt / veraltet / falsch | IT fehlt / veraltet / falsch |
 |---|---|---|---|---|---|---|
 | 1 | Rechtstexte, Trust-Leiste, falsche Zusagen, Platzhalter | 11 | 11 | 1 / 6 / 1 | 3 / 4 / 4 | 1 / 6 / 1 |
-| 2 | Navigation, Knöpfe, Kopf und Fuß, Filter, Serienleiste | 30 | 20 | 2 / 6 / 19 | 2 / 5 / 20 | 2 / 6 / 19 |
+| 2 | Navigation, Knöpfe, Kopf und Fuß, Hilfe-Seite, Filter, Serienleiste | 62 | 52 | 4 / 6 / 49 | 4 / 5 / 50 | 4 / 6 / 49 |
 | 3 | Titel und SEO-Titel | 5 | 5 | 0 / 3 / 1 | 0 / 2 / 2 | 0 / 3 / 1 |
-| 4 | Beschreibungen, Blöcke, Fragen, Pflege-Texte, Alt-Texte | 2860 | 2766 | 2799 / 60 / 0 | 2799 / 59 / 1 | 2799 / 60 / 0 |
-| | **Summe** | **2906** | **2802** | | | |
+| 4 | Beschreibungen, Blöcke, Fragen, Pflege-Texte, Alt-Texte, Lieferumfang | 2863 | 2766 | 2799 / 60 / 0 | 2799 / 59 / 1 | 2799 / 60 / 3 |
+| | **Summe** | **2941** | **2834** | | | |
 
-In Rang 2 zählen die 15 neuen Sprachschlüssel als „falsch“, weil dort bis zu deiner Übersetzung Englisch steht.
+In Rang 2 zählen die 45 neuen Sprachschlüssel (Kopf und Fuß, Hilfe-Seite) als „falsch“, weil dort bis zu deiner
+Übersetzung Englisch steht.
 
 „fehlt“: Es gibt keine Übersetzung. Die Seite zeigt dann den deutschen Text. „veraltet“: Die Seite zeigt eine alte
 Übersetzung, deren deutscher Text sich inzwischen geändert hat. „falsch“: Die Übersetzung ist da, hat aber einen der
@@ -66,12 +70,14 @@ Je Bereich:
 | 1 | Kopf und Fuß | 1 | 1 |
 | 1 | Texte Startseite und Vorlagen | 1 | 1 |
 | 2 | Navigation | 1 | 1 |
-| 2 | Kopf und Fuß | 2 | 2 |
+| 2 | Kopf und Fuß | 1 | 1 |
 | 2 | Knöpfe | 1 | 1 |
 | 2 | Knöpfe und Bedienung | 7 | 0 |
 | 2 | Filter | 1 | 1 |
 | 2 | Produktseite Versand | 3 | 0 |
 | 2 | Kopf und Fuß (neue Sprachschlüssel) | 15 | 15 |
+| 2 | Seite Hilfe & Kontakt (neue Sprachschlüssel) | 30 | 30 |
+| 2 | Seite Hilfe & Kontakt | 3 | 3 |
 | 3 | Titel Startseite und Vorlagen | 5 | 5 |
 | 4 | Produktbeschreibung | 47 | 47 |
 | 4 | Texte Startseite und Vorlagen | 4 | 4 |
@@ -80,6 +86,7 @@ Je Bereich:
 | 4 | Fragen | 380 | 349 |
 | 4 | Pflege-Texte | 9 | 7 |
 | 4 | Alt-Texte | 1429 | 1421 |
+| 4 | Lieferumfang | 3 | 0 |
 
 ## Was du zuerst angehen solltest
 
@@ -101,7 +108,10 @@ Je Bereich:
 - **Fuß:** Die Markenzeile nennt auf FR ebenfalls den „Bas-Rhin“.
 - **Trust-Leiste, Kachel 1, FR:** „J'arrive tout de suite“ heißt „Ich komme sofort“ (deutsch „Schnell bei dir“).
 
-**Rang 2 (30 Zeilen):**
+**Rang 2 (62 Zeilen):**
+- **Seite Hilfe & Kontakt (33 Zeilen):** Die Seite ist das Ziel des QR-Codes auf der Verpackung, Besucher aus
+  Spanien, Frankreich und Italien landen dort. 30 Sprachschlüssel (heute Englisch) und Seitentitel, SEO-Titel und
+  SEO-Beschreibung der Seite `contact` (heute Titel alt übersetzt, SEO fehlt). Bitte früh übersetzen.
 - **Kopf und Fuß, neue Sprachschlüssel (15 Zeilen):** die Unterzeilen im Mega-Menü („Der Allrounder für drinnen &
   draußen“, „Lange Tafeln, warmes Licht“ …), die Anzahl „46 Produkte“ (Einzahl `one` und Mehrzahl `other`),
   „Bestseller entdecken“, „Alle Lichterketten ansehen“ und die Copyright-Zeile. In Translate & Adapt unter Theme bei
@@ -133,7 +143,7 @@ Je Bereich:
 
 Produkttitel und SEO-Titel sind in allen drei Sprachen aktuell.
 
-**Rang 4 (2860 Zeilen):** Hier liegt die meiste Arbeit. Drei Bereiche gab es auf ES, FR und IT noch nie:
+**Rang 4 (2863 Zeilen):** Hier liegt die meiste Arbeit. Drei Bereiche gab es auf ES, FR und IT noch nie:
 - Feature-Blöcke und Set-Überschriften: 988 Felder, davon 134 Überschriften der Sets.
 - Fragen und Antworten: 380 Felder (190 Fragen, je Frage und Antwort).
 - Alt-Texte der Bilder: 1429 Felder.
