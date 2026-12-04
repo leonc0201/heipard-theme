@@ -1,6 +1,15 @@
 # Liste für Daniel: Spanisch, Französisch und Italienisch vor dem Launch
 
-**Stand:** Donnerstag, 03.12.2026, 13:15 Uhr (deutsche Zeit).
+**Stand:** Freitag, 04.12.2026, 03:10 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
+
+**Neu seit der ersten Fassung (04.12. nachts):**
+- Die festen Texte im Kopf und Fuß stehen jetzt in 15 Sprachschlüsseln (`heipard.mega_menu.*`,
+  `heipard.footer.copyright`), die du übersetzen kannst. Bis dahin steht dort auf ES, FR und IT der englische Text.
+- `heipard.dramaturgie` ist seit 02:31 Uhr in allen Sprachen wieder der Code. Die 107 Zeilen sind raus.
+- Pflege-Texte `kat-weihnachtsbaum` (jetzt der Text für den Lichterkegel hp-rsp-180) und `kat-kunstbaum` haben ihren
+  endgültigen deutschen Text. Du kannst sie übersetzen.
+- `vam-frage-1` ist bis zu Tylers Antwort nicht mehr auf der Seite. Die zwei Zeilen sind raus.
+- Rechtstexte: Leon korrigiert zuerst die deutschen Fassungen. Bis er Bescheid gibt, bitte nicht übersetzen.
 
 **Für:** Daniel. HeiPard geht am Montag, 07.12., als Showroom live (ohne Preise, ohne Kauf). ES, FR und IT sollen bis
 dahin fertig sein.
@@ -37,10 +46,12 @@ nach Rang und Bereich. Innerhalb eines Bereichs stehen die Zeilen zuerst, die ma
 | Rang | Inhalt | Zeilen | davon an der Storefront gesehen | ES fehlt / veraltet / falsch | FR fehlt / veraltet / falsch | IT fehlt / veraltet / falsch |
 |---|---|---|---|---|---|---|
 | 1 | Rechtstexte, Trust-Leiste, falsche Zusagen, Platzhalter | 11 | 11 | 1 / 6 / 1 | 3 / 4 / 4 | 1 / 6 / 1 |
-| 2 | Navigation, Knöpfe, Showroom-Kasten, Filter, Serienleiste | 139 | 22 | 2 / 6 / 128 | 2 / 5 / 43 | 2 / 6 / 42 |
+| 2 | Navigation, Knöpfe, Kopf und Fuß, Filter, Serienleiste | 30 | 20 | 2 / 6 / 19 | 2 / 5 / 20 | 2 / 6 / 19 |
 | 3 | Titel und SEO-Titel | 5 | 5 | 0 / 3 / 1 | 0 / 2 / 2 | 0 / 3 / 1 |
-| 4 | Beschreibungen, Blöcke, Fragen, Pflege-Texte, Alt-Texte | 2862 | 2768 | 2801 / 60 / 0 | 2801 / 59 / 1 | 2801 / 60 / 0 |
-| | **Summe** | **3017** | **2806** | | | |
+| 4 | Beschreibungen, Blöcke, Fragen, Pflege-Texte, Alt-Texte | 2860 | 2766 | 2799 / 60 / 0 | 2799 / 59 / 1 | 2799 / 60 / 0 |
+| | **Summe** | **2906** | **2802** | | | |
+
+In Rang 2 zählen die 15 neuen Sprachschlüssel als „falsch“, weil dort bis zu deiner Übersetzung Englisch steht.
 
 „fehlt“: Es gibt keine Übersetzung. Die Seite zeigt dann den deutschen Text. „veraltet“: Die Seite zeigt eine alte
 Übersetzung, deren deutscher Text sich inzwischen geändert hat. „falsch“: Die Übersetzung ist da, hat aber einen der
@@ -59,15 +70,14 @@ Je Bereich:
 | 2 | Knöpfe | 1 | 1 |
 | 2 | Knöpfe und Bedienung | 7 | 0 |
 | 2 | Filter | 1 | 1 |
-| 2 | Steuerwerte | 107 | 0 |
 | 2 | Produktseite Versand | 3 | 0 |
-| 2 | Nur an der Storefront (im Theme-Code) | 17 | 17 |
+| 2 | Kopf und Fuß (neue Sprachschlüssel) | 15 | 15 |
 | 3 | Titel Startseite und Vorlagen | 5 | 5 |
 | 4 | Produktbeschreibung | 47 | 47 |
 | 4 | Texte Startseite und Vorlagen | 4 | 4 |
 | 4 | SEO-Beschreibung | 3 | 3 |
 | 4 | Feature-Blöcke | 988 | 935 |
-| 4 | Fragen | 382 | 351 |
+| 4 | Fragen | 380 | 349 |
 | 4 | Pflege-Texte | 9 | 7 |
 | 4 | Alt-Texte | 1429 | 1421 |
 
@@ -91,16 +101,12 @@ Je Bereich:
 - **Fuß:** Die Markenzeile nennt auf FR ebenfalls den „Bas-Rhin“.
 - **Trust-Leiste, Kachel 1, FR:** „J'arrive tout de suite“ heißt „Ich komme sofort“ (deutsch „Schnell bei dir“).
 
-**Rang 2 (139 Zeilen):**
-- **Steuerwerte (`heipard.dramaturgie`, 107 Zeilen):** Bitte **nicht übersetzen**. Auf ES steht an 86 Produkten
-  „estándar“ und an 21 „héroe“, auf FR „héros“, auf IT „eroe“. Das Theme vergleicht den Wert, deshalb zeigen ES, FR und
-  IT an den 21 Hero-Produkten weniger Feature-Blöcke als DE. Gemessen am 03.12.: hp-ctl-210-eu-1 hat dort 6 statt 7,
-  hp-dfm-600 7 statt 9. Zurücksetzen musst du sie nicht: Das macht nach Leons Entscheidung die Asset-Instanz, wie am
-  03.12. bei `heipard.familie`.
-- **Feste Texte im Kopf und Fuß (17 Zeilen):** die Unterzeilen im Mega-Menü („Der Allrounder für drinnen &
-  draußen“, „Lange Tafeln, warmes Licht“ …), die Angabe „46 Produkte“, „Bestseller entdecken“ und die Copyright-Zeile.
-  Sie stehen fest im Theme-Code und erscheinen nicht in Translate & Adapt. Erst wenn Leon eine Theme-Änderung freigibt,
-  bekommst du dafür Sprachschlüssel.
+**Rang 2 (30 Zeilen):**
+- **Kopf und Fuß, neue Sprachschlüssel (15 Zeilen):** die Unterzeilen im Mega-Menü („Der Allrounder für drinnen &
+  draußen“, „Lange Tafeln, warmes Licht“ …), die Anzahl „46 Produkte“ (Einzahl `one` und Mehrzahl `other`),
+  „Bestseller entdecken“, „Alle Lichterketten ansehen“ und die Copyright-Zeile. In Translate & Adapt unter Theme bei
+  den Sprachtexten, Schlüssel `heipard.mega_menu.*` und `heipard.footer.copyright`. Heute steht dort auf ES, FR und IT
+  der englische Text. Platzhalter wie `{{ count }}`, `{{ title }}` und `{{ year }}` bitte unverändert lassen.
 - **Zeitband (Timer-Block):** Die Sprachtexte `heipard.blocks.zeitband.on.one`, `on.other`, `off.one` und `off.other`
   sind falsch, auf ES, FR und IT:
   - Teils bricht der Satz ab: ES „{{ count }} horas en“, FR „{{ count }} heures à“, IT „{{ count }} ore a“.
@@ -127,14 +133,15 @@ Je Bereich:
 
 Produkttitel und SEO-Titel sind in allen drei Sprachen aktuell.
 
-**Rang 4 (2862 Zeilen):** Hier liegt die meiste Arbeit. Drei Bereiche gab es auf ES, FR und IT noch nie:
+**Rang 4 (2860 Zeilen):** Hier liegt die meiste Arbeit. Drei Bereiche gab es auf ES, FR und IT noch nie:
 - Feature-Blöcke und Set-Überschriften: 988 Felder, davon 134 Überschriften der Sets.
-- Fragen und Antworten: 382 Felder (191 Fragen, je Frage und Antwort).
+- Fragen und Antworten: 380 Felder (190 Fragen, je Frage und Antwort).
 - Alt-Texte der Bilder: 1429 Felder.
 
 Dazu kommen:
 - 47 Produktbeschreibungen, davon 46 veraltet (meist nur ein geänderter Satz, siehe Hinweise in Teil Q bis S).
-- Pflege-Texte: 9 (7 veraltet, kat-camping und kat-kunstbaum fehlen).
+- Pflege-Texte: 9 (7 veraltet, kat-camping und kat-kunstbaum fehlen). kat-weihnachtsbaum hat seit 04.12. einen
+  ganz neuen deutschen Text (Lichterkegel), die alte Übersetzung passt dort nicht mehr.
 - Texte der Startseite und SEO-Beschreibungen.
 
 Alt-Texte sieht man nicht. Sie zählen für Screenreader und die Bildsuche, deshalb kannst du sie als Letztes übersetzen.
@@ -168,14 +175,12 @@ Alt-Texte sieht man nicht. Sie zählen für Screenreader und die Bildsuche, desh
 ## Bitte beachten
 
 1. **Nicht übersetzen:** `heipard.dramaturgie`, `heipard.familie`, `heipard.ausfuehrung`. Das sind Steuerwerte, sie
-   müssen in jeder Sprache gleich dem deutschen Wert sein. `familie` ist seit 03.12. 12:42 Uhr in allen Sprachen
-   richtig.
-2. **Noch warten:**
-   - **kat-weihnachtsbaum und kat-kunstbaum:** Ihr deutscher Text ändert sich bis Samstag, 05.12. (Teil U, Abschnitt 3).
-   - **vam-frage-1 (Frage und Antwort):** Der deutsche Text ist noch nicht belegt (Hinweis „Erst übersetzen, wenn DE
-     geklärt ist“).
-
-   Leon gibt dir Bescheid, sobald sich daran etwas ändert.
+   müssen in jeder Sprache gleich dem deutschen Wert sein. `familie` ist seit 03.12. 12:42 Uhr, `dramaturgie` seit
+   04.12. 02:31 Uhr in allen Sprachen richtig. Bitte auch die Codes in Feature-Blöcken nicht übersetzen (Felder
+   `layout`, `variant`, `media_type`, `media_side`, `overlay_theme`, in `data` alles außer `labels`) und in Antworten den
+   Platzhalter `{lieferumfang}` stehen lassen.
+2. **Noch warten:** Rechtstexte (5 Zeilen in Rang 1). Leon korrigiert zuerst die deutschen Fassungen und gibt dir
+   Bescheid.
 3. **Translate & Adapt füllt selbst nach:** Fehlende Übersetzungen werden von Zeit zu Zeit maschinell ergänzt. Das hat
    auch die Fehler „Multicolor彩在线“ und „Tribunal Superior de Justicia“ gebracht. Sieh vor dem Übersetzen nach, ob
    schon etwas eingetragen ist, und prüf maschinelle Texte.
