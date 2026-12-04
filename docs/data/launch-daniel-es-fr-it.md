@@ -1,6 +1,6 @@
 # Liste für Daniel: Spanisch, Französisch und Italienisch vor dem Launch
 
-**Stand:** Freitag, 04.12.2026, 12:50 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
+**Stand:** Freitag, 04.12.2026, 15:15 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
 **Neu am 04.12. mittags: Du übersetzt mit Translate & Adapt.** Der Lauf über den ganzen Shop füllt, was fehlt, und
 erneuert veraltete Maschinenübersetzungen. Von Hand eingetragene oder bearbeitete Übersetzungen ändert er nicht. Was
@@ -21,6 +21,11 @@ nicht hat: hp-bsx-002 „Doppelte Kontur“ (der Stern hat eine Kontur) und hp-d
 Schleife verkauft wird, klärt Leon am Karton). Titel, Text und Alt-Texte sind neu, dazu der Alt-Text am Block „Mit
 Ring“ (CTL-210, CTL-400, neues Bild). Die 8 Zeilen tragen in der CSV den Hinweis „DE neu 04.12.“. Übersetzungen gab es
 dort noch nicht, der Lauf übersetzt also schon den neuen Text.
+
+**Drei Blöcke nicht mehr sichtbar (seit 15:03 bis 15:05).** An hp-bsx-002, hp-bsm-002 und pvc-150g ist der zweite
+Block (B2: „Eine Linie aus Licht“, „Der Hirsch im Fenster“, „Auf dem Holzkreuz“) auf Leons Entscheidung ausgeblendet.
+Die 9 Zeilen dazu in der CSV (`bsx-b2`, `bsm…-b2`, `pvc…-b2`) musst du nicht prüfen. Übersetzt der Lauf sie, schadet
+das nicht.
 
 **Neu seit der ersten Fassung (04.12. nachts):**
 - Die festen Texte im Kopf und Fuß stehen jetzt in 15 Sprachschlüsseln (`heipard.mega_menu.*`,

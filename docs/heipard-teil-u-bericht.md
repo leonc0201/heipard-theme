@@ -573,7 +573,7 @@ Nichts ging an Shenzhen oder Tyler.
 
 # Dritter Nachtrag (04.12.2026 mittags)
 
-**Auftrag:** `heipard-theme-nachtrag-3-teil-u.md`. Reihenfolge nach dessen Abschnitt 4. Stand dieses Teils: 12:55 Uhr.
+**Auftrag:** `heipard-theme-nachtrag-3-teil-u.md`. Reihenfolge nach dessen Abschnitt 4. Stand dieses Teils: 15:15 Uhr (Leons Entscheidungen in N3.4).
 
 **Kurz:**
 - **„Mit Ring“** (2.1): Die Asset-Instanz hat um 12:34:52 an CTL-210 und CTL-400 `CTL_B2_03` gesetzt. Beide Seiten
@@ -707,6 +707,52 @@ zu leeren, weil der Block dort ganz wegfällt. Einen zweiten Test macht sie nur 
 - **EN (3.3):** Meine EN-Schreibvorgänge seit 05:00 (nur die Blocktexte oben) habe ich der Asset-Instanz genannt. Sie
   zählen bei ihrer Wache nicht als fremde Änderung.
 
+## N3.4 Leons Entscheidungen (04.12. nachmittags)
+
+**1. Long-Tail B2 leeren.** Die Asset-Instanz hat das Produktfeld `heipard.feature_b2` geleert. Die Variantenfelder
+waren überall leer. Das Theme prüft auf Long-Tail nur das Produktfeld und blendet dann jeden `media_text`-Block aus,
+auch einen mit eigenem Bild. R1 (Typ `text`) und die Szenen bleiben.
+
+| Produkt | geleert | gemessen | Blöcke vorher → nachher | Ergebnis |
+|---|---|---|---|---|
+| hp-bsx-002 (Test) | 15:03 | 15:03:29 bis 15:03:56 | 8 → 7 | sauber |
+| hp-bsm-002 | 15:05 | 15:05:21 bis 15:06:12 | 7 → 6 | sauber |
+| pvc-150g | 15:05 | 15:05:21 bis 15:06:12 | 10 → 9 | sauber, Serienleiste weiter 3 Karten |
+
+- Gemessen in DE, EN, ES, FR und IT am Desktop, dazu DE und EN mobil. Vorher-Stand 14:54 bis 14:55.
+- B2 fehlt jeweils samt Text („Eine Linie aus Licht“, „Der Hirsch im Fenster“, „Auf dem Holzkreuz“). Es gibt keine
+  leere Fläche und B1 bleibt vorn.
+- Die Abstände zwischen den Zeilen sind gleichmäßig: Desktop 54 px wie auf einer ungeleerten Seite, mobil 34 px. Es gibt
+  keine Lücke.
+- Keine sichtbaren Codes.
+- Den Rückweg hält die Asset-Instanz in `reports/_work/a44_b2_rueck.json`.
+- Daniels Liste sagt, dass er die 9 Zeilen dieser Blöcke nicht prüfen muss.
+- Für die Zwischenmessung: pvc-150g hat ab jetzt 9 Blöcke. Im EN-Vergleich gegen 12:48 fehlen dort zwei Zeilen, nämlich
+  Titel und Text von B2. Das ist kein Befund.
+
+**2. Alt-Texte.** Leon ist mit den zwei zusätzlich korrigierten Alt-Texten (`bsx-r1`, `dgm-w1-048-b1`) einverstanden.
+Die zwei Galerie-Alt-Texte hat die Asset-Instanz um 15:03/15:04 mit meinen Formulierungen gesetzt (DE per
+`fileUpdate`, EN per `translationsRegister`):
+- `HP-BSX-002_GAL_02`
+- `HP-DGM-048_GAL_02`
+
+Geprüft an der Storefront in DE und EN: Beide kommen wörtlich an. „doppelt“, „Kontur“, „rot-weiß“, „kariert“ und die
+EN-Entsprechungen stehen auf beiden Seiten nirgends mehr.
+
+**3. 30 Maß-Fälle.** Die Liste der Asset-Instanz liegt in `docs/data/teilu-n3-masse-30-faelle.md`:
+- 12 Fälle mit einem Wert an allen Varianten und leerem Produktfeld,
+- 12 Fälle mit einem Wert nur am Produkt bei unterschiedlichen Varianten,
+- 6 Fälle mit Werten nur an einem Teil der Varianten.
+
+Gesetzt ist nichts. Ich prüfe die Fälle Samstag in der Launch-Prüfung an der Storefront. Nur Fälle mit falschem oder
+fehlendem Wert gehen mit Seite, Sprache, Ist und Soll an die Asset-Instanz.
+
+**4.** Der Satz für Amazon-Käufer und der Empfänger des Formulars sind weiter bei Leon.
+
+**Rechtstexte.** Die Asset-Instanz hat in ihrer Messung m1 gesehen, dass an Datenschutz, Widerruf und Versand neue Texte
+geschrieben wurden: EN um 13:05/13:06, FR und teils ES/IT um 13:07/13:08. Das war nicht ich, Rechtstexte fasse ich
+nicht an. Die Asset-Instanz hat es Leon gemeldet.
+
 ## Commits (dritter Nachtrag)
 
 | Commit | Inhalt |
@@ -721,14 +767,17 @@ Keine Theme-Datei geändert.
 
 **Bei Leon:**
 1. Satz für Amazon-Käufer und Empfänger des Formulars (Nachtrag 3, 1.2).
-2. Long-Tail-Vorschlag der Asset-Instanz: B2-Nahaufnahmen an pvc-150g, hp-bsm-002, hp-bsx-002 leeren (der Block fällt
-   dort ganz weg).
-3. Galerie-Alt-Texte HP-BSX-002_GAL_02 und hp-dgm-048 (Vorschlag über die Asset-Instanz).
-4. hp-dgm-048: welche Schleife am Karton.
-5. Vorschau-Theme #200416035149 löschen (Leon oder Asset-Instanz mit Freigabe).
+2. hp-dgm-048: welche Schleife am Karton.
+3. Vorschau-Theme #200416035149 löschen (Leon oder Asset-Instanz mit Freigabe).
+4. Wer die Rechtstexte um 13:05 bis 13:08 neu geschrieben hat (Meldung der Asset-Instanz).
 
-**Bei mir:** 18:00 und Samstag 9:00 Zwischenmessung. Samstag Launch-Prüfung DE und EN mit Nachprüfung der
-Bildprodukte. Nach jeder Fertig-Meldung einer Sprache der Lauf nach Nachtrag 1, 5.2. Sonntag 16:00 Schlussmessung.
-Montag Teil U 6 mit `heipard.com/help`.
+Erledigt seit 15:00: Long-Tail B2 (N3.4, 1), Galerie-Alt-Texte (N3.4, 2).
+
+**Bei mir:**
+- 18:00 und Samstag 9:00 Zwischenmessung.
+- Samstag Launch-Prüfung DE und EN, mit Nachprüfung der Bildprodukte und den 30 Maß-Fällen.
+- Nach jeder Fertig-Meldung einer Sprache der Lauf nach Nachtrag 1, 5.2.
+- Sonntag 16:00 Schlussmessung.
+- Montag Teil U 6 mit `heipard.com/help`.
 
 Nichts ging an Shenzhen oder Tyler.
