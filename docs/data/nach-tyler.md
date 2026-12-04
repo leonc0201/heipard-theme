@@ -32,3 +32,18 @@ Hinweise:
 
 Bestätigt Tyler die 40 m, bleibt DE unverändert und EN wird gesetzt. Nennt er einen anderen Wert, ändern sich DE und EN,
 und die Asset-Instanz zieht `gesamtlaenge_m` nach.
+
+### Wieder anhängen (seit Teil U, Nachtrag Abschnitt 4, 04.12.2026)
+
+Leon hat entschieden, dass vam-frage-1 bis zu Tylers Antwort nicht auf der Seite steht. Sie ist aus der Fragenliste von
+hp-vam-400l-eu-1 genommen, das Metaobjekt bleibt unverändert bestehen (DE wie oben, ohne Übersetzung).
+
+| Feld | vorher | nachher (bis Tyler) |
+|---|---|---|
+| `heipard.fragen` an hp-vam-400l-eu-1 (Metafeld gid://shopify/Metafield/64937932292429) | `["gid://shopify/Metaobject/481770602829","gid://shopify/Metaobject/481770635597"]` (vam-frage-1, vam-frage-2) | `["gid://shopify/Metaobject/481770635597"]` (vam-frage-2) |
+
+**Wieder anhängen nach Tylers Antwort:** zuerst DE und EN von vam-frage-1 nach seinem Wert setzen (siehe oben), dann
+`heipard.fragen` an hp-vam-400l-eu-1 auf den Wert „vorher“ zurücksetzen. Dann wieder zwei Zeilen (frage, antwort) in
+Daniels Liste.
+
+**Rückweg ohne Tyler** (falls Leon es anders entscheidet): `heipard.fragen` auf den Wert „vorher“ setzen.
