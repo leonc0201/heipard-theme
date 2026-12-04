@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Freitag, 04.12.2026, 03:00 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben.
+**Stand:** Freitag, 04.12.2026, 04:30 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh) steht am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -265,5 +265,292 @@ Weitere Beobachtungen für Samstag, nur zum Melden:
 - Samstag: Launch-Prüfung der ganzen Seite (Teil U 4).
 - Sonntag, 16 Uhr: Schlussmessung (Nachtrag 5.4).
 - Montag: Prüfung nach dem Domainwechsel (Teil U 6).
+
+Nichts ging an Shenzhen oder Tyler.
+
+
+---
+
+# Zweiter Nachtrag (04.12.2026 früh)
+
+**Auftrag:** `heipard-theme-nachtrag-2-teil-u.md`. Reihenfolge nach dessen Abschnitt 8. Stand dieses Teils: 04:30 Uhr.
+
+**Kurz:**
+- **`&#39;` auf FR/IT** (Abschnitt 2): live seit 03:45. Vorher 84 sichtbare Entitäten in 20 von 70 Ansichten, jetzt 0. DE und EN unverändert.
+- **Mega-Menü** (Abschnitt 3): live seit 04:02. Kein Menüpunkt bricht mehr um, in 5 Sprachen und 3 Breiten. DE ist pixelgleich. Das blasse Panel war ein Effekt der Aufnahme.
+- **Stromquelle und „nicht enthalten“ sprachfest** (Abschnitt 4): live seit 04:08. Zeitband auf FR/IT wieder da, Symbole und Häkchen stimmen in allen Sprachen.
+- **Seite „Hilfe & Kontakt“** (Abschnitt 5): live seit 04:13 unter `/pages/contact`, `/help` leitet in allen Sprachpfaden dorthin.
+  - Kontaktdaten kommen aus einer Quelle für Fuß und Seite.
+  - Der Testversand scheitert am Bot-Schutz von Shopify, **Leon testet am Handy**.
+  - Formular-Mails gehen an **info@heipard.com**.
+- **Bilder** (Abschnitt 6): Liste der Feature-Bilder an die Asset-Instanz geschickt. Nach jeder ihrer vier Meldungen die betroffenen Produkte live geprüft, alles in Ordnung.
+- **Vorschau-Theme:** #200416035149 „zz-vorschau Teil U Sprachschlüssel (kann weg)“, für diesen Nachtrag weiter genutzt. Es enthält eine Testvorlage `templates/page.zzesc.liquid` (nur dort, das Löschen lehnt der Connector ab). Zum Löschen im Admin.
+
+## Zeitleiste
+
+| Uhrzeit | Was |
+|---|---|
+| 03:28 | `git pull` (main 3e8559a), Shop-Name HeiPard |
+| 03:3x | Vorschau-Test: `t` maskiert die ganze Ausgabe samt eingesetzter Werte, `image_tag` maskiert den Alt-Text selbst |
+| 03:45:42 | Abschnitt 2 live (`70840c1`), 34 Prüfsummen 03:45:49 bis :53 gleich `main` |
+| 03:43:16 | Asset-Instanz löst G40-/RNM-Nahaufnahmen; 14 Produkte live geprüft |
+| 03:5x | Liste der Feature-Bilder an die Asset-Instanz (`teilu-blockbilder.csv`) |
+| 04:00 | Weiterleitung `/help` angelegt, 8 Aufrufe geprüft |
+| 04:02:44 | Abschnitt 3 live (`c679f48`), Prüfsumme 04:02:51 |
+| 04:08:57 | Abschnitt 4 live (`e2b2189` plus Doku), 9 Prüfsummen 04:09:03 bis :04 |
+| 04:13:44 | Abschnitt 5 live (`ca98a6d` bis `dbb1eca`), 13 Prüfsummen 04:13:51 bis :55 |
+| 04:14 | Seitentitel, SEO-Titel und SEO-Beschreibung der Seite `contact`, DE und EN |
+| 04:16 bis 04:18 | Testversand, gestoppt vom Bot-Schutz (hCaptcha) |
+| 04:21 | Daniels Liste ergänzt (`f98bc26`) |
+| 04:2x | Prüfungen nach den Meldungen der Asset-Instanz (Hero-Lauf, RIT, Lauf g2) |
+
+## N2.2 `&#39;` auf FR und IT
+
+**Ursache, im Vorschau-Theme belegt** (Testvorlage, nicht im Repo):
+- `t` liefert die ganze Ausgabe maskiert, auch eingesetzte Werte (`'… view_all' | t: title: "A & B 'x'"` ergibt
+  `A &amp; B &#39;x&#39;`).
+- `| escape` danach maskiert ein zweites Mal.
+- `image_tag` maskiert den Alt-Text selbst. Ein Alt aus `t` wird also ebenfalls doppelt maskiert.
+
+**Behebung** (`70840c1`, 34 Dateien):
+- **A:** Sprachtexte, die danach noch einmal maskiert werden (an `heipard-fb-head`, als `image_tag`-Alt oder mit
+  `| escape` ausgegeben), werden vorher zurückverwandelt (`&#39;`, `&quot;`, `&lt;`, `&gt;`, zuletzt `&amp;`). Die
+  Senke maskiert dann genau einmal. Betroffen sind:
+  - die Standard-Kicker und -Titel aller Datenblöcke,
+  - Hotspot-Beschriftungen, Icon-Grid-Werte, Kennzahl-Beschriftung und Serienleisten-Karten,
+  - Gewährleistungsbild (Alt), Showroom-Kasten und -Warenkorb, Reiter Gewährleistung, Sequenz-Alt.
+- **B:** Wo `t … | escape` direkt in HTML oder einem Attribut steht, fällt `| escape` weg. Das betrifft:
+  - Hero-Hinweise und Pausenknopf (`data-label-*`, `aria-label`),
+  - 26 Dawn-Stellen: Mengenknöpfe, Warenkorb, Karten, Video, Blog.
+- Texte aus Metaobjekten und Metafeldern sind nicht berührt und bleiben genau einmal maskiert. Der Kopf
+  `heipard-fb-head` nennt die Regel jetzt im Kommentar.
+
+**Prüfung:** Startseite, `/cart` und fünf Produkte aus verschiedenen Familien (hp-ol-30, hp-dct-200, hp-ctl-210-eu-1,
+hp-sblb-60l-ww-new, hp-isl-360-eu). Je fünf Sprachen, Desktop und mobil, also 70 Ansichten. Gezählt werden
+Entitäten im Text, im Alt-Text, im `aria-label`, im `title` und in `data-label`/`data-text`.
+
+| | Ansichten mit Entität | Entitäten |
+|---|---|---|
+| live vorher | 20 | 84 (nur FR und IT) |
+| Vorschau | 0 | 0 |
+| live nachher | 0 | 0 |
+
+- **DE und EN:** Alle Überschriften, Alt-Texte und Beschriftungen sind gleich wie vorher. Einzige Ausnahme ist
+  hp-ol-30, dort fehlt Galeriebild 12, das die Asset-Instanz um 03:43 gelöst hat.
+- **FR und IT:** 38 bzw. 44 Texte jetzt mit richtigem Apostroph, zum Beispiel „C'est dans le carton“, „Jusqu'à 4
+  chaînes“, „Continua l'animazione“.
+
+**Theme Check:** 1 Fehler, 14 Warnungen, wie `main`. **Rückweg:** `git revert 70840c1`.
+
+## N2.3 Mega-Menü auf EN, ES, FR und IT
+
+**Befund vorher:**
+- Der Pfeil hatte in unserem Link keine Größe. Auf DE war er 0 × 0 px groß, auf EN 38 × 23, auf ES 61 × 37, auf FR
+  78 × 47 und auf IT 44 × 27, weil der umbrechende Text ihm Platz ließ.
+- „Fairy lights“, „Guirnaldas de luces“, „Guirlandes lumineuses“ und „Catene di luci“ standen zweizeilig.
+
+**Blasses Panel: Effekt der Aufnahme, kein echter Zustand.**
+- Die Deckkraft ist in DE, EN und FR nach 300 ms 1.
+- Es gibt nur ein `mouseenter` und keinen laufenden Übergang. Die Helligkeit gleicht DE.
+- Eine saubere Aufnahme zeigt das Panel voll deckend. Bei der blassen Aufnahme stand der Pfeil mitten in der Drehung:
+  Die Aufnahme selbst hatte den Hover neu ausgelöst.
+
+**Behebung** (`c679f48`, `assets/heipard-header.css`): Kein Umbruch im Auslöser, und der Pfeil hat in allen Sprachen
+die feste Größe wie auf DE (0 × 0). So bleibt DE pixelgleich. Ein sichtbarer Pfeil wäre eine Zeile und würde DE
+verändern; das steht als Option in `nach-dem-launch.md`.
+
+**Prüfung:** 990, 1200 und 1440 px, fünf Sprachen.
+
+| | Ansichten mit Befund (Umbruch, Pfeil, außerhalb der Leiste, Panel nicht deckend) |
+|---|---|
+| live vorher | 12 von 15 (EN, ES, FR, IT bei allen Breiten) |
+| Vorschau | 0 von 15 |
+| live nachher | 0 von 15 |
+
+**DE:**
+- Logo und Menüzeile sind ruhend bei allen drei Breiten pixelgleich, Vorschau gegen live und live vorher gegen live
+  nachher.
+- Mit offenem Panel weicht kein Pixel deutlich ab (Schwelle 40). Die kleinen Restunterschiede sind Kantenglättung im
+  Hover-Übergang. Den Unterschied am Lichtschalter rechts (Glimmen) gibt es auch ohne die Änderung.
+
+**Rückweg:** `git revert c679f48`.
+
+## N2.4 Stromquelle und „nicht enthalten“ sprachfest
+
+**Stromquelle** (`e2b2189`):
+- **`snippets/heipard-stromquelle-code.liquid`:** feste Tabelle der Asset-Instanz vom 04.12., 03:29. Sie übersetzt
+  den Wert der Seite in `netz`, `usb`, `solar`, `batterie`, `akku` oder leer. Verglichen wird der ganze Wert, klein
+  geschrieben, ohne Leerzeichen am Rand.
+- **`snippets/heipard-stromquelle-icon.liquid`:**
+  - solar ergibt die Sonne, batterie/akku die Batterie, netz/usb den Stecker.
+  - **Ein unbekannter Wert ergibt das neue neutrale Symbol „strom“ (Blitz)** in `heipard-fb-icon`.
+- Zeitband und Icon-Grid nutzen beide Snippets. Ein unbekannter Wert setzt das Zeitband wie bisher auf Timer.
+- **Die übrigen vier Dateien mit `stromquelle`:**
+  - Produktkarte, Kacheln und Technik zeigen den Wert nur an.
+  - Die Serienleiste vergleicht Produkte untereinander, ist mit der festen Tabelle je Sprache einheitlich und bleibt
+    unverändert.
+
+**„nicht enthalten“:**
+- **Gemessen:** 5 Felder schließen auf DE ein Teil aus (vier BSL „Batterien nicht enthalten“, hp-blt-050 „3 x
+  AA-Batterien nicht enthalten“). Auf ES/FR/IT („Pilas no incluidas“, „Piles non incluses“, „Batterie non incluse“)
+  erkannte das Theme sie nicht, sie bekamen ein Häkchen.
+- **Gemeinsames Snippet `heipard-lieferumfang-ohne`** für Block und Fragen, mit allen fünf Sprachen. Am Anfang oder
+  Ende der Zeile zählen „nicht enthalten“, „not included“, „no incluido/a/os/as“, „non inclus/e/es“,
+  „non incluso/a/i/e“. Nur am Anfang zählen „ohne“, „without“, „sin“, „sans“, „senza“.
+
+**Testvorlage im Vorschau-Theme:**
+- Stromquelle: alle 18 Tabellenwerte richtig, dazu „ Solaire “ (Leerzeichen) und „RÉSEAU“. „Wind“, „Solarpanel“ und
+  „Batterie AA“ ergeben keinen Code und das Blitz-Symbol. Damit ist auch der unbekannte Wert geprüft.
+- Lieferumfang: alle 14 Wendungen erkannt; „1 × Télécommande sans fil“, „Batterie AA incluse“ und „No incluye nada“
+  bleiben richtig unerkannt.
+
+**Storefront**, 23 Produkte (12 Solar aktiv, 9 Batterie, 2 Akku), fünf Sprachen:
+
+| | vorher live | Vorschau und live nachher |
+|---|---|---|
+| Zeitband SBLB 60l/100l | DE/EN/ES ja, FR/IT nein (9 statt 10 Blöcke) | alle 5 Sprachen, 10 Blöcke |
+| Symbol SCWL 10/15, SOLM | Stecker auf FR | Sonne überall |
+| Symbol CL-1/CL-2 | Stecker auf ES und IT | Batterie überall |
+| „ohne“ BSL ×4, BLT-050 | nur DE/EN | alle 5 Sprachen |
+| DE und EN | | unverändert |
+
+Keine dieser fünf Produkte hat eine Frage mit `{lieferumfang}`. Der Weg über die Fragen nutzt dasselbe Snippet und
+ist über die Testvorlage belegt. **Rückweg:** `git revert e2b2189`.
+
+**Daniels Übersicht:** neuer Abschnitt „Genau so übernehmen“ mit Stromquelle je Sprache, den Wendungen für „nicht
+enthalten“/„ohne“ und den Optionsnamen (Maß, Lichtfarbe).
+- Die Asset-Instanz hat die Optionsnamen im Shop dagegen geprüft: alle 46 Optionen passen, es gibt kein „Light
+  Color“.
+- Sie hält Optionsnamen und Stromquelle nach jedem Lauf von Daniel fest.
+
+## N2.5 Seite „Hilfe & Kontakt“
+
+**Adresse:**
+- Die Seite bleibt `contact`. Die Weiterleitung `/help` → `/pages/contact` hat die ID
+  `gid://shopify/UrlRedirect/1123921199437` und steht in `launch-weiterleitungen.csv`.
+- Geprüft auf heipard.myshopify.com:
+  - `/help`, `/help/`, `/HELP` und `/help?x=1` leiten mit 301 um, der Abfrageteil bleibt erhalten.
+  - `/en/help`, `/es/help`, `/fr/help` und `/it/help` landen auf der Seite in der jeweiligen Sprache. Eigene
+    Weiterleitungen je Sprache sind nicht nötig.
+- Abschnitt „Gedruckte Adressen“ in `docs/projektstand.md` angelegt.
+
+**Sprache:** Shopify leitet nicht selbst nach der Browsersprache um (getestet mit Browser FR). Die Seite leitet
+deshalb einmal um:
+
+| Fall | Ergebnis |
+|---|---|
+| Browser FR, direkter Aufruf (wie nach dem Scan) | `/fr/pages/contact` |
+| Browser FR, über `/help` | `/fr/pages/contact` |
+| Browser IT, direkt | `/it/pages/contact` |
+| Browser FR, Besuch aus dem Shop | bleibt DE |
+| Browser FR, eigene Wahl DE in der Sprachzeile | bleibt DE |
+| Browser DE | bleibt DE |
+
+- Die Sprachzeile kommt aus `localization.available_languages`, jede Sprache in ihrem eigenen Namen.
+
+**Inhalt:**
+- Titel und Einleitung, zwei Einstiege.
+- „Dein Produkt“: Suche nur nach Produkten, mit Treffern nach Name, Artikelnummer (HP-OLG-200 findet die drei OLG
+  200) und Handle. FR zeigt französische Titel. Ein Treffer springt zu `#pflege`, dem Block Installation & Pflege,
+  geprüft an hp-olg-200 (der Block steht unter dem festen Kopf). Ohne Treffer kommt eine Meldung.
+- „Schreib uns“: das Formular ohne Telefonfeld, dazu der Satz zum Foto.
+- „Direkter Kontakt“ und „Rückgabe“ mit Links zu Widerrufsrecht und Vertrag widerrufen.
+- **„Schnelle Hilfe“ entfällt:** Kein Satz aus Pflege-Texten und Fragen stimmt für jedes Produkt (Begründung je
+  Kandidat in `docs/data/hilfe-entwurf.md`). Die Fragen an Shenzhen stehen in `nach-tyler.md`.
+
+**Eine Quelle:**
+- Support-Mail und Telefon stehen jetzt in den Theme-Einstellungen „Kontakt“, die Servicezeiten im Sprachschlüssel
+  `heipard.kontakt.zeiten`.
+- Der Fuß liest dieselbe Quelle; seine alten vier Einstellungen sind aus Schema und `footer-group.json` entfernt. Die
+  Live-Fassung von `footer-group.json` war vorher gleich dem Repo, es ging nichts aus dem Editor verloren.
+- Auf ES/FR/IT zeigt der Fuß die Zeiten jetzt bis zu Daniels Übersetzung englisch, statt „Lu–Vi 9–16 h“ mit
+  Gedankenstrichen.
+
+**Texte:**
+- DE und EN gesetzt, ES/FR/IT nur als neue Schlüssel mit englischem Text.
+- Seitentitel, SEO-Titel und SEO-Beschreibung nach der Liste `docs/data/teilu-hilfe-texte.csv` (vorher committet):
+  DE „Hilfe & Kontakt“, EN „Help & Contact“.
+- ES/FR/IT zeigen als Überschrift noch die alten Übersetzungen („Contacto“, „Contact“, „Contatti“) und als SEO-Text
+  Deutsch. Das sind 33 neue Zeilen in Daniels Liste, Rang 2.
+
+**Gestaltung:** nur vorhandene Tokens.
+- Bei 390 px enden die zwei Einstiege bei 418 von 844 px, also ohne Scrollen.
+- Tippflächen mindestens 44 px, jedes Feld mit sichtbarer Beschriftung.
+
+**Prüfung:** Vorschau und live, je fünf Sprachen, mobil und Desktop, Tag und Abend, also je 20 Ansichten. 0 Befunde:
+- kein „translation missing“,
+- keine Bitte um Bewertung, kein Gutschein, kein Newsletter,
+- direkter Kontakt gleich dem Fuß.
+
+Showroom-Kasten (Produktseite) und Warenkorb-Hinweis führen auf `/pages/contact` bzw. `/fr/pages/contact`.
+
+**Formular:**
+- **Empfänger** laut Shop-Einstellungen: **info@heipard.com** (Kontakt-Adresse des Shops). Die Support-Adresse im Fuß
+  ist service@heipard.com.
+- **Testversand:** Shopifys Bot-Schutz zeigt beim automatischen Senden eine hCaptcha-Bildaufgabe. Es ist nichts
+  gesendet worden. Leon testet am Handy (Wort TEST in der Nachricht).
+
+**Theme Check:** 1 Fehler, 14 Warnungen, wie `main`.
+
+**Rückweg:**
+- `git revert` von `ca98a6d` (Template, Sektion, Fuß, Einstellungen, Sprachschlüssel).
+- Weiterleitung per `urlRedirectDelete` mit der ID oben.
+- Titel und SEO über die Liste „vorher“.
+
+## N2.6 Bilder (dein Anteil an Auftrag 43)
+
+- **Liste an die Asset-Instanz:** `docs/data/teilu-blockbilder.csv`, 754 Zeilen, 116 aktive Produkte, mit Platz,
+  Quelle, Feld, Datei-ID und Dateiname.
+  - Stichprobe: B1 laut Liste gleich B1 an der Storefront an 14 Produkten.
+  - Hinweis an sie: An 10 Produkten verdeckt das Bild am Block (Clip-Blöcke isl-b1, olg-b1, dpm-b1) das Produktfeld B1.
+- **Prüfung nach jeder ihrer Meldungen** (keine leere Galerie, kein Block ohne Bild, B1 vorn, Variantenwechsel):
+
+  | Lauf | Produkte | Ergebnis |
+  |---|---|---|
+  | 03:43 | 14 (G40-Familien, RNM) | in Ordnung, hp-rnm-200 hat nur noch 1 Bild (meldet sie Leon) |
+  | 04:08 | hp-rit-280 | in Ordnung |
+  | 04:13 | BLM, BLT ×2, CTL-210, CTL-400 | in Ordnung, Lichtfarbe beim Variantenwechsel richtig (CTL: Warmweiß 16, Multicolor 9/10 Bilder) |
+  | 04:23 | BSL ×4, CL ×2 | in Ordnung |
+
+- **Gefunden:** hp-ctl-400-eu-1 hat keine Länge (`beleuchtete_laenge_m`, `gesamtlaenge_m`). Die Serienleiste an
+  CTL-210 beschriftet die Karte deshalb mit dem Produkttitel. Es ist ein technisches Feld; die Asset-Instanz wartet
+  auf Leons Wort (Auftrag 43, Offen 5).
+
+## N2.7 Nach dem Launch
+
+In `docs/nach-dem-launch.md`: Preise (Pflichtpunkte in `projektstand.md`), Bewertungen (Fremd-App, Echtheit,
+Amazon-Bewertungen nur mit Leons Freigabe). Dazu der Stand zu Punkt 2 und 3, der Pfeil im Mega-Menü und der
+IT-Tippfehler „PortapBatterie“ (drei BSL-Produkte, steht in Daniels Liste).
+
+## Commits (zweiter Nachtrag)
+
+| Commit | Inhalt | Theme Check |
+|---|---|---|
+| `70840c1` | doppelte Maskierung nach `t` (live 03:45) | 1 Fehler, 14 Warnungen wie `main` |
+| `c679f48` | Mega-Menü (live 04:02) | wie oben |
+| `e2b2189` | Stromquelle, „nicht enthalten“ (live 04:08) | wie oben |
+| `969071d`, `f488f36`, `33115e7` | Daniels „Genau so übernehmen“, nach-dem-launch, Bilderliste | keine Theme-Datei |
+| `ca98a6d` | Seite Hilfe & Kontakt, eine Quelle Kontakt (live 04:13) | 1 Fehler, 14 Warnungen wie `main` |
+| `209696e`, `f8feab5`, `27c96c3`, `dbb1eca` | Entwurf Schnelle Hilfe, Liste Titel/SEO, `/help` in der Weiterleitungsliste | keine Theme-Datei |
+| `f98bc26` | Daniels Liste: Hilfe-Seite, Servicezeiten, Tippfehler | keine Theme-Datei |
+
+## Offen nach dem zweiten Nachtrag
+
+**Bei Leon:**
+1. **Testversand am Handy** auf heipard.myshopify.com/pages/contact (Wort TEST). Die Mail geht an
+   **info@heipard.com**. Soll sie an service@heipard.com gehen, ist das eine Einstellung im Admin (Kontakt-Adresse des
+   Shops).
+2. **Satz für Amazon-Käufer** (nur Vorschlag, nicht live), unter „Rückgabe“:
+   - DE: „Bei Amazon gekauft? Rücksendungen laufen über dein Amazon-Konto. Fragen zum Produkt kannst du uns trotzdem
+     hier schreiben.“
+   - EN: „Bought on Amazon? Returns go through your Amazon account. You can still write to us here with questions
+     about the product.“
+3. **Vorschau-Theme #200416035149** im Admin löschen.
+4. **Maße hp-ctl-400-eu-1:** Freigabe für die Asset-Instanz (Serienleiste an CTL-210).
+5. Optional: sichtbarer Pfeil im Mega-Menü in allen Sprachen (DE ändert sich dann).
+
+**Bei mir:** Samstag die Launch-Prüfung der ganzen Seite (Teil U 4), danach die Nachprüfung der Bildprodukte
+(Nachtrag 2, 6.4). Den Test für Daniel, sobald du meldest. Sonntag 16 Uhr die Schlussmessung. Montag Teil U 6 mit
+`heipard.com/help` in fünf Sprachen.
 
 Nichts ging an Shenzhen oder Tyler.
