@@ -190,3 +190,41 @@ Alt-Texte sieht man nicht. Sie zählen für Screenreader und die Bildsuche, desh
    einen Hinweis und können warten.
 6. **Dezimalzeichen:** DE mit Komma (7,5 m), EN mit Punkt (7.5 m). Für ES, FR und IT gilt das Komma.
 7. **Keine Gedankenstriche** (– oder —) in sichtbaren Texten. Bindestriche in Wörtern bleiben.
+
+## Genau so übernehmen
+
+Diese Werte liest das Theme und erkennt sie nur, wenn sie genau so geschrieben sind. Weicht eine Übersetzung ab,
+fehlt an der Storefront ein Block, ein Symbol oder ein Häkchen. Die Asset-Instanz setzt Abweichungen nach jedem deiner
+Läufe auf diese Werte zurück. Stand 04.12.2026.
+
+**1. Stromquelle (`heipard.stromquelle`, Produkt und Variante).** Ganzer Wert, Groß- und Kleinschreibung wie hier:
+
+| DE | EN | ES | FR | IT |
+|---|---|---|---|---|
+| Netz | Plug-in | Red | Réseau | Rete |
+| USB | USB | USB | USB | USB |
+| Solar | Solar | Solar | Solaire | Solare |
+| Batterie | Battery | Batería | Batterie | Batteria |
+| Akku | Rechargeable battery | Batería recargable | Batterie rechargeable | Batteria ricaricabile |
+
+**2. Lieferumfang (`heipard.lieferumfang`): ausgeschlossene Teile.** Eine Zeile gilt als „nicht enthalten“ (kein
+Häkchen, nicht in der Antwort „Im Paket sind …“), wenn sie mit einer dieser Wendungen beginnt oder endet:
+
+| Sprache | am Anfang oder am Ende der Zeile | nur am Anfang der Zeile |
+|---|---|---|
+| DE | nicht enthalten | ohne |
+| EN | not included | without |
+| ES | no incluido, no incluida, no incluidos, no incluidas | sin |
+| FR | non inclus, non incluse, non incluses | sans |
+| IT | non incluso, non inclusa, non inclusi, non incluse | senza |
+
+Heute so im Shop: ES „Pilas no incluidas“, FR „Piles non incluses“, IT „Batterie non incluse“ (BSL, BLT-050).
+
+**3. Optionsnamen.** Die Serienleiste erkennt Maß und Lichtfarbe am Namen der Option:
+
+| | DE | EN | ES | FR | IT |
+|---|---|---|---|---|---|
+| Maß | Länge, Höhe, Größe | Length, Height, Size | Longitud, Altura, Tamaño | Longueur, Hauteur, Taille | Lunghezza, Altezza, Dimensioni |
+| Lichtfarbe | Lichtfarbe | Light color | Color de la luz | Température de couleur | Colore della luce |
+
+Die übrigen Optionsnamen (z. B. „LED-Anzahl“, „Ausführung“) kannst du frei übersetzen.

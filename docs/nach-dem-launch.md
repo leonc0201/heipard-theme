@@ -1,6 +1,6 @@
 # Nach dem Launch
 
-**Stand:** Freitag, 04.12.2026, 03:00 Uhr (deutsche Zeit). Angelegt in Teil U.
+**Stand:** Freitag, 04.12.2026, 04:15 Uhr (deutsche Zeit). Angelegt in Teil U, ergänzt mit Nachtrag 2.
 
 **Wozu:** Im Launch-Modus (Teil U) mache ich nur, was im Auftrag steht. Alles andere, was mir dabei auffällt, steht
 hier, mit Fundstelle und Vorschlag. Nichts davon ist umgesetzt. Funde, die vor dem Launch wichtig sind, stehen
@@ -45,6 +45,10 @@ IT „Batteria“ bekommen im Icon-Grid das Stecker-Symbol. Die Asset-Instanz le
 **Vorschlag:** Lösung wie in Punkt 1 (Verweis mit Handle). Schneller Zwischenschritt, falls Leon die übersetzten Werte
 behält: Das Theme erkennt die Stromquelle über eine Liste je Sprache in den Sprachdateien statt über feste Wörter.
 
+**Stand 04.12. (Nachtrag 2):** Zwischenschritt vor dem Launch umgesetzt, aber mit der festen Tabelle im Snippet
+`heipard-stromquelle-code` statt in den Sprachdateien (die würden übersetzt). Die Werte bleiben übersetzt, die
+Asset-Instanz hält sie fest. Offen nach dem Launch bleibt der Umbau auf Verweise (Punkt 1).
+
 ## 3. Lieferumfang: „nicht enthalten“ nur auf Deutsch und Englisch erkannt
 
 **Fundstelle:** `snippets/heipard-fb-lieferumfang.liquid:31-43`, `snippets/heipard-fb-fragen.liquid:26-56`.
@@ -55,6 +59,10 @@ bekommen „no incluido“, „non inclus“, „senza …“ ein Häkchen und s
 
 **Vorschlag:** Die Wendungen je Sprache in die Sprachdateien (z. B. `heipard.blocks.lieferumfang.ohne`), oder ein
 eigenes Feld für nicht enthaltene Teile.
+
+**Stand 04.12. (Nachtrag 2):** vor den Launch gezogen und umgesetzt, Wendungen aller fünf Sprachen im gemeinsamen
+Snippet `heipard-lieferumfang-ohne` (nicht in den Sprachdateien). Nach dem Launch bleibt nur die Frage, ob ein eigenes
+Feld für nicht enthaltene Teile besser ist.
 
 ## 4. Optionsnamen fest im Theme
 
@@ -75,3 +83,26 @@ Lichtfarben-Option) bestimmen.
   Weiterleitung. Fundstelle: `docs/data/launch-weiterleitungen.csv`.
 - **`/shop` liefert Shopify selbst als Startseite aus:** Die Weiterleitung `/shop/` → `/collections/all` greift
   deshalb nicht, Besucher landen auf der Startseite (canonical `/`). Unschädlich. Fundstelle: Teil U 5.
+- **Pfeil im Mega-Menü:** Der Auslöser hatte auf DE nie einen sichtbaren Pfeil (0 x 0 px), die Drehung beim Öffnen war
+  also wirkungslos. Seit Nachtrag 2 haben alle Sprachen dieselbe feste Größe wie DE. Soll überall ein kleiner Pfeil
+  sichtbar sein, ist das eine Zeile in `assets/heipard-header.css`, DE ändert sich dann sichtbar. Fundstelle: Nachtrag 2,
+  Abschnitt 3.
+- **IT-Lieferumfang „PortapBatterie“** an den vier BSL-Produkten (Tippfehler in der Übersetzung, Sache der
+  Asset-Instanz). Fundstelle: Messung Nachtrag 2, Abschnitt 4.
+
+## 6. Preise im Shop
+
+**Fundstelle:** Nachtrag 2, Abschnitt 1.8 und 7 (Wunsch von Tyler, Shenzhen).
+
+Shenzhen wünscht Preise im Shop. Leon hat entschieden: Der Showroom bleibt am Montag ohne Preise, Preise kommen mit
+dem Verkaufsstart. Die Pflichtpunkte dafür stehen in `docs/projektstand.md` unter „Pflicht vor dem Ende des
+Showroom-Modus“ (16 Varianten mit 0,00 € als Platzhalter, UK-Varianten von hp-dpt-300, Blocktexte DPM/DPT).
+
+## 7. Bewertungen
+
+**Fundstelle:** Nachtrag 2, Abschnitt 1.8 und 7 (Wunsch von Tyler).
+
+- Shopifys eigene Bewertungs-App gibt es nicht mehr, es braucht eine Fremd-App.
+- Bei den Bewertungen muss sichtbar stehen, ob und wie ihre Echtheit geprüft wird.
+- Amazon-Bewertungen werden nur mit Leons ausdrücklicher Freigabe übernommen.
+- Die Seite „Hilfe & Kontakt“ (QR-Code auf der Verpackung) bittet nie um Bewertungen (Amazon-Regel für Beileger).
