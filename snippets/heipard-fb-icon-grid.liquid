@@ -87,14 +87,15 @@
             unless power_txt contains '[TBD'
               assign tile_label = 'heipard.blocks.icon_grid.power_source' | t
               assign tile_value = power_txt
-              assign power_down = power_txt | downcase
-              if power_down contains 'solar'
-                assign tile_icon = 'sonne'
-              elsif power_down contains 'batterie' or power_down contains 'akku' or power_down contains 'battery'
-                assign tile_icon = 'batterie'
-              else
-                assign tile_icon = 'stecker'
-              endif
+              # Teil U, Nachtrag 2: Symbol über den Code (feste Tabelle), unbekannt = neutrales Symbol
+              capture power_code
+                render 'heipard-stromquelle-code', wert: power_txt
+              endcapture
+              assign power_code = power_code | strip
+              capture tile_icon
+                render 'heipard-stromquelle-icon', code: power_code
+              endcapture
+              assign tile_icon = tile_icon | strip
             endunless
           endif
         when 'fernbedienung'

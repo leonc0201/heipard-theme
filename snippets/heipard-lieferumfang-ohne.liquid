@@ -1,0 +1,38 @@
+{%- comment -%}
+  Ist eine Zeile des Lieferumfangs ein ausgeschlossenes Teil („Batterien nicht enthalten“)?
+  Gemeinsam für heipard-fb-lieferumfang (kein Häkchen) und heipard-fb-fragen (nicht im {lieferumfang}).
+  Teil U, Nachtrag 2, Abschnitt 4: Wendungen aller fünf Sprachen an einer Stelle. Daniels Übersicht nennt sie
+  unter „Genau so übernehmen“; weicht eine Übersetzung davon ab, erkennt das Theme sie nicht.
+  - ende: am Anfang oder am Ende der Zeile (DE, EN, ES, FR, IT; alle Formen ausgeschrieben)
+  - anfang: nur am Anfang der Zeile, mit Leerzeichen dahinter
+  Parameter: text. Ausgabe: „ohne“, wenn ausgeschlossen, sonst nichts.
+{%- endcomment -%}
+{%- liquid
+  assign lc = text | append: '' | strip | downcase
+  assign treffer = false
+  assign ende = 'nicht enthalten|not included|no incluido|no incluida|no incluidos|no incluidas|non inclus|non incluse|non incluses|non incluso|non inclusa|non inclusi' | split: '|'
+  for ph in ende
+    assign n = ph.size
+    assign von_hinten = n | times: -1
+    assign kopf = lc | slice: 0, n
+    assign schluss = lc | slice: von_hinten, n
+    if kopf == ph or schluss == ph
+      assign treffer = true
+      break
+    endif
+  endfor
+  unless treffer
+    assign anfang = 'ohne |without |sin |sans |senza ' | split: '|'
+    assign lc_wort = lc | append: ' '
+    for ph in anfang
+      assign kopf = lc_wort | slice: 0, ph.size
+      if kopf == ph
+        assign treffer = true
+        break
+      endif
+    endfor
+  endunless
+  if treffer
+    echo 'ohne'
+  endif
+-%}

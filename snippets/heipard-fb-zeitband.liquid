@@ -22,7 +22,12 @@
   if variant == 'auto'
     assign variant = 'timer'
     assign strom = vmf.stromquelle.value | default: mf.stromquelle.value
-    if strom == 'Solar'
+    # Teil U, Nachtrag 2: Code statt Wort, sonst greift FR „Solaire“ / IT „Solare“ nicht
+    capture strom_code
+      render 'heipard-stromquelle-code', wert: strom
+    endcapture
+    assign strom_code = strom_code | strip
+    if strom_code == 'solar'
       assign variant = 'solar'
     endif
   endif

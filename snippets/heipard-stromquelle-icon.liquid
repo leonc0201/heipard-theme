@@ -1,0 +1,16 @@
+{%- comment -%}
+  Symbol für die Stromquelle im Icon-Grid (Teil U, Nachtrag 2). Parameter: code (aus heipard-stromquelle-code).
+  solar = Sonne, batterie/akku = Batterie, netz/usb = Stecker, unbekannt = neutrales Symbol „strom“ (Blitz).
+{%- endcomment -%}
+{%- liquid
+  case code
+    when 'solar'
+      echo 'sonne'
+    when 'batterie', 'akku'
+      echo 'batterie'
+    when 'netz', 'usb'
+      echo 'stecker'
+    else
+      echo 'strom'
+  endcase
+-%}

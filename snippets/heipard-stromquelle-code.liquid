@@ -1,0 +1,32 @@
+{%- comment -%}
+  Stromquelle als Code aus dem Wert der Seite (Teil U, Nachtrag 2, Abschnitt 4).
+  Die Werte von heipard.stromquelle sind je Sprache fest (Tabelle der Asset-Instanz vom 04.12.2026,
+  Heipard Assets/reports/stromquelle_tabelle_2026-12-04.csv; Daniels Übersicht „Genau so übernehmen“).
+  Die Tabelle steht bewusst hier und nicht in den Sprachdateien: Sprachdateien werden übersetzt.
+  Verglichen wird der ganze Wert, klein geschrieben, ohne Leerzeichen am Rand. Kein Teilwort-Vergleich.
+
+    Code      DE        EN                     ES                   FR                     IT
+    netz      Netz      Plug-in                Red                  Réseau                 Rete
+    usb       USB       USB                    USB                  USB                    USB
+    solar     Solar     Solar                  Solar                Solaire                Solare
+    batterie  Batterie  Battery                Batería              Batterie               Batteria
+    akku      Akku      Rechargeable battery   Batería recargable   Batterie rechargeable  Batteria ricaricabile
+
+  Parameter: wert. Ausgabe: netz, usb, solar, batterie, akku, bei unbekanntem Wert nichts.
+  Aufruf: capture x / render 'heipard-stromquelle-code', wert: … / endcapture, danach x | strip.
+{%- endcomment -%}
+{%- liquid
+  assign w = wert | append: '' | strip | downcase
+  case w
+    when 'netz', 'plug-in', 'red', 'réseau', 'rete'
+      echo 'netz'
+    when 'usb'
+      echo 'usb'
+    when 'solar', 'solaire', 'solare'
+      echo 'solar'
+    when 'batterie', 'battery', 'batería', 'batteria'
+      echo 'batterie'
+    when 'akku', 'rechargeable battery', 'batería recargable', 'batterie rechargeable', 'batteria ricaricabile'
+      echo 'akku'
+  endcase
+-%}
