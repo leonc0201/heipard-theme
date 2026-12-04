@@ -511,6 +511,15 @@ Showroom-Kasten (Produktseite) und Warenkorb-Hinweis führen auf `/pages/contact
   | 04:08 | hp-rit-280 | in Ordnung |
   | 04:13 | BLM, BLT ×2, CTL-210, CTL-400 | in Ordnung, Lichtfarbe beim Variantenwechsel richtig (CTL: Warmweiß 16, Multicolor 9/10 Bilder) |
   | 04:23 | BSL ×4, CL ×2 | in Ordnung |
+  | 04:28 | DGM-001/-002/-048, pvc-150g, BSM, BSX | in Ordnung (Galerie und Blöcke); pvc-150g siehe unten |
+
+- **Gefunden an pvc-150g:** Bei Variante 1,8 m oder 2,1 m zeigen Höhe-Kachel, Kennzahl und Technik 1,5 m. Die drei
+  Varianten haben kein eigenes `heipard.hoehe_m`, nur das Produkt hat 1.5. Das Theme schaltet richtig um, wie
+  pec-150g zeigt: Dort haben die Varianten 1.5/1.8/2.1, und 1,8 m zeigt 1,8 m. Es ist ein technisches Feld, also
+  Sache der Asset-Instanz nach Leons Freigabe.
+- **Gemeldet von der Asset-Instanz, für Leons Entscheidung mit der Feature-Liste:** Blocktexte beschreiben teils das
+  falsche generierte Detail, zum Beispiel hp-bsx-002 „Doppelte Kontur“ (echt einfache Kontur) und hp-dgm-048 karierte
+  Schleife (echt dunkelrot ohne Weiß). Die Texte schreibe ich nach Leons Entscheidung, DE und EN mit Beleg.
 
 - **Gefunden:** hp-ctl-400-eu-1 hat keine Länge (`beleuchtete_laenge_m`, `gesamtlaenge_m`). Die Serienleiste an
   CTL-210 beschriftet die Karte deshalb mit dem Produkttitel. Es ist ein technisches Feld; die Asset-Instanz wartet
@@ -546,7 +555,8 @@ IT-Tippfehler „PortapBatterie“ (drei BSL-Produkte, steht in Daniels Liste).
    - EN: „Bought on Amazon? Returns go through your Amazon account. You can still write to us here with questions
      about the product.“
 3. **Vorschau-Theme #200416035149** im Admin löschen.
-4. **Maße hp-ctl-400-eu-1:** Freigabe für die Asset-Instanz (Serienleiste an CTL-210).
+4. **Maße hp-ctl-400-eu-1 und Variantenhöhen pvc-150g:** Freigabe für die Asset-Instanz (Serienleiste an CTL-210,
+   Höhe 1,8/2,1 m an pvc-150g).
 5. Optional: sichtbarer Pfeil im Mega-Menü in allen Sprachen (DE ändert sich dann).
 
 **Bei mir:** Samstag die Launch-Prüfung der ganzen Seite (Teil U 4), danach die Nachprüfung der Bildprodukte
