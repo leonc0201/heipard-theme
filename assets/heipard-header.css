@@ -94,8 +94,12 @@
    Tag + Abend über Tokens. Desktop-only (mobil rendert der Drawer). */
 .heipard-nav__item { position: static; }
 
-.heipard-nav__trigger { gap: 0.4rem; }
+.heipard-nav__trigger { gap: 0.4rem; white-space: nowrap; }
 .heipard-nav__trigger .icon-caret { transition: transform 220ms ease; }
+/* Teil U, Nachtrag 2: Das Pfeilsymbol hatte im <a> keine Größe (Dawn setzt sie nur in summary).
+   Auf DE war es 0 x 0 px, auf EN/FR wuchs es mit dem Zeilenumbruch auf bis zu 78 x 47 px.
+   Feste Größe wie auf DE, kein Umbruch: alle Sprachen sehen aus wie DE. */
+.heipard-nav__trigger > .icon-caret { flex: none; width: 0; height: 0; }
 .heipard-nav__item--mega:hover .heipard-nav__trigger .icon-caret,
 .heipard-nav__item--mega:focus-within .heipard-nav__trigger .icon-caret {
   transform: rotate(180deg);
