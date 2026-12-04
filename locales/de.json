@@ -9,6 +9,24 @@
  */
 {
   "heipard": {
+    "mega_menu": {
+      "desc_led_string_lights": "Der Allrounder für drinnen & draußen",
+      "desc_christmas_tree_lights": "Für den Baum gemacht",
+      "desc_curtain": "Lichtervorhänge für Fenster & Wände",
+      "desc_icicle": "Eiszapfen-Effekt für Dach & Fassade",
+      "desc_cluster": "Dichte Lichtpunkte, voller Effekt",
+      "desc_net": "Lichternetze für Hecke & Busch",
+      "product_count": {
+        "one": "{{ count }} Produkt",
+        "other": "{{ count }} Produkte"
+      },
+      "highlight": "Bestseller entdecken",
+      "view_all": "Alle {{ title }} ansehen",
+      "moment_1": "Lange Tafeln, warmes Licht",
+      "moment_2": "Festlich von Baum bis Fenster",
+      "moment_3": "Warmes Licht für drinnen",
+      "moment_4": "Licht, das mitkommt"
+    },
     "showroom": {
       "text": "Bald im Shop erhältlich",
       "button": "Bei Fragen schreiben",
@@ -33,6 +51,7 @@
       "discover": "Entdecken"
     },
     "footer": {
+      "copyright": "© {{ year }} HeiPard, eine Marke der C&L Handels GmbH",
       "email_business": "Business",
       "email_support": "Support",
       "help_faq": "Hilfe & FAQ",

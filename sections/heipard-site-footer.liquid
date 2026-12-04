@@ -107,7 +107,8 @@
 
   <div class="heipard-footer__bottom">
     <div class="page-width heipard-footer__bottom-inner">
-      <p class="heipard-footer__copyright">&copy; {{ 'now' | date: '%Y' }} HeiPard, eine Marke der C&amp;L Handels GmbH</p>
+      {%- assign current_year = 'now' | date: '%Y' -%}
+      <p class="heipard-footer__copyright">{{ 'heipard.footer.copyright' | t: year: current_year }}</p>
 
       {%- liquid
         # shop.policies enthaelt das Impressum (LEGAL_NOTICE) nicht zuverlaessig.

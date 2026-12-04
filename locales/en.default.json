@@ -9,6 +9,24 @@
  */
 {
   "heipard": {
+    "mega_menu": {
+      "desc_led_string_lights": "The all-rounder for indoors & outdoors",
+      "desc_christmas_tree_lights": "Made for the tree",
+      "desc_curtain": "Curtain lights for windows & walls",
+      "desc_icicle": "Icicle effect for roof & facade",
+      "desc_cluster": "Dense points of light, full effect",
+      "desc_net": "Net lights for hedges & bushes",
+      "product_count": {
+        "one": "{{ count }} product",
+        "other": "{{ count }} products"
+      },
+      "highlight": "Discover bestsellers",
+      "view_all": "View all {{ title }}",
+      "moment_1": "Long tables, warm light",
+      "moment_2": "Festive from tree to window",
+      "moment_3": "Warm light for indoors",
+      "moment_4": "Light that comes along"
+    },
     "showroom": {
       "text": "Coming soon to our shop",
       "button": "Questions? Write to us",
@@ -33,6 +51,7 @@
       "discover": "Discover"
     },
     "footer": {
+      "copyright": "© {{ year }} HeiPard, a brand of C&L Handels GmbH",
       "email_business": "Business",
       "email_support": "Support",
       "help_faq": "Help & FAQ",

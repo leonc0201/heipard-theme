@@ -54,19 +54,19 @@
                           <span class="heipard-mega__text">
                             <span class="heipard-mega__name">{{ childlink.title | escape }}</span>
                             <span class="heipard-mega__desc">
+                              {%- comment -%} Unterzeile je Kollektion aus den Sprachdateien (heipard.mega_menu.desc_*) {%- endcomment -%}
                               {%- case col.handle -%}
-                                {%- when 'led-string-lights' -%}Der Allrounder für drinnen & draußen
-                                {%- when 'christmas-tree-lights' -%}Für den Baum gemacht
-                                {%- when 'curtain' -%}Lichtervorhänge für Fenster & Wände
-                                {%- when 'icicle' -%}Eiszapfen-Effekt für Dach & Fassade
-                                {%- when 'cluster' -%}Dichte Lichtpunkte, voller Effekt
-                                {%- when 'net' -%}Lichternetze für Hecke & Busch
+                                {%- when 'led-string-lights' -%}{{ 'heipard.mega_menu.desc_led_string_lights' | t }}
+                                {%- when 'christmas-tree-lights' -%}{{ 'heipard.mega_menu.desc_christmas_tree_lights' | t }}
+                                {%- when 'curtain' -%}{{ 'heipard.mega_menu.desc_curtain' | t }}
+                                {%- when 'icicle' -%}{{ 'heipard.mega_menu.desc_icicle' | t }}
+                                {%- when 'cluster' -%}{{ 'heipard.mega_menu.desc_cluster' | t }}
+                                {%- when 'net' -%}{{ 'heipard.mega_menu.desc_net' | t }}
                               {%- endcase -%}
                             </span>
                             {%- if col.all_products_count > 0 -%}
                               <span class="heipard-mega__count">
-                                {{ col.all_products_count }}
-                                {%- if col.all_products_count == 1 %} Produkt{% else %} Produkte{% endif -%}
+                                {{ 'heipard.mega_menu.product_count' | t: count: col.all_products_count }}
                               </span>
                             {%- endif -%}
                           </span>
@@ -76,11 +76,21 @@
                   </ul>
 
                   {%- if section.settings.mega_highlight_image != blank -%}
+                    {%- liquid
+                      # Ohne eigene Überschrift in den Einstellungen: Text aus den Sprachdateien.
+                      # t liefert bereits maskiert, image_tag maskiert alt selbst: für alt entmaskieren.
+                      assign hl_text = section.settings.mega_highlight_heading | escape
+                      assign hl_alt = section.settings.mega_highlight_heading
+                      if section.settings.mega_highlight_heading == blank
+                        assign hl_text = 'heipard.mega_menu.highlight' | t
+                        assign hl_alt = hl_text | replace: '&#39;', "'" | replace: '&quot;', '"' | replace: '&amp;', '&'
+                      endif
+                    -%}
                     <a class="heipard-mega__highlight" href="{{ section.settings.mega_highlight_link | default: link.url }}">
-                      {{ section.settings.mega_highlight_image | image_url: width: 760 | image_tag: class: 'heipard-mega__highlight-img', loading: 'lazy', widths: '360, 540, 760', sizes: '(min-width: 990px) 30vw, 90vw', alt: section.settings.mega_highlight_heading | default: 'Bestseller entdecken' }}
+                      {{ section.settings.mega_highlight_image | image_url: width: 760 | image_tag: class: 'heipard-mega__highlight-img', loading: 'lazy', widths: '360, 540, 760', sizes: '(min-width: 990px) 30vw, 90vw', alt: hl_alt }}
                       <span class="heipard-mega__highlight-scrim" aria-hidden="true"></span>
                       <span class="heipard-mega__highlight-content">
-                        <span class="heipard-mega__highlight-heading">{{ section.settings.mega_highlight_heading | default: 'Bestseller entdecken' | escape }}</span>
+                        <span class="heipard-mega__highlight-heading">{{ hl_text }}</span>
                         <span class="heipard-mega__highlight-cta" aria-hidden="true">
                           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
                         </span>
@@ -90,13 +100,13 @@
                 </div>
 
                 <a href="{{ link.url }}" class="heipard-mega__all">
-                  Alle {{ link.title | escape }} ansehen
+                  {{ 'heipard.mega_menu.view_all' | t: title: link.title }}
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
                 </a>
 
               {%- else -%}
                 {%- comment -%} Typ 2: Momente-Panel — 4 kompakte Karten {%- endcomment -%}
-                {%- assign moment_subs = "Lange Tafeln, warmes Licht|Festlich von Baum bis Fenster|Warmes Licht für drinnen|Licht, das mitkommt" | split: "|" -%}
+                {%- comment -%} Unterzeilen der ersten vier Karten aus den Sprachdateien (heipard.mega_menu.moment_1 bis _4) {%- endcomment -%}
                 <ul class="heipard-mega__grid heipard-mega__grid--moments" role="list">
                   {%- for childlink in link.links -%}
                     {%- assign moment_key = 'moment_image_' | append: forloop.index -%}
@@ -112,9 +122,9 @@
                         </span>
                         <span class="heipard-mega__text">
                           <span class="heipard-mega__name">{{ childlink.title | escape }}</span>
-                          {%- assign moment_sub = moment_subs[forloop.index0] -%}
-                          {%- if moment_sub != blank -%}
-                            <span class="heipard-mega__desc">{{ moment_sub }}</span>
+                          {%- if forloop.index <= 4 -%}
+                            {%- assign moment_sub_key = 'heipard.mega_menu.moment_' | append: forloop.index -%}
+                            <span class="heipard-mega__desc">{{ moment_sub_key | t }}</span>
                           {%- endif -%}
                         </span>
                       </a>
