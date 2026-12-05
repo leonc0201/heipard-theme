@@ -1005,6 +1005,22 @@ geändert, weil kein Fund in meinen Bereich fiel (leere Links, sichtbares `[TBD]
   leeren Kollektionen Camping und Outdoor. Sie ist nirgends verlinkt.
 - **Blog „News“:** ohne Beitrag und nirgends verlinkt.
 
+## Punkt 5: Menütest mit deutschen Namen (Samstag, 05.12.)
+
+**Kurz:** Testmenü und eigenes Vorschau-Theme #200475672909 stehen, je Fassung drei Aufnahmen, dazu die Liste mit
+Titel und SEO-Titel der sechs Kollektionen. Nichts ist live. Einzelheiten und Bilder:
+`docs/data/teilu-menuetest-punkt5.md` und `docs/data/teilu-menuetest/`.
+
+- Mega-Menü und Menü mobil zeigen die sechs deutschen Namen sauber, nichts bricht um oder läuft über.
+- Die Kollektionsseite bleibt in beiden Fassungen „Curtain“, weil der Seitentitel der Kollektionstitel ist. Deutsch
+  wird sie erst mit der Titelliste.
+- **Passt nur zum Teil:** „Klassische Lichterketten“. In `led-string-lights` liegen auch zwei Smart-RGB-Produkte, eine
+  Baum-Kette mit Ring und Halloween. Die smarte RGB-Cluster-Kette liegt dort statt in `cluster`. Vorschlag: umordnen
+  oder neutral „LED-Lichterketten“.
+- **EN:** Das Testmenü zeigt auf `/en` die deutschen Namen. Beim Live-Gang setze ich die EN-Übersetzungen der sieben
+  Menüpunkte und der sechs Kollektionstitel mit. ES, FR und IT: Daniel.
+- Wartet auf Leons Wahl.
+
 ## Offen nach den Entscheidungen vom 05.12.
 
 **Bei Leon:** die zwei falschen Links in den Rechtstexten (oben), die Trust-Leiste auf ES, FR und IT („30 Tage
@@ -1013,6 +1029,7 @@ Rückgabe“, Daniel oder Lauf), wer die Rechtstexte am 04.12. übersetzt hat (P
 **Bei mir, Samstag:**
 - ~~9:00 Zwischenmessung und Punkt 6~~ erledigt, 0 Befunde (Abschnitt oben).
 - ~~Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen~~ erledigt 09:48, acht Punkte für Leon (Abschnitt oben).
-- Danach Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon.
+- ~~Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon~~ erledigt 10:00, wartet auf
+  Leons Wahl (Abschnitt oben).
 
 Nichts ging an Shenzhen oder Tyler.
