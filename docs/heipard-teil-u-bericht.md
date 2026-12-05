@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Freitag, 04.12.2026, 12:55 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh) und der dritte (04.12. mittags) stehen am Ende.
+**Stand:** Samstag, 05.12.2026, 02:30 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -786,5 +786,97 @@ Erledigt seit 15:00: Long-Tail B2 (N3.4, 1), Galerie-Alt-Texte (N3.4, 2).
 - Nach jeder Fertig-Meldung einer Sprache der Lauf nach Nachtrag 1, 5.2.
 - Sonntag 16:00 Schlussmessung.
 - Montag Teil U 6 mit `heipard.com/help`.
+
+Nichts ging an Shenzhen oder Tyler.
+
+
+---
+
+# Leons Entscheidungen vom 05.12.2026 nachts
+
+Neun Punkte, alles vor dem Launch. Stand dieses Teils: 02:30 Uhr.
+
+**Kurz:**
+- **Punkte 1 bis 3 sind live seit 02:22:08.** Die Hilfe-Seite hat die Antwortfrist unter „Schreib uns“ und den Satz
+  für Amazon-Käufer unter „Rückgabe“. Die neuen Servicezeiten stehen in allen fünf Sprachen, im Fuß, auf der
+  Hilfe-Seite und in der Trust-Leiste der Startseite.
+- Geprüft in der Vorschau und live, je 20 Ansichten (5 Sprachen, Hilfe-Seite und Startseite, mobil und Desktop):
+  0 Befunde.
+- **Punkt 4:** Der Empfänger bleibt info@heipard.com, am Theme ändert sich nichts.
+- **Punkte 5 und 6** folgen am Samstag: 6 in der Messung um 9 Uhr, 5 nach der Launch-Prüfung.
+- **Punkt 7:** Rechtstexte nicht angefasst. Bei der Suche nach Zeitangaben habe ich darin Fehler gefunden, siehe unten.
+
+## Punkte 1 bis 3: Hilfe-Seite und Servicezeiten
+
+| Schlüssel | DE | EN | ES, FR, IT |
+|---|---|---|---|
+| `heipard.kontakt.zeiten` | Mo. bis Do. 8 bis 16:30 Uhr, Fr. 8 bis 13:30 Uhr | Mon to Thu 8 am to 4:30 pm, Fri 8 am to 1:30 pm | selbst gesetzt (Punkt 3): ES „Lun. a jue. de 8:00 a 16:30 h, vie. de 8:00 a 13:30 h“, FR „Du lun. au jeu. de 8 h à 16 h 30, ven. de 8 h à 13 h 30“, IT „Lun. a gio. dalle 8 alle 16:30, ven. dalle 8 alle 13:30“ |
+| `heipard.hilfe.antwortzeit` (neu) | Wir antworten dir in der Regel innerhalb von 48 Stunden, am Wochenende kann es etwas länger dauern. | We usually reply within 48 hours. On weekends it may take a little longer. | englischer Platzhalter |
+| `heipard.hilfe.amazon` (neu) | Bei Amazon gekauft? Rücksendungen laufen über dein Amazon-Konto. Fragen zum Produkt kannst du uns trotzdem hier schreiben. | Bought on Amazon? Returns go through your Amazon account. You can still write to us here with questions about the product. | englischer Platzhalter |
+
+**Weitere Zeitangabe im Theme:** Die Trust-Leiste der Startseite hatte die alten Zeiten als feste Einstellung
+(„Mo. bis Fr., 9 bis 16 Uhr“, auf ES, FR und IT alte Übersetzungen mit Gedankenstrich).
+- Der Block mit dem Symbol Service liest jetzt denselben Sprachschlüssel wie Fuß und Hilfe-Seite. Ein Hinweis im
+  Editor sagt das.
+- Die Einstellung in `templates/index.json` habe ich nicht angefasst.
+- Sonst gibt es im Theme keine Zeitangabe. Die Lieferzeiten (1 bis 3, 3 bis 10, 5 bis 15 Werktage) sind keine
+  Servicezeiten.
+
+**Ablauf:**
+- Branch `n4-hilfe-zeiten`, Commit `c79ba88` mit 8 Dateien:
+  - 5 Sprachdateien,
+  - `sections/heipard-hilfe.liquid` und `assets/heipard-hilfe.css`,
+  - `sections/heipard-trust-bar.liquid`.
+- In ES, FR und IT kamen nur die zwei neuen Zeilen dazu, und eine Zeile hat sich geändert (`zeiten`). Vorher habe ich
+  geprüft, dass live und `git` byte-gleich sind. Es ging also keine Übersetzung verloren.
+- Theme Check: 1 Fehler, 14 Warnungen, wie `main`, keine in den geänderten Dateien.
+- **Neues Vorschau-Theme #200469381453** „zz-vorschau Teil U N4 Hilfe-Zeiten (kann weg)“ als Kopie von live, die
+  Dateien per Raw-URL des Commits.
+  - Erst nach dem Kopieren hochladen: Der erste Upload lief, während Shopify das Theme noch kopierte, und wurde
+    überschrieben. Nach dem zweiten Upload sind die Prüfsummen gleich `git`.
+- `main` per Fast-Forward auf `c79ba88`, Push 02:21:58, live übernommen 02:22:08. Prüfsummen der 8 Dateien live gleich
+  `main`.
+
+**Prüfung live, 02:22:30 bis 02:23:05:** 20 Ansichten, 0 Befunde:
+- Antwortfrist, Amazon-Satz und Zeiten sind auf der Hilfe-Seite vorhanden.
+- Fuß und Trust-Leiste zeigen die neuen Zeiten.
+- Kein „translation missing“, keine alten Zeiten, kein waagrechter Überlauf.
+- Aufnahmen mobil DE/EN/FR: `n4_vorschau/*.png` im Arbeitsordner.
+
+**Daniels Liste:**
+- `heipard.kontakt.zeiten` steht jetzt mit „gesetzt, bitte prüfen“.
+- Die Zeile Trust-Leiste s4 ist als „entfällt“ markiert, weil der Block den Schlüssel zeigt.
+- Zwei neue Zeilen mit englischem Platzhalter.
+- Die CSV hat jetzt 2.944 Zeilen, die Sicherung liegt im Arbeitsordner.
+
+**Auf der Startseite gefunden, Daniels Bereich, Rang 1 seit 03.12.:** ES, FR und IT zeigen in der Trust-Leiste
+weiterhin „30 días de derecho de devolución, Sin peros“, „Droit de retour de 30 jours, Sans aucune hésitation“ und
+„30 giorni di diritto di reso, Senza se e senza ma“. Das ist eine falsche Zusage, DE zeigt dort „Lichterketten &
+Solarleuchten“. Der Lauf von Translate & Adapt hat es bis 02:30 nicht ersetzt.
+
+## Suche nach Zeitangaben im Shop (Punkt 3, Rechtstexte nur gemeldet)
+
+- **Seiten:** Hilfe & Kontakt und Vertrag widerrufen haben keinen eigenen Text, also keine Zeitangabe.
+- **Produkte, Metaobjekte, Kollektionen:** In der DE-Spalte von Daniels Liste (alle übersetzbaren Texte) gibt es keine
+  Servicezeit außer den zwei Zeilen oben.
+- **Kontaktinformationen** (`/policies/contact-information`, Rechtstext): Die Öffnungszeiten passen zu den neuen
+  Zeiten (Mo. bis Do. 08:00 - 16:30, Fr. 08:00 - 13:30, Sa. und So. geschlossen). Dabei sind mir zwei Fehler
+  aufgefallen:
+  - Der Mail-Link zeigt den Text info@heipard.com, führt aber auf **mailto:info@ozeanos.com**.
+  - Daneben steht ein leerer Link auf mailto:info@lumo-nova.de.
+- **Widerrufsbelehrung** (`/policies/refund-policy`): Der Link zum Online-Widerruf zeigt
+  https://www.heipard.com/pages/vertrag-widerrufen, führt aber auf
+  **https://www.lumo-nova.de/pages/vertrag-widerrufen**.
+
+## Offen nach den Entscheidungen vom 05.12.
+
+**Bei Leon:** die zwei falschen Links in den Rechtstexten (oben), die Trust-Leiste auf ES, FR und IT („30 Tage
+Rückgabe“, Daniel oder Lauf), wer die Rechtstexte am 04.12. übersetzt hat (Punkt 7).
+
+**Bei mir, Samstag:**
+- 9:00 Zwischenmessung, dazu Punkt 6: alle ES-, FR- und IT-Beschreibungen und SEO-Beschreibungen gegen DE nach den
+  Prüfregeln der Liste (Netzteil, Zahlen, Zusagen, Gedankenstriche).
+- Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen.
+- Danach Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon.
 
 Nichts ging an Shenzhen oder Tyler.

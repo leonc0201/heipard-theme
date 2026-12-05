@@ -1,13 +1,14 @@
 # Liste für Daniel: Spanisch, Französisch und Italienisch vor dem Launch
 
-**Stand:** Freitag, 04.12.2026, 15:15 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
+**Stand:** Samstag, 05.12.2026, 02:25 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
 **Neu am 04.12. mittags: Du übersetzt mit Translate & Adapt.** Der Lauf über den ganzen Shop füllt, was fehlt, und
 erneuert veraltete Maschinenübersetzungen. Von Hand eingetragene oder bearbeitete Übersetzungen ändert er nicht. Was
 er nach Shopifys Beschreibung nicht übernimmt, bleibt Handarbeit für dich:
 
-1. **Englische Theme-Zeilen, 45 Sprachschlüssel.** 15 für Kopf und Fuß (`heipard.mega_menu.*`,
-   `heipard.footer.copyright`) und 30 für die Seite Hilfe & Kontakt (`heipard.hilfe.*`, `heipard.kontakt.zeiten`).
+1. **Englische Theme-Zeilen, 46 Sprachschlüssel.** 15 für Kopf und Fuß (`heipard.mega_menu.*`,
+   `heipard.footer.copyright`) und 31 für die Seite Hilfe & Kontakt (`heipard.hilfe.*`, seit 05.12. mit
+   `antwortzeit` und `amazon`).
    Dort steht auf ES, FR und IT heute Englisch als Platzhalter. Bei Theme-Texten ergänzt der Lauf nur, was fehlt, diese
    Zeilen bleiben also vermutlich englisch. In der CSV: `art_des_fehlers` = „Englisch (Platzhalter bis zur
    Übersetzung)“. Dazu der Seitentitel der Hilfe-Seite: Er steht heute auf „Contacto“, „Contact“ und „Contatti“ und ist
@@ -15,6 +16,11 @@ er nach Shopifys Beschreibung nicht übernimmt, bleibt Handarbeit für dich:
 2. **Abschnitt „Genau so übernehmen“** (weiter unten). Stromquelle und „nicht enthalten“ erkennt das Theme nur in genau
    dieser Schreibweise. Bitte nach dem Lauf jede Zeile dort mit dem Ergebnis vergleichen.
 3. **Rechtstexte** (Rang 1, fünf Richtlinien). Die übersetzt der Lauf nicht. Bitte weiter erst nach Leons Bescheid.
+
+**Neu am 05.12. nachts (Leons Entscheidungen):** Die Servicezeiten `heipard.kontakt.zeiten` habe ich in ES, FR und IT
+selbst gesetzt (Mo. bis Do. 8 bis 16:30 Uhr, Fr. 8 bis 13:30 Uhr), bitte nur prüfen. Die Trust-Leiste der Startseite
+zeigt im Block Service jetzt denselben Schlüssel, ihre alte Übersetzung „Lu–Vi 9–16 h“ entfällt. Zwei neue Sätze auf der
+Hilfe-Seite (Antwortfrist, Amazon-Käufer) stehen mit englischem Platzhalter in der CSV.
 
 **Neuer deutscher Text an zwei Produkten (12:33 bis 12:39).** Zwei Blöcke beschrieben ein Detail, das das echte Produkt
 nicht hat: hp-bsx-002 „Doppelte Kontur“ (der Stern hat eine Kontur) und hp-dgm-048 „Mit karierter Schleife“ (welche
