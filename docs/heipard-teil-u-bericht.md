@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Samstag, 05.12.2026, 09:20 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
+**Stand:** Samstag, 05.12.2026, 10:00 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -911,6 +911,100 @@ an die Asset-Instanz, nichts an Leon.
 peros“ und die entsprechenden Texte (falsche Zusage, bei Leon). Dazu FR beim ersten Punkt „J'arrive tout de suite“
 für DE „Schnell bei dir“, das passt nicht. Beides ist Daniels Bereich, Rang 1.
 
+## Launch-Prüfung der ganzen Seite (Teil U 4, Samstag 05.12.)
+
+**Kurz:** 820 Aufrufe ohne technischen Fehler. Kein Preis, kein Kaufknopf, kein Platzhalter, keine alte Servicezeit.
+Vor dem Launch bleiben acht Punkte, die Leon entscheidet: Inhalte, Fakten und Rechtstexte. Am Theme habe ich nichts
+geändert, weil kein Fund in meinen Bereich fiel (leere Links, sichtbares `[TBD]`).
+
+**Umfang:**
+- 205 Pfade: Startseite, 116 aktive Produkte, alle 72 Kollektionen samt Übersicht, die zwei Seiten, sechs Rechtstexte,
+  Suche (zwei Begriffe), `/cart`, Blog, eine absichtlich falsche Adresse.
+- Jeder Pfad in DE und EN, am Desktop (1440 px) und mobil (390 px): 820 Aufrufe, 09:12 bis 09:36.
+- Dazu `robots.txt` und `sitemap.xml`, der Variantenwechsel an allen Produkten mit Varianten (Nachtrag 2, 6.4,
+  09:40 bis 09:48) und die 30 Maß-Fälle (Nachtrag 3, 09:16 bis 09:22).
+- Gesucht nach den Punkten aus Teil U 4: Platzhalter, leere Links und Knöpfe, 404, fremde Domains, Preise und
+  Kaufknöpfe, Deutsch auf EN, Gedankenstriche, Angaben zu Zeiten, Versand und Rückgabe. Außerdem: sichtbare Codes,
+  Bilder, die nicht laden, leere Bildflächen, B1 vorn, waagrechter Überlauf, JS-Fehler. Für Suchmaschinen: Titel,
+  Meta-Description und `og:image`.
+- Einzelheiten und Listen: `docs/data/teilu-launchpruefung-0512.md`.
+
+**In Ordnung:**
+- **Status:** 816 Aufrufe mit 200. Die 4 Aufrufe mit 404 sind die absichtlich falsche Adresse, sie zeigt die 404-Seite.
+  Kein Link zeigt auf ein Ziel außerhalb der geprüften Liste.
+- **Showroom:** Keine Seite zeigt einen Preis, einen Warenkorb- oder Kaufknopf. `/cart` zeigt „Der Shop öffnet bald“
+  bzw. „The shop opens soon“.
+- **Sichtbare Codes:** In DE und EN gibt es kein `[TBD]`, keinen Platzhalter oder Testtext, kein „translation
+  missing“, keinen Liquid-Fehler, Sprachschlüssel, `gid://`, Steuerwert und kein `&#39;`.
+- **Leere Links:** keine. Der einzige Treffer war die Zahl 1 in der Seitennavigation; das ist Dawns Markierung der
+  aktuellen Seite (`aria-current`, ohne Ziel), kein Fehler.
+- **Zeiten, Versand, Rückgabe:**
+  - Auf jeder Seite stehen in Fuß und Hilfe die neuen Servicezeiten, nirgends die alten.
+  - Versand 1 bis 3 Werktage (Deutschland) und 3 bis 10 Werktage (EU), Widerruf 14 Tage, DE und EN gleich.
+  - Die Hilfe-Seite verweist auf die Rechtstexte und nennt keine eigene Frist. Kein Widerspruch in DE und EN.
+- **Bilder:**
+  - Alle Bildblöcke der Feature-Sektion haben ein Bild, B1 steht auf jeder Produktseite vorn.
+  - Kein sichtbares Bild lädt nicht.
+  - Variantenwechsel: 34 Produkte, 119 Varianten, am Desktop und mobil, 0 Befunde. Jede Variante zeigt ihr
+    Variantenbild an erster Stelle, wo sie eins hat (109). Die 10 übrigen haben keins.
+- **robots.txt:** 200, `Allow: /`, keine Sperre. Die Familien-Kollektionen tragen wie gewollt `noindex`.
+- **Mobil:** kein waagrechter Überlauf, keine JS-Fehler.
+
+### Vor dem Launch (Entscheidung bei Leon, nichts geändert)
+
+1. **Fünf aktive Produkte haben kein einziges Bild:** hp-ol-15, hp-ol-75, hp-ol-100, hp-solm-12m-ww,
+   hp-vit-864l-eu-1.
+   - In der Admin-API hat jedes 0 Medien, seit dem 23. bzw. 27.11. unverändert. Die Asset-Instanz wartet seit dem
+     16.11. auf ein Bild für Position 1.
+   - Die Seiten zeigen eine leere Galerie und haben kein `og:image`.
+   - Vorschlag: bis zum Bild auf Entwurf setzen, oder ein Bild für Position 1 freigeben.
+2. **hp-dpm-300 zeigt auf EN einen deutschen Absatz.**
+   - Es ist der Blocktext von `dpm-b2` unter „Put away without tangles“: „Nach den Feiertagen wickelst du die Kette
+     einfach zurück auf die Spule. Es gibt sie mit 300 LEDs auf 30 m oder 600 LEDs auf 60 m.“
+   - Seit Teil N hat er bewusst kein EN, weil DE unvollständig ist: Das Produkt gibt es in 30, 40, 60 und 80 m.
+   - ES, FR und IT zeigen ebenfalls Deutsch.
+   - Vorschlag DE: „… Es gibt sie von 30 m mit 300 LEDs bis 80 m mit 800 LEDs.“ EN: „After the holidays, you simply
+     wind the string lights back onto the reel. They come in lengths from 30 m with 300 LEDs to 80 m with 800 LEDs.“
+   - Vor dem Schreiben gleiche ich die LED-Zahlen mit `led_anzahl` der Varianten ab. Die SEO-Beschreibung nennt schon
+     „300 bis 800 LEDs“.
+3. **Startseite ohne Meta-Description und ohne `og:image`.**
+   - Beides kommt aus dem Admin: Onlineshop, Einstellungen, Titel und Meta-Beschreibung der Startseite. Das Bild für
+     soziale Medien kommt aus den Theme-Einstellungen.
+   - Text und Bild entscheidet Leon. Beim Text helfe ich gern mit einem Vorschlag in DE und EN.
+4. **Kollektionen ohne Beschreibung und SEO-Text.**
+   - Keine der 72 Kollektionen hat eine Beschreibung oder einen SEO-Titel.
+   - 9 der 15 sichtbaren Kollektionen (ohne `familie-`) haben auch kein Bild und deshalb kein `og:image`:
+     Lichterketten, Solar & Garten, Weihnachten, Weihnachtsbäume, Motif Lights, Smart, Camping, Outdoor und die
+     technische `frontpage`.
+   - Die Titel der sechs Unterkategorien sind englisch („Curtain | HeiPard“). Das kommt mit Punkt 5 (Menütest) als
+     Liste.
+5. **Camping ist leer, die Startseite verlinkt zweimal darauf.**
+   - Die Kollektion `camping` hat 0 Produkte. Verlinkt ist sie über die Bento-Kachel „Camping & Outdoor“ und eine
+     Anlass-Kachel.
+   - Vorschlag: Produkte zuordnen, oder beide Kacheln auf eine gefüllte Kollektion stellen bzw. ausblenden. Das ist
+     eine Einstellung in `templates/index.json`, in Minuten erledigt, sobald Leon entscheidet.
+6. **Rechtstexte**, wie schon gemeldet:
+   - In den Kontaktinformationen führt der Mail-Link auf info@ozeanos.com, dazu ein leerer lumo-nova-Link.
+   - Die Widerrufsbelehrung DE verlinkt lumo-nova.de.
+   - Neu: Gedankenstriche in den AGB (DE) und in der Datenschutzerklärung (DE und EN), 17 Stellen.
+   - Nur gemeldet.
+7. **ES, FR und IT, Trust-Leiste:** „30 Tage Rückgabe, ohne Wenn und Aber“, wie gemeldet. Daniels Bereich, Rang 1.
+8. **Maße:** 6 der 30 Fälle fehlen an einzelnen Varianten (Fälle 25 bis 30, siehe
+   `docs/data/teilu-n3-masse-30-faelle.md`). Gemeldet an die Asset-Instanz um 09:35, sie setzt nach Leons Freigabe.
+
+### Nach dem Launch
+
+- **38 Produkte ohne Beschreibung**, deshalb ohne Meta-Description in DE und EN. Die Seiten sind sonst vollständig
+  (Feature-Sektion, Technik). Liste in der Datendatei.
+- **sitemap.xml** antwortet mit 404, solange das Passwort an ist. Shopify gibt sie erst danach heraus, dann bekommt
+  `robots.txt` auch die Sitemap-Zeile. Prüfe ich am Montag mit Teil U 6.
+- **Kacheln ohne eigenes Ziel:** „Party & Terrasse“, „Eiszapfen & Vorhang“ und zwei Anlass-Kacheln führen auf „Alle
+  Produkte“. Das ist so gebaut (Rückfall statt `#`) und kein leerer Link. Mit eigenen Kollektionen würden sie mehr
+  bringen.
+- **Kollektionsübersicht `/collections`:** Sie zeigt auch die technische Kollektion „Home page“ (`frontpage`) und die
+  leeren Kollektionen Camping und Outdoor. Sie ist nirgends verlinkt.
+- **Blog „News“:** ohne Beitrag und nirgends verlinkt.
+
 ## Offen nach den Entscheidungen vom 05.12.
 
 **Bei Leon:** die zwei falschen Links in den Rechtstexten (oben), die Trust-Leiste auf ES, FR und IT („30 Tage
@@ -918,7 +1012,7 @@ Rückgabe“, Daniel oder Lauf), wer die Rechtstexte am 04.12. übersetzt hat (P
 
 **Bei mir, Samstag:**
 - ~~9:00 Zwischenmessung und Punkt 6~~ erledigt, 0 Befunde (Abschnitt oben).
-- Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen.
+- ~~Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen~~ erledigt 09:48, acht Punkte für Leon (Abschnitt oben).
 - Danach Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon.
 
 Nichts ging an Shenzhen oder Tyler.
