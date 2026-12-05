@@ -10,7 +10,7 @@
 {
   "heipard": {
     "kontakt": {
-      "zeiten": "Mo. bis Fr., 9 bis 16 Uhr"
+      "zeiten": "Mo. bis Do. 8 bis 16:30 Uhr, Fr. 8 bis 13:30 Uhr"
     },
     "hilfe": {
       "intro": "Hier findest du Hilfe zu deinem HeiPard-Produkt und schreibst uns direkt.",
@@ -23,6 +23,7 @@
       "such_button": "Suchen",
       "such_leer": "Kein Produkt gefunden. Prüf die Schreibweise oder schreib uns.",
       "nachricht_titel": "Schreib uns",
+      "antwortzeit": "Wir antworten dir in der Regel innerhalb von 48 Stunden, am Wochenende kann es etwas länger dauern.",
       "thema": "Thema",
       "thema_produkt": "Hilfe zu einem Produkt",
       "thema_shop": "Frage zu Produkten oder zum Shop",
@@ -41,6 +42,7 @@
       "telefon": "Telefon",
       "rueckgabe_titel": "Rückgabe",
       "rueckgabe_text": "Hier findest du die Widerrufsbelehrung und das Formular zum Widerruf.",
+      "amazon": "Bei Amazon gekauft? Rücksendungen laufen über dein Amazon-Konto. Fragen zum Produkt kannst du uns trotzdem hier schreiben.",
       "widerrufsrecht": "Widerrufsrecht"
     },
     "mega_menu": {

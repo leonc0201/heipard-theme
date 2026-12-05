@@ -578,7 +578,7 @@
   },
   "heipard": {
     "kontakt": {
-      "zeiten": "Mon to Fri, 9 a.m. to 4 p.m."
+      "zeiten": "Du lun. au jeu. de 8 h à 16 h 30, ven. de 8 h à 13 h 30"
     },
     "hilfe": {
       "intro": "Find help with your HeiPard product here, or write to us directly.",
@@ -591,6 +591,7 @@
       "such_button": "Search",
       "such_leer": "No product found. Check the spelling or write to us.",
       "nachricht_titel": "Write to us",
+      "antwortzeit": "We usually reply within 48 hours. On weekends it may take a little longer.",
       "thema": "Topic",
       "thema_produkt": "Help with a product",
       "thema_shop": "Question about products or the shop",
@@ -609,6 +610,7 @@
       "telefon": "Phone",
       "rueckgabe_titel": "Returns",
       "rueckgabe_text": "Here you'll find the cancellation policy and the withdrawal form.",
+      "amazon": "Bought on Amazon? Returns go through your Amazon account. You can still write to us here with questions about the product.",
       "widerrufsrecht": "Right of withdrawal"
     },
     "mega_menu": {

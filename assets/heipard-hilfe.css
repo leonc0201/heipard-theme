@@ -161,6 +161,7 @@
   gap: 1rem;
   min-height: 4.4rem;
 }
+.heipard-hilfe .heipard-hilfe__teil .heipard-hilfe__amazon { margin: 1.6rem 0 0; }
 .heipard-hilfe .heipard-hilfe__direkt-icon { display: inline-flex; width: 2rem; height: 2rem; color: var(--primary); }
 .heipard-hilfe .heipard-hilfe__direkt-icon svg { width: 100%; height: 100%; }
 .heipard-hilfe .heipard-hilfe__direkt a,

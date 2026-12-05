@@ -2,7 +2,8 @@
   Seite „Hilfe & Kontakt“ (Teil U, Nachtrag 2, Abschnitt 5). Ziel des QR-Codes auf der Verpackung
   (heipard.com/help, Weiterleitung auf /pages/contact) und des Showroom-Kastens. Fast alle Besucher kommen vom Handy.
   Reihenfolge: Sprachzeile, Titel, zwei Einstiege, Dein Produkt (Suche nur nach Produkten), Schreib uns (Formular),
-  Direkter Kontakt (eine Quelle mit dem Fuß: Theme-Einstellungen „Kontakt“ + heipard.kontakt.zeiten), Rückgabe.
+  Direkter Kontakt (eine Quelle mit dem Fuß: Theme-Einstellungen „Kontakt“ + heipard.kontakt.zeiten), Rückgabe mit
+  Satz für Amazon-Käufer. Unter „Schreib uns“ die Antwortfrist (Leons Entscheidungen 5.12.2026).
   Nicht auf diese Seite: Bitte um Bewertungen, Gutscheine, Rabatte, Newsletter, Werbeblöcke (Amazon-Regel für Beileger).
 {%- endcomment -%}
 {{ 'heipard-hilfe.css' | asset_url | stylesheet_tag }}
@@ -73,6 +74,7 @@
 
   <section class="heipard-hilfe__teil" id="nachricht" aria-labelledby="HilfeNachrichtTitel">
     <h2 class="heipard-hilfe__h2" id="HilfeNachrichtTitel">{{ 'heipard.hilfe.nachricht_titel' | t }}</h2>
+    <p>{{ 'heipard.hilfe.antwortzeit' | t }}</p>
     {%- form 'contact', id: 'HeipardHilfeForm', class: 'heipard-hilfe__form' -%}
       {%- if form.posted_successfully? -%}
         <p class="heipard-hilfe__meldung heipard-hilfe__meldung--ok" role="status" tabindex="-1" autofocus>{{ 'heipard.hilfe.erfolg' | t }}</p>
@@ -140,6 +142,7 @@
       <li><a href="{{ wurzel }}/policies/refund-policy">{{ 'heipard.hilfe.widerrufsrecht' | t }}</a></li>
       <li><a href="{{ wurzel }}/pages/vertrag-widerrufen">{{ 'heipard.footer.withdraw_contract' | t }}</a></li>
     </ul>
+    <p class="heipard-hilfe__amazon">{{ 'heipard.hilfe.amazon' | t }}</p>
   </section>
 </div>
 

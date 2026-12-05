@@ -32,8 +32,19 @@
               {%- endif -%}
             </span>
           {%- endif -%}
-          {%- if block.settings.subline != blank -%}
-            <span class="heipard-trust__subline">{{ block.settings.subline | escape }}</span>
+          {%- liquid
+            # Service: die Servicezeiten kommen aus derselben Quelle wie Fuß und Hilfe-Seite (heipard.kontakt.zeiten),
+            # in jeder Sprache. Leons Entscheidungen 5.12.2026.
+            assign subline = block.settings.subline
+            if block.settings.icon == 'service'
+              assign kontakt_zeiten = 'heipard.kontakt.zeiten' | t
+              if kontakt_zeiten != blank
+                assign subline = kontakt_zeiten
+              endif
+            endif
+          -%}
+          {%- if subline != blank -%}
+            <span class="heipard-trust__subline">{{ subline | escape }}</span>
           {%- endif -%}
         </span>
       </div>
@@ -74,7 +85,7 @@
           "default": "shipping"
         },
         { "type": "text", "id": "title", "label": "Titel", "default": "Titel" },
-        { "type": "text", "id": "subline", "label": "Subline", "default": "Subline" },
+        { "type": "text", "id": "subline", "label": "Subline", "default": "Subline", "info": "Beim Icon Service stehen hier die Servicezeiten aus dem Sprachtext heipard.kontakt.zeiten (wie im Fuß), dieses Feld gilt dann nicht." },
         { "type": "checkbox", "id": "tbd", "label": "Unverifiziert ([TBD] anzeigen)", "info": "Sichtbar markieren, bis die Aussage vor Launch faktisch bestaetigt ist.", "default": false }
       ]
     }
