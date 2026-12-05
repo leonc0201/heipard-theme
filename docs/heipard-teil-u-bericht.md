@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Samstag, 05.12.2026, 02:30 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
+**Stand:** Samstag, 05.12.2026, 09:20 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -711,6 +711,8 @@ zu leeren, weil der Block dort ganz wegfällt. Einen zweiten Test macht sie nur 
       seit 15:05 ausgeblendet ist (N3.4). Fremder EN-Text ist keiner aufgetaucht, deshalb ging nichts an Leon.
     - Den Text von ES, FR und IT habe ich ebenfalls gegen 12:48 verglichen. Außer den zwei B2-Zeilen an pvc-150g ist er
       gleich, der Lauf von Translate & Adapt hat diese zehn Produktseiten also bis 18:00 noch nicht sichtbar verändert.
+  - **Lauf Samstag 9:00** (09:00:05 bis 09:01:55, 50 Seiten): **0 Befunde.** Einzelheiten im Abschnitt „Zwischenmessung
+    9:00 und Punkt 6“ am Ende.
 - **EN (3.3):** Meine EN-Schreibvorgänge seit 05:00 (nur die Blocktexte oben) habe ich der Asset-Instanz genannt. Sie
   zählen bei ihrer Wache nicht als fremde Änderung.
 
@@ -803,7 +805,8 @@ Neun Punkte, alles vor dem Launch. Stand dieses Teils: 02:30 Uhr.
 - Geprüft in der Vorschau und live, je 20 Ansichten (5 Sprachen, Hilfe-Seite und Startseite, mobil und Desktop):
   0 Befunde.
 - **Punkt 4:** Der Empfänger bleibt info@heipard.com, am Theme ändert sich nichts.
-- **Punkte 5 und 6** folgen am Samstag: 6 in der Messung um 9 Uhr, 5 nach der Launch-Prüfung.
+- **Punkt 6** (9:00): 459 Texte in ES, FR und IT gegen DE geprüft, 0 echte Funde. **Punkt 5** folgt nach der
+  Launch-Prüfung.
 - **Punkt 7:** Rechtstexte nicht angefasst. Bei der Suche nach Zeitangaben habe ich darin Fehler gefunden, siehe unten.
 
 ## Punkte 1 bis 3: Hilfe-Seite und Servicezeiten
@@ -868,14 +871,53 @@ Solarleuchten“. Der Lauf von Translate & Adapt hat es bis 02:30 nicht ersetzt.
   https://www.heipard.com/pages/vertrag-widerrufen, führt aber auf
   **https://www.lumo-nova.de/pages/vertrag-widerrufen**.
 
+## Zwischenmessung 9:00 und Punkt 6 (Samstag, 05.12.)
+
+**Kurz:** Zwischenmessung 0 Befunde. Punkt 6: 459 Texte in ES, FR und IT gegen DE geprüft, 0 echte Funde. Nichts ging
+an die Asset-Instanz, nichts an Leon.
+
+**Zwischenmessung** (09:00:05 bis 09:01:55, Shop HeiPard geprüft, 50 Seiten, dieselben zehn Produkte wie 12:48 und
+18:00): **0 Befunde.**
+- ES, FR und IT zeigen in allen zehn Produkten dieselbe Blockfolge, Serienleiste, dasselbe Zeitband und dieselben
+  Symbole wie DE. Keine sichtbaren Codes, Platzhalter oder `&#39;`.
+- EN gegen 12:48: gleich bis auf die zwei B2-Zeilen an pvc-150g (seit 15:05 ausgeblendet, N3.4). Kein fremder EN-Text.
+- ES, FR und IT gegen 18:00: An vier Produkten hat der Lauf von Translate & Adapt die Beschreibung neu gefasst
+  (hp-ctl-210-eu-1, hp-csl-200-c, hp-dfm-400-eu-2, hp-rit-280). Der Strom-Satz heißt jetzt „se conecta a una toma de
+  corriente“, „se branche sur une prise“, „si collega a una presa“, vorher „über ein Netzteil“ bzw. „Transformator“.
+  Das passt jetzt zu DE („wird an eine Steckdose angeschlossen“), ist also eine Verbesserung.
+  - Kleinigkeit in ES hp-csl-200-c: „este cortina de luces“, richtig wäre „esta cortina“. Daniels Bereich.
+
+**Punkt 6, Beschreibungen und SEO-Beschreibungen in ES, FR und IT:**
+- Abruf von der Storefront: alle 116 aktiven Produkte in fünf Sprachen, Beschreibung (`products.json`) und
+  Meta-Description der Produktseite. Ausgangsstand 02:30 bis 02:38, Messung 09:02 bis 09:11.
+- Geprüft gegen DE nach den Regeln aus Nachtrag 1, 5.2 (wie in Daniels Liste): fremde Schriftzeichen, Platzhalter,
+  Mailadressen, falsche Zusagen (Rückgabe, Garantie, gratis), Zahlen, deutsche Wörter, Gedankenstriche. Dazu die
+  Netzteil-Regel: Nennt der Text ein Netzteil, Adapter oder Trafo, wenn DE keins nennt, oder umgekehrt, und stimmt
+  die Verneinung („nicht im Lieferumfang“)?
+- Die Neufassung vom Freitag 21:58 (41 ES-Beschreibungen, 2 SEO-Beschreibungen) war um 02:30 schon sichtbar und ist
+  in beiden Ständen enthalten. FR und IT sind mitgeprüft.
+- **Ergebnis 9:00:** 459 Texte, **0 echte Funde**. Seit 02:30 hat sich kein Text geändert.
+  - Ein Treffer bleibt, er ist richtig: FR hp-ol-s11-30 „peut être couplée à deux autres guirlandes“ heißt drei Ketten,
+    DE „bis zu 3 Ketten“.
+  - Bei 9 Produkten (3 DE, 6 EN) kam die Meta-Description beim ersten Abruf nicht, weil der Shop gedrosselt hat. Einzeln
+    nachgeholt: alle 9 unverändert.
+- Der erste Durchlauf um 02:38 hatte 7 Treffer, alle Lücken in meinen Regeln. DE „Transformator“ war nicht erfasst,
+  FR „aucun adaptateur secteur n'est fourni“ nicht als Verneinung erkannt, FR „alimentation“ allein nicht als Netzteil,
+  und Zahlwörter („cinq“, „vier“) nicht als Zahl. Nachgeschärft, danach nur noch der richtige Treffer oben.
+- **Nebenbei gefunden:** 38 aktive Produkte haben in DE weder Beschreibung noch SEO-Beschreibung. Ihre Seiten liefern
+  deshalb keine Meta-Description. Das kommt in die Launch-Prüfung (Grundlagen für Suchmaschinen).
+
+**Trust-Leiste der Startseite um 09:12:** ES, FR und IT zeigen weiterhin „30 días de derecho de devolución, Sin
+peros“ und die entsprechenden Texte (falsche Zusage, bei Leon). Dazu FR beim ersten Punkt „J'arrive tout de suite“
+für DE „Schnell bei dir“, das passt nicht. Beides ist Daniels Bereich, Rang 1.
+
 ## Offen nach den Entscheidungen vom 05.12.
 
 **Bei Leon:** die zwei falschen Links in den Rechtstexten (oben), die Trust-Leiste auf ES, FR und IT („30 Tage
 Rückgabe“, Daniel oder Lauf), wer die Rechtstexte am 04.12. übersetzt hat (Punkt 7).
 
 **Bei mir, Samstag:**
-- 9:00 Zwischenmessung, dazu Punkt 6: alle ES-, FR- und IT-Beschreibungen und SEO-Beschreibungen gegen DE nach den
-  Prüfregeln der Liste (Netzteil, Zahlen, Zusagen, Gedankenstriche).
+- ~~9:00 Zwischenmessung und Punkt 6~~ erledigt, 0 Befunde (Abschnitt oben).
 - Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen.
 - Danach Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon.
 
