@@ -2,6 +2,12 @@
 
 **Stand:** Samstag, 05.12.2026, 02:25 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
+**Neu am 06.12., 16 Uhr (Schlussmessung):** Der Lauf hat Produkte, Metafelder, Optionen, Kollektionen und Menüs fertig
+übersetzt, die 47 veralteten Beschreibungen sind erneuert. **Noch nicht übersetzt:** Feature-Blöcke, Fragen, Sets und
+Pflege-Texte (11 von 2.865 Feldern je Sprache) und die Alt-Texte der Bilder (0 von 1.099). Handarbeit bleibt wie
+unten beschrieben: die 46 englischen Theme-Zeilen, „Genau so übernehmen“, die Rechtstexte. Den aktuellen Stand je
+Zeile zeigt `launch-daniel-stand-2026-12-06-1600.csv` (Spalte `vergleich_05_12`).
+
 **Neu am 04.12. mittags: Du übersetzt mit Translate & Adapt.** Der Lauf über den ganzen Shop füllt, was fehlt, und
 erneuert veraltete Maschinenübersetzungen. Von Hand eingetragene oder bearbeitete Übersetzungen ändert er nicht. Was
 er nach Shopifys Beschreibung nicht übernimmt, bleibt Handarbeit für dich:

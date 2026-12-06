@@ -1,6 +1,6 @@
 # Bericht Teil U: Launch als Showroom
 
-**Stand:** Samstag, 05.12.2026, 10:00 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
+**Stand:** Sonntag, 06.12.2026, 16:25 Uhr (deutsche Zeit). Wird bis zum Launch fortgeschrieben. Der zweite Nachtrag (04.12. früh), der dritte (04.12. mittags) und Leons Entscheidungen vom 05.12. nachts stehen am Ende.
 
 **Aufträge:** `heipard-theme-auftrag-teil-u.md` (03.12.) und `heipard-theme-nachtrag-teil-u.md` (04.12., nachts).
 
@@ -1021,6 +1021,29 @@ Titel und SEO-Titel der sechs Kollektionen. Nichts ist live. Einzelheiten und Bi
   Menüpunkte und der sechs Kollektionstitel mit. ES, FR und IT: Daniel.
 - Wartet auf Leons Wahl.
 
+## Schlussmessung ES, FR, IT (Sonntag, 06.12., 16 Uhr)
+
+**Kurz:** Keine der drei Sprachen ist fertig übersetzt. Ergebnis: `docs/data/launch-daniel-stand-2026-12-06-1600.md`,
+Funde: `docs/data/launch-daniel-stand-2026-12-06-1600.csv` (2.881 Zeilen, Spalten wie Daniels Liste plus Vergleich
+mit dem 05.12.).
+
+- **Lauf:** Admin API 16:03 bis 16:12 (alle übersetzbaren Felder, gleiche Abfragen wie am 03.12.), Storefront DE, ES,
+  FR, IT 16:01 bis 16:18 und EN 16:04 bis 16:14, je 205 Adressen. 1.025 Aufrufe mit 200, nur die absichtlich falsche
+  Adresse mit 404. Prüfungen nach Nachtrag 1, 5.2.
+- **Fertig in ES, FR und IT:** Theme-Sprachtexte, Produkte, Metafelder, Optionen, Kollektionen, Filter, Menüs. Die 47
+  veralteten Produktbeschreibungen und 3 SEO-Beschreibungen hat der Lauf erneuert, die Prüfung findet darin keinen
+  Fehler.
+- **Nicht übersetzt:** Metaobjekte (Feature-Blöcke, Fragen, Sets, Pflege-Texte) mit 11 von 2.865 Feldern je Sprache,
+  wie am 03.12., und die Alt-Texte der Bilder mit 0 von 1.099. Auf ES, FR und IT steht die Feature-Sektion deshalb
+  auf Deutsch (rund 2.000 Textstellen je Sprache).
+- **Handarbeit wie erwartet offen:** 46 englische Platzhalter-Zeilen (Kopf, Fuß, Hilfe-Seite), Rang 1 komplett
+  (Rechtstexte, Trust-Leiste „30 Tage Rückgabe“, „Bas-Rhin“), die falschen Übersetzungen aus Rang 2 und 3, die
+  vertauschten Anlass-Kacheln der Startseite, „PortapBatterie“.
+- **Neu gegenüber Samstag:** keine neuen Fehler. Drei Rechtstexte haben seit dem 04.12. 13:05 bis 13:09 Uhr eine neue
+  Fassung (Datenschutz und Widerruf FR, Versand ES, FR, IT); das gehört zur offenen Frage, wer sie übersetzt hat.
+- Mein Testmenü (Punkt 5) ist aus den Funden herausgenommen.
+- Nach jeder Fertig-Meldung von Daniel folgt der Lauf je Sprache nach Nachtrag 3, 3.4.
+
 ## Offen nach den Entscheidungen vom 05.12.
 
 **Bei Leon:** die zwei falschen Links in den Rechtstexten (oben), die Trust-Leiste auf ES, FR und IT („30 Tage
@@ -1031,5 +1054,8 @@ Rückgabe“, Daniel oder Lauf), wer die Rechtstexte am 04.12. übersetzt hat (P
 - ~~Launch-Prüfung DE und EN mit Bildprodukten und den 30 Maß-Fällen~~ erledigt 09:48, acht Punkte für Leon (Abschnitt oben).
 - ~~Punkt 5: Menü-Test im eigenen Vorschau-Theme, Aufnahmen und Titelliste an Leon~~ erledigt 10:00, wartet auf
   Leons Wahl (Abschnitt oben).
+
+**Bei mir, Sonntag:** ~~16:00 Schlussmessung~~ erledigt 16:22, keine Sprache fertig (Abschnitt oben). Montag: Teil U 6
+nach dem Domainwechsel mit `heipard.com/help`, dazu `sitemap.xml` und `robots.txt`.
 
 Nichts ging an Shenzhen oder Tyler.
