@@ -31,3 +31,26 @@ Rückweg: die vollständigen alten Texte in `teilv-rechtstexte-vorher/<TYP>_de.h
 **Zusätzlich gefunden** (nicht in der Aufzählung im Auftrag, aber Gedankenstriche nach der Regel U+2013): Versand EN „1–3“ und „3–10 working days“ (DE schreibt dort schon „1-3“ und „3-10“) und der unsichtbare HTML-Kommentar am Anfang von drei EN-Texten. Im Kommentar gleichen zwei Leerzeichen die Breite aus, damit der Kasten im Quelltext gerade bleibt. Auf der Seite ist der Kommentar nicht zu sehen.
 
 **ES, FR und IT** fasse ich nicht an. Nach dem Schreiben gelten sie bei Datenschutz, AGB und Kontaktinformationen als veraltet (Eintrag in Daniels Liste).
+
+## Stand Mittwoch, 09.12.2026, 21:00 Uhr
+
+| Rechtstext | DE | EN |
+|---|---|---|
+| Versand | keine Änderung nötig | geschrieben 20:56, Zeichen für Zeichen geprüft |
+| Widerrufsbelehrung | keine Änderung nötig | geschrieben 20:57, Zeichen für Zeichen geprüft |
+| Datenschutzerklärung | **offen, Leon im Admin** | wartet auf DE (neuer Digest) |
+| AGB | **offen, Leon im Admin** | Text bleibt, wird nach DE mit neuem Digest neu eingetragen |
+| Kontaktinformationen | **offen, Leon im Admin** | wartet auf DE (neuer Digest) |
+| Impressum | keine Änderung nötig | keine Änderung nötig |
+
+**Warum DE offen ist:** Shopify lehnt `shopPolicyUpdate` für den Connector ab, ihm fehlt die Berechtigung `write_legal_policies`. Geändert wurde dabei nichts. Übersetzungen (EN) darf der Connector schreiben.
+
+**Für Leon, drei Mal dasselbe (Datenschutzerklärung, AGB, Kontaktinformationen):**
+1. Admin, Einstellungen, Richtlinien, den Rechtstext öffnen.
+2. Im Editor auf „HTML anzeigen“ (Symbol `<>`) schalten, alles markieren.
+3. Den Inhalt der passenden Datei aus `docs/data/teilv-rechtstexte-neu/` einfügen (auf GitHub die Datei öffnen, „Raw“, alles kopieren): `PRIVACY_POLICY_de.html`, `TERMS_OF_SERVICE_de.html`, `CONTACT_INFORMATION_de.html`.
+4. Speichern. Danach mir Bescheid geben.
+
+Danach vergleiche ich DE Zeichen für Zeichen mit den Dateien, trage EN für Datenschutz, AGB und Kontakt mit dem neuen Digest ein und lese DE und EN auf der Storefront.
+
+**Rückweg:** DE wie oben mit den Dateien aus `teilv-rechtstexte-vorher/`. EN mit `translationsRegister` und dem Text aus `teilv-rechtstexte-vorher/<TYP>_en.html`.
