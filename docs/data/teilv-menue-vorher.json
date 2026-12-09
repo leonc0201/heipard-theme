@@ -1,0 +1,986 @@
+{
+ "shop": {
+  "name": "HeiPard"
+ },
+ "menu": {
+  "id": "gid://shopify/Menu/310521692493",
+  "handle": "main-menu",
+  "title": "Main menu",
+  "items": [
+   {
+    "id": "gid://shopify/MenuItem/774011683149",
+    "title": "Lichterketten",
+    "type": "COLLECTION",
+    "url": "/en/collections/lichterketten",
+    "resourceId": "gid://shopify/Collection/667015577933",
+    "tags": [],
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/774011715917",
+      "title": "LED String Lights",
+      "type": "COLLECTION",
+      "url": "/en/collections/led-string-lights",
+      "resourceId": "gid://shopify/Collection/667015610701",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774011748685",
+      "title": "Christmas Tree Lights",
+      "type": "COLLECTION",
+      "url": "/en/collections/christmas-tree-lights",
+      "resourceId": "gid://shopify/Collection/667015643469",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774011781453",
+      "title": "Curtain",
+      "type": "COLLECTION",
+      "url": "/en/collections/curtain",
+      "resourceId": "gid://shopify/Collection/667015676237",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774011814221",
+      "title": "Icicle",
+      "type": "COLLECTION",
+      "url": "/en/collections/icicle",
+      "resourceId": "gid://shopify/Collection/667015709005",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774011846989",
+      "title": "Cluster",
+      "type": "COLLECTION",
+      "url": "/en/collections/cluster",
+      "resourceId": "gid://shopify/Collection/667015741773",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774011879757",
+      "title": "Net",
+      "type": "COLLECTION",
+      "url": "/en/collections/net",
+      "resourceId": "gid://shopify/Collection/667015774541",
+      "tags": [],
+      "items": []
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/MenuItem/774011912525",
+    "title": "Solar & Garten",
+    "type": "COLLECTION",
+    "url": "/en/collections/solar-garten",
+    "resourceId": "gid://shopify/Collection/667015807309",
+    "tags": [],
+    "items": []
+   },
+   {
+    "id": "gid://shopify/MenuItem/774011945293",
+    "title": "Momente",
+    "type": "HTTP",
+    "url": "/#anlaesse",
+    "resourceId": null,
+    "tags": [],
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/774011978061",
+      "title": "Gartenparty",
+      "type": "COLLECTION",
+      "url": "/en/collections/led-string-lights",
+      "resourceId": "gid://shopify/Collection/667015610701",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774012010829",
+      "title": "Weihnachten",
+      "type": "COLLECTION",
+      "url": "/en/collections/christmas-tree-lights",
+      "resourceId": "gid://shopify/Collection/667015643469",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774012043597",
+      "title": "Gemütlicher Abend",
+      "type": "COLLECTION",
+      "url": "/en/collections/lichterketten",
+      "resourceId": "gid://shopify/Collection/667015577933",
+      "tags": [],
+      "items": []
+     },
+     {
+      "id": "gid://shopify/MenuItem/774012076365",
+      "title": "Camping & Unterwegs",
+      "type": "COLLECTION",
+      "url": "/en/collections/led-string-lights",
+      "resourceId": "gid://shopify/Collection/667015610701",
+      "tags": [],
+      "items": []
+     }
+    ]
+   }
+  ]
+ },
+ "testmenu": {
+  "id": "gid://shopify/Menu/323642458445",
+  "handle": "zz-menuetest-punkt-5",
+  "title": "zz Menütest Punkt 5 (kann weg)"
+ },
+ "collections": [
+  {
+   "id": "gid://shopify/Collection/667015610701",
+   "handle": "led-string-lights",
+   "title": "LED String Lights",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  },
+  {
+   "id": "gid://shopify/Collection/667015643469",
+   "handle": "christmas-tree-lights",
+   "title": "Christmas Tree Lights",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  },
+  {
+   "id": "gid://shopify/Collection/667015676237",
+   "handle": "curtain",
+   "title": "Curtain",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  },
+  {
+   "id": "gid://shopify/Collection/667015709005",
+   "handle": "icicle",
+   "title": "Icicle",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  },
+  {
+   "id": "gid://shopify/Collection/667015741773",
+   "handle": "cluster",
+   "title": "Cluster",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  },
+  {
+   "id": "gid://shopify/Collection/667015774541",
+   "handle": "net",
+   "title": "Net",
+   "seo": {
+    "title": null,
+    "description": null
+   }
+  }
+ ],
+ "tr": {
+  "nodes": [
+   {
+    "resourceId": "gid://shopify/Menu/310521692493",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Main menu",
+      "digest": "45c892de4963e29cfb5b5d42754a589ba11e647c72037d67241c4fc8178457a6"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Hauptmenü",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Menú principal",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Menu principal",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Menu principale",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015610701",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "LED String Lights",
+      "digest": "c1c95902f49998f0dffbae1c84aa1bf0157e240af1e9f3fabb9b95797b23e9c1"
+     },
+     {
+      "key": "handle",
+      "value": "led-string-lights",
+      "digest": "7c658f420aecb57b32eca174c79972b1bcb4b91b184ff52b85cfbe4768d20a91"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "LED String Lights",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Guirnalda de luces LED",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Guirlande lumineuse LED",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Catena di luci LED",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015643469",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Christmas Tree Lights",
+      "digest": "75eb47aa1297a86399472841e58890fbc7fa1278277e5b5a9e69dd3d1ae96110"
+     },
+     {
+      "key": "handle",
+      "value": "christmas-tree-lights",
+      "digest": "198188ed1d153cb75ea38e2926dbf3775e335b2f238cfa9a7db591e9a7877580"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Christmas Tree Lights",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Luces del árbol de Navidad",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Lumières de sapin de Noël",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Luci dell'albero di Natale",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015676237",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Curtain",
+      "digest": "b90f7e56c302800ed2aa3178b6dc05bbce0edd2ef5ea2b7f0b9290033372905a"
+     },
+     {
+      "key": "handle",
+      "value": "curtain",
+      "digest": "05e884950dccb9aad0801f6ea87fda8eff0b19ab8cac28bdeb3fa6c0caff198d"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Curtain",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Cortina",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Rideau",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Tenda",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015709005",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Icicle",
+      "digest": "e6bd2d671e45883f57218330f79119148680aef565e56ae4328423090940c3e1"
+     },
+     {
+      "key": "handle",
+      "value": "icicle",
+      "digest": "46a7a2571168c004b128e25d960ea3018a1804c793c3a3ffc5adf2b4b5c7c6f7"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Icicle",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Carámbano",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Glace",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Ghiacciolo",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015741773",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "digest": "c137a7f43e23f7ff6251c85163eaa185911424a2ffb443a3875110987a25389d"
+     },
+     {
+      "key": "handle",
+      "value": "cluster",
+      "digest": "164cf1ca8391532e4f239c556c0c19589ae8877cb25ecfaf0b310c6c3713ba1f"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Clúster",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Collection/667015774541",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Net",
+      "digest": "660fb2c41d028988b2093656a80d3ae99bc67cd0d5acca5c6063793819b15881"
+     },
+     {
+      "key": "handle",
+      "value": "net",
+      "digest": "a08a0fcbdeafd3c1b3a4b495b9a9c9d96850f08946b52bc0622347d3b6e73b78"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Net",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Red",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Net",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Rete",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011683149",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Lichterketten",
+      "digest": "fad87f9e1da02919283ee243f7cab86ed6f72633b5538ae460444160a19a75b1"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Fairy lights",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Guirnaldas de luces",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Guirlandes lumineuses",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Catene di luci",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011715917",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "LED String Lights",
+      "digest": "c1c95902f49998f0dffbae1c84aa1bf0157e240af1e9f3fabb9b95797b23e9c1"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "LED String Lights",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Guirnalda de luces LED",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Guirlande lumineuse LED",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Catena di luci LED",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011748685",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Christmas Tree Lights",
+      "digest": "75eb47aa1297a86399472841e58890fbc7fa1278277e5b5a9e69dd3d1ae96110"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Christmas Tree Lights",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Luces del árbol de Navidad",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Lumières de sapin de Noël",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Luci dell'albero di Natale",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011781453",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Curtain",
+      "digest": "b90f7e56c302800ed2aa3178b6dc05bbce0edd2ef5ea2b7f0b9290033372905a"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Curtain",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Cortina",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Rideau",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Tenda",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011814221",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Icicle",
+      "digest": "e6bd2d671e45883f57218330f79119148680aef565e56ae4328423090940c3e1"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Icicle",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Carámbano",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Glace",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Ghiacciolo",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011846989",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "digest": "c137a7f43e23f7ff6251c85163eaa185911424a2ffb443a3875110987a25389d"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Clúster",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Cluster",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011879757",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Net",
+      "digest": "660fb2c41d028988b2093656a80d3ae99bc67cd0d5acca5c6063793819b15881"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Net",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Red",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Net",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Rete",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011912525",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Solar & Garten",
+      "digest": "a5e4b9b83a31a78055b9d8f98aaccdabff1e85a7249e03f3df8d110af0a2089c"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Solar & Garden",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Solar y jardín",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Solaire et Jardin",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Solare & Giardino",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011945293",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Momente",
+      "digest": "d5d1213e2a03523a6999148350973e52ae43b90d6af695349e18d9703a809c66"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Moments",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Momentos",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Moments",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Momenti",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774011978061",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Gartenparty",
+      "digest": "8a3e78e60f055206407f713d623e6d2c5a116cbe82f08566cd42c746044c2d37"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Garden Party",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Fiesta en el jardín",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Fête de jardin",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Festa in giardino",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774012010829",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Weihnachten",
+      "digest": "99b08fde323a7cb64f9a985f9dfce4f5851d080080b257aa2d9844cd58bad577"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Christmas",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Navidad",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Noël",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Natale",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774012043597",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Gemütlicher Abend",
+      "digest": "7ef6534d7711edc5ad44478ce34567fbde1d507a934407958cde14866cc92b57"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Cozy evening",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Noche acogedora",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Soirée douillette",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Serata accogliente",
+      "outdated": false
+     }
+    ]
+   },
+   {
+    "resourceId": "gid://shopify/Link/774012076365",
+    "translatableContent": [
+     {
+      "key": "title",
+      "value": "Camping & Unterwegs",
+      "digest": "2a0f67591d547caaaa19d285ee8816140c14104f5b5001c53593aed7e9081b59"
+     }
+    ],
+    "en": [
+     {
+      "key": "title",
+      "value": "Camping & Travel",
+      "outdated": false
+     }
+    ],
+    "es": [
+     {
+      "key": "title",
+      "value": "Camping y viajes",
+      "outdated": false
+     }
+    ],
+    "fr": [
+     {
+      "key": "title",
+      "value": "Camping & Plein air",
+      "outdated": false
+     }
+    ],
+    "it": [
+     {
+      "key": "title",
+      "value": "Campeggio & Viaggi",
+      "outdated": false
+     }
+    ]
+   }
+  ]
+ }
+}
