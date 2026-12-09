@@ -1,6 +1,6 @@
 # Teil V: Bericht
 
-**Stand:** Mittwoch, 09.12.2026, 21:25 Uhr (deutsche Zeit).
+**Stand:** Mittwoch, 09.12.2026, 21:30 Uhr (deutsche Zeit).
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -101,3 +101,37 @@ Eisregen.
 **Daniels Liste:** Eintrag „gesetzt, bitte prüfen“ oben in `launch-daniel-es-fr-it.md`.
 
 **Rückweg:** über `teilv-menue.md` (Abschnitt Rückweg) und `teilv-menue-vorher.json`.
+
+## Abschnitt 6, Punkt 4 und 5: Prüfung nach den Entwürfen (vorgezogen)
+
+**Ausgangslage:** Die Asset-Instanz hat am 09.12. um 20:49 Uhr hp-ol-15, hp-ol-75, hp-ol-100, hp-solm-12m-ww,
+hp-vit-864l-eu-1 und hp-dgm-048 auf Entwurf gesetzt. Im Shop jetzt 110 aktiv, 9 Entwurf (dazu die älteren
+hp-ol-15-g, hp-ols-s17-16, hp-stt-050). Geprüft per API und auf der Storefront um 21:20 Uhr, nur gelesen.
+
+| Bereich | Ergebnis |
+|---|---|
+| Kollektionen | Keine zeigt ein Entwurfsprodukt, keine ist leer. Lichterketten 97, LED-Lichterketten 43, Eisregen 5, Solar & Garten 11, Weihnachten 52, Motif Lights 9, alle 110. Die Familien-Kollektion `familie-solm` ist leer, sie wird nur intern für die Serienleiste genutzt |
+| Menüs | `main-menu` verlinkt nur Kollektionen, alle mit Produkten. Fuß und Kundenkonto ohne Produktlinks |
+| Startseite | 6 Produkt- und Kollektionslinks, alle 200 |
+| Serienleisten | OL, VIT und SOLM haben nur noch ein aktives Modell, die Leiste fällt dort weg (hp-ol-25, hp-vit-586l-eu-1). Keine Leiste zeigt ein Entwurfsprodukt, alle Links 200 (Stichprobe hp-ol-30, hp-ols-s11-16) |
+| Weiterleitungen Teil U 5 | Die 10 Weiterleitungen auf Produktseiten zeigen auf aktive Produkte (API), die auf Kollektionen auf Kollektionen mit Produkten. Seiten, Rechtstexte und Startseite sind von Entwürfen nicht betroffen. Stichprobe von 7 auf der Storefront mit 200 |
+| Weiterleitung älter | `/products/hp-ol-15-g` zeigt auf `/products/hp-ol-15`, das jetzt Entwurf ist: **404** |
+| Kettenplan hp-npt-210 | Alle drei Farben Flächenplan „3 m breit, 2 m hoch“, Desktop und mobil. Warmweiß und Weiß mit „210 Lichtpunkte“, Multicolor ohne, weil dort `led_anzahl` fehlt |
+| Kettenplan hp-rpm-200 | 20 m: „20 m Lichterkette, 20 m gesamt, 200 Lichtpunkte, 10 cm Abstand“. 40 m: „40 m Lichterkette, 40 m gesamt, 400 Lichtpunkte“, ohne Abstand, weil `birnenabstand_cm` an der Variante fehlt. Kein „ca.“, beide richtig |
+
+Aufnahmen und Messdaten in `docs/data/teilv-entwuerfe/`.
+
+**Texte, die jetzt nicht mehr stimmen** (gefunden beim Durchsehen aller Feature-Texte und Fragen):
+
+| Wo | Feld | Text heute | Vorschlag |
+|---|---|---|---|
+| hp-ol-25, Set `ol` | Überschrift | Gemütliches Licht in vier Längen | Gemütliches Licht für drinnen und draußen |
+| hp-ol-25, Block `ol-b1` | Text, 2. Satz | Je nach Länge trägt sie 15 bis 100 Birnen. | An 12 m hängen 25 Birnen. |
+| hp-ol-25, Block `ol-b2` | Titel und Text | Die richtige Länge für deinen Platz / Ein kleiner Balkon braucht weniger Kette als eine große Terrasse. Es gibt sie mit 15, 25, 75 und 100 Birnen. | Lang genug für Balkon und Terrasse / Die Birnen verteilen sich auf 12 m, insgesamt misst die Kette 15 m. |
+| hp-ol-25, Frage `ol-frage-1` | Antwort | Es gibt sie mit 15, 25, 75 oder 100 Birnen. | Frage aus der Liste von hp-ol-25 nehmen (nur eine Ausführung) |
+| hp-dgm-002, Frage `dgm-w1-frage-1` | Antwort | Je nach Produkt 48 oder 70 LEDs. | 70 LEDs. |
+
+Nicht geschrieben. Das hängt davon ab, ob die Entwürfe nur bis zu den Bildern gelten (dann bleiben die Texte) oder
+dauerhaft (dann DE und EN neu, ES, FR und IT gelten danach als veraltet). Frage an Leon.
+
+**Rückweg:** nichts geschrieben, nichts zurückzunehmen.
