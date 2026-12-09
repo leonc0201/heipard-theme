@@ -2,6 +2,15 @@
 
 **Stand:** Samstag, 05.12.2026, 02:25 Uhr (deutsche Zeit). Erste Fassung 03.12., 13:15 Uhr.
 
+**Neu am 09.12. abends (Teil V, Leons Entscheidungen):**
+- **Gesetzt, bitte prüfen:** Trust-Leiste Kachel 1 Unterzeile (FR), Kachel 3 Titel und Unterzeile (ES, FR, IT), Story
+  der Startseite Überschrift und Text (ES, FR, IT), Markenzeile im Fuß (ES, FR, IT, jetzt mit „(Alemania)“,
+  „Rhin inférieur (Allemagne)“, „(Germania)“). Alte und neue Werte stehen in `teilv-zusagen-es-fr-it.md`. Damit sind
+  die Rang-1-Punkte Trust-Leiste, Story und Fuß erledigt. Der Knopf der Story („Más sobre HeiPard“) bleibt bei dir.
+- **Rechtstexte:** In DE und EN fallen die Gedankenstriche weg (Datenschutzerklärung, AGB, Kontaktinformationen).
+  Sobald Leon die deutschen Texte geändert hat, gelten ES, FR und IT dieser drei Richtlinien als veraltet. Bitte wie
+  bisher erst nach Leons Bescheid übersetzen.
+
 **Neu am 06.12., 16 Uhr (Schlussmessung):** Der Lauf hat Produkte, Metafelder, Optionen, Kollektionen und Menüs fertig
 übersetzt, die 47 veralteten Beschreibungen sind erneuert. **Noch nicht übersetzt:** Feature-Blöcke, Fragen, Sets und
 Pflege-Texte (11 von 2.865 Feldern je Sprache) und die Alt-Texte der Bilder (0 von 1.099). Handarbeit bleibt wie
