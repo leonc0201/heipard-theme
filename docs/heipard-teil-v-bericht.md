@@ -121,6 +121,10 @@ hp-ol-15-g, hp-ols-s17-16, hp-stt-050). Geprüft per API und auf der Storefront 
 
 Aufnahmen und Messdaten in `docs/data/teilv-entwuerfe/`.
 
+**Fehlende Werte am Kettenplan:** Die Asset-Instanz ergänzt `led_anzahl` (Multicolor) und `birnenabstand_cm` (40 m)
+nicht, weil der Beleg nicht eindeutig ist (NPT: Hauptbild 210, A+-Modul 200 LEDs; RPM-400: keine Quelle). Liegt bei
+Leon, Asset-Bericht `reports/nach-dem-launch.md` Abschnitt 7. Die zwei Befunde unten gibt sie ebenfalls an Leon weiter.
+
 **Texte, die jetzt nicht mehr stimmen** (gefunden beim Durchsehen aller Feature-Texte und Fragen):
 
 | Wo | Feld | Text heute | Vorschlag |
