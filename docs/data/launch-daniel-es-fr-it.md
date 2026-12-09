@@ -10,6 +10,10 @@
 - **Rechtstexte:** In DE und EN fallen die Gedankenstriche weg (Datenschutzerklärung, AGB, Kontaktinformationen).
   Sobald Leon die deutschen Texte geändert hat, gelten ES, FR und IT dieser drei Richtlinien als veraltet. Bitte wie
   bisher erst nach Leons Bescheid übersetzen.
+- **Menü und Kategorien, gesetzt, bitte prüfen:** Die sechs Unterpunkte unter „Lichterketten“, die sechs
+  Kollektionstitel und ihre SEO-Titel in ES, FR und IT, dazu der Oberpunkt IT („Catene luminose“). Begriffe wie in den
+  Produkttiteln der Sprache. Alte und neue Werte stehen in `teilv-menue.md`. Die Unterzeilen im Mega-Menü
+  (`heipard.mega_menu.*`, Rang 2) sind weiter englisch und bleiben bei dir.
 
 **Neu am 06.12., 16 Uhr (Schlussmessung):** Der Lauf hat Produkte, Metafelder, Optionen, Kollektionen und Menüs fertig
 übersetzt, die 47 veralteten Beschreibungen sind erneuert. **Noch nicht übersetzt:** Feature-Blöcke, Fragen, Sets und

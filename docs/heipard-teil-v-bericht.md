@@ -1,6 +1,6 @@
 # Teil V: Bericht
 
-**Stand:** Mittwoch, 09.12.2026, 21:05 Uhr (deutsche Zeit).
+**Stand:** Mittwoch, 09.12.2026, 21:25 Uhr (deutsche Zeit).
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -51,7 +51,7 @@ aus `teilv-rechtstexte-vorher/<TYP>_en.html`.
 - Markenzeile im Fuß: FR „du Bas-Rhin“ (Elsass), ES „del Bajo Rin“, IT „dal Basso Reno“ ohne Land.
 - Trust-Leiste Kachel 1 FR „J'arrive tout de suite“ („Ich komme sofort“), ebenfalls Rang 1 in Daniels Liste.
 
-**Nachher** (16 Felder, 21:00 bis 21:01 Uhr, `translationsRegister` mit dem Digest des deutschen Textes):
+**Nachher** (16 Felder, 21:02 Uhr, `translationsRegister` mit dem Digest des deutschen Textes):
 - Kachel 3: „Guirnaldas de luces y lámparas solares / Para interior y exterior“, „Guirlandes lumineuses et lampes
   solaires / Pour l'intérieur et l'extérieur“, „Catene luminose e lampade solari / Per interni ed esterni“.
 - Story: Überschrift und Text sind die Übersetzung des heutigen deutschen Textes („Licht, das Abende länger macht.“).
@@ -68,3 +68,36 @@ und keine Gedankenstriche in diesen Bereichen. Layout ohne Überlauf, der länge
 **Daniels Liste:** Eintrag „gesetzt, bitte prüfen“ oben in `launch-daniel-es-fr-it.md`.
 
 **Rückweg:** `translationsRegister` mit den Werten „vorher“ und den Digests aus `teilv-zusagen-es-fr-it.md`.
+
+## Abschnitt 2: Menü und Kategorien deutsch
+
+**Vorher** (Liste `docs/data/teilv-menue.md` und Schnappschuss `teilv-menue-vorher.json`, Commit `228fdf7`, vor dem
+Schreiben): Die sechs Unterpunkte unter „Lichterketten“ und die sechs Kollektionen hießen auch auf DE englisch
+(„LED String Lights“, „Christmas Tree Lights“, „Curtain“, „Icicle“, „Cluster“, „Net“). SEO-Titel der Kollektionen leer.
+ES, FR und IT mit wörtlichen Übersetzungen wie „Carámbano“, „Glace“, „Ghiacciolo“ oder „Clúster“.
+
+**Nachher** (21:08 bis 21:11 Uhr):
+- Menü DE: LED-Lichterketten, Für den Weihnachtsbaum, Lichtervorhänge, Eisregen, Cluster-Lichterketten, Lichternetze.
+  `menuUpdate` mit allen IDs, die übrigen Punkte unverändert mitgeschickt.
+- Kollektionen DE: LED-Lichterketten, Lichterketten für den Weihnachtsbaum, Lichtervorhänge, Eisregen-Lichterketten,
+  Cluster-Lichterketten, Lichternetze, dazu SEO-Titel nach der Liste. Handles gleich, SEO-Beschreibung weiter leer.
+- EN: Oberpunkt „Fairy lights“ bleibt, darunter LED String Lights, Christmas Tree Lights, Curtain Lights, Icicle
+  Lights, Cluster Lights, Net Lights. Kollektionen gleich.
+- ES, FR, IT: Begriffe wie in den Produkttiteln der Sprache (zum Beispiel „Lluvia de hielo“, „Pluie de glace“,
+  „Pioggia di ghiaccio“). Oberpunkt nur in IT angepasst („Catene luminose“ statt „Catene di luci“).
+- Zusätzlich zum Auftrag: SEO-Titel in EN, ES, FR und IT. Sonst zeigt der Tab dort den deutschen SEO-Titel.
+- 73 Übersetzungen (25 Menüpunkte, 48 Kollektionen) mit dem Digest des neuen deutschen Werts.
+- 21:11 Testmenü `zz-menuetest-punkt-5` gelöscht. Das Vorschau-Theme #200475672909 zeigt im Kopf jetzt das
+  Standardmenü, es bleibt bis zu Leons Freigabe.
+
+**Prüfung:** API zurückgelesen, alle Werte gleich der Liste, nichts veraltet, nicht berührte Punkte unverändert.
+Storefront in DE, EN, ES, FR und IT: Mega-Menü am Desktop, Menü mobil, Kollektionsseite und die Tab-Titel der sechs
+Seiten zeigen die neuen Namen (Auswahl der Aufnahmen in `docs/data/teilv-menue/`).
+
+**Offen (Daniel, Rang 2):** Die Unterzeilen im Mega-Menü (`heipard.mega_menu.*`) sind auf ES, FR und IT weiter
+englisch. Nach den Entwürfen der Asset-Instanz zeigt das Mega-Menü 43 Produkte bei LED-Lichterketten und 5 bei
+Eisregen.
+
+**Daniels Liste:** Eintrag „gesetzt, bitte prüfen“ oben in `launch-daniel-es-fr-it.md`.
+
+**Rückweg:** über `teilv-menue.md` (Abschnitt Rückweg) und `teilv-menue-vorher.json`.

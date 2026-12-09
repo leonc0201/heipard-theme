@@ -1,6 +1,6 @@
 # Teil V 2: Menü und Kategorien deutsch, Liste vor dem Schreiben
 
-Stand: Mittwoch, 09.12.2026, 21:20 Uhr. Leons Wahl: Titel im bestehenden `main-menu` ändern, „LED-Lichterketten“
+Stand: Mittwoch, 09.12.2026, 21:07 Uhr (vor dem Schreiben). Ergebnis unten. Leons Wahl: Titel im bestehenden `main-menu` ändern, „LED-Lichterketten“
 statt „Klassische Lichterketten“. Handles, Links und Filter bleiben. Begriffe ES, FR, IT wie in den Produkttiteln der
 jeweiligen Sprache (Guirnalda de luces, Cortina de luces, Red de luces, lluvia de hielo, en racimo; Guirlande
 lumineuse, Rideau lumineux, Filet lumineux, pluie de glace, à grappes; Catena luminosa, Tenda luminosa, Rete
@@ -113,3 +113,17 @@ darauf und bleibt, bis Leon es freigibt. Nach dem Löschen fällt der Kopf dort 
 - Übersetzungen: `translationsRegister` mit den Werten „vorher“ und dem Digest des alten deutschen Werts (steht im
   Schnappschuss `teilv-menue-vorher.json`). SEO-Titel-Übersetzungen mit `translationsRemove` entfernen.
 - Testmenü: nicht wiederherstellbar, nur neu anlegen (Aufbau siehe `teilu-menuetest-punkt5.md`).
+
+## Ergebnis (21:08 bis 21:11 Uhr)
+
+- 21:08 `menuUpdate`: sechs deutsche Titel, alle Menüpunkt-IDs gleich geblieben.
+- 21:09 `collectionUpdate`: sechs Titel und SEO-Titel, Handles gleich, SEO-Beschreibung weiter leer.
+- 21:10 Menüpunkte EN, ES, FR, IT (25 Übersetzungen), 21:11 Kollektionen Titel und SEO-Titel (48 Übersetzungen),
+  jeweils mit dem Digest des neuen deutschen Werts.
+- Zurückgelesen: alle Werte gleich der Liste, nichts veraltet. Menütitel, Solar & Garten, Momente und die vier
+  Momente-Punkte samt Übersetzungen unverändert. Oberpunkt: nur IT geändert.
+- 21:11 Testmenü `zz-menuetest-punkt-5` gelöscht.
+- Storefront DE, EN, ES, FR, IT: Mega-Menü Desktop, Menü mobil, Kollektionsseite `curtain` und Tab-Titel der sechs
+  Seiten zeigen die neuen Namen (Aufnahmen in `teilv-menue/`, eine Auswahl). Die Unterzeilen im Mega-Menü sind auf
+  ES, FR und IT weiter englisch („The all-rounder for indoors & outdoors“, „43 products“), das ist Daniels Punkt
+  `heipard.mega_menu.*` (Rang 2).
