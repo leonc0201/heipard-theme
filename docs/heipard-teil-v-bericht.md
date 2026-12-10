@@ -1,8 +1,8 @@
 # Teil V: Bericht
 
-**Stand:** Donnerstag, 10.12.2026, 12:25 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
+**Stand:** Donnerstag, 10.12.2026, 12:40 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
 Neu am 10.12.: Glossar für Abschnitt 5 (`docs/data/glossar-es-fr-it.md`, Commit `def4fd2`). Leons Punkte 2 bis 4
-stehen unten bei Abschnitt 6.4/6.5.
+stehen unten bei Abschnitt 6.4/6.5. Abschnitt 6.1 und 6.2 erledigt, 6.3 folgt.
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -208,3 +208,39 @@ aktiv“.
 2. EN mit `translationsRegister` und dem Digest des alten DE-Werts.
 3. `heipard.fragen` mit allen drei Fragen.
 4. Weiterleitung zurück auf `/products/hp-ol-15`.
+
+## Abschnitt 6, Punkt 1 und 2: dpm-b2 und Camping
+
+**Liste vor dem Schreiben:** `docs/data/teilv-restpunkte-6.csv`, je Feld vorher, nachher und der neue DE-Digest.
+
+| Uhrzeit | Was | Vorher | Nachher |
+|---|---|---|---|
+| 12:25 | `dpm-b2` body DE | … Es gibt sie mit 300 LEDs auf 30 m oder 600 LEDs auf 60 m. | … Es gibt sie von 30 m mit 300 LEDs bis 80 m mit 800 LEDs. |
+| 12:25 | `dpm-b2` body EN, mit dem neuen DE-Digest | keine Übersetzung | … They come in lengths from 30 m with 300 LEDs to 80 m with 800 LEDs. |
+| 12:25 | Kollektion `camping`, Quelle von Hand | keine Quelle, 0 Produkte | hp-cl-1-eu und hp-cl-2-eu |
+
+Shop-Name vorher jedes Mal „HeiPard“, alle drei ohne Fehler. `outdoor` bleibt bis nach dem Launch, wie im Auftrag.
+
+**Storefront** (12:26 bis 12:27 Uhr, fünf Sprachen, Desktop 1440 und mobil 390):
+- hp-dpm-300 zeigt auf DE und EN den neuen Satz, 7 Blöcke wie vorher. ES, FR und IT zeigen den deutschen Satz,
+  dort gab es keine Übersetzung.
+- `/collections/camping` zeigt in allen fünf Sprachen hp-cl-1-eu und hp-cl-2-eu.
+- Beide Kacheln der Startseite (Bento „Camping & Outdoor“, Anlässe „Camping & Unterwegs“) führen auf
+  `/collections/camping`, Antwort 200.
+- Aufnahmen in `docs/data/teilv-entwuerfe/` (`r6_*`).
+
+**Befunde, nicht geschrieben, Frage an Leon:**
+1. Die Frage `dpm-frage-1` nennt in der Antwort nur 30 und 60 m. Vorschlag: „30 m mit 300 LEDs, 40 m mit 400 LEDs,
+   60 m mit 600 LEDs und 80 m mit 800 LEDs.“
+2. Auf der Startseite in ES, FR und IT sind Übersetzungen veraltet und sichtbar:
+   - Hero-Badge „Temporada 2026 — recién llegado“, „Saison 2026 — fraîchement arrivée“, „Stagione 2026 — appena
+     arrivato“. DE sagt „Weihnachten 2026“. Dazu der Strich U+2014 und eine Aussage, die DE nicht macht.
+   - Kicker der Saison-Sektion: ES „Temporada“, IT „Stagione“, DE „Advent & Weihnachten“.
+   - Die vier Anlässe sind verschoben. DE: Gartenparty, Weihnachten, Gemütlicher Abend, Camping & Unterwegs. ES:
+     Navidad, Jardín y balcón, Camping, Boda y fiesta. FR und IT ebenso, nur FR „Soirée douillette“ passt. Dadurch
+     steht auf der Camping-Kachel ES „Boda y fiesta“, FR „Mariage & Fête“, IT „Matrimonio e festa“.
+
+**Rückweg:**
+1. `dpm-b2` DE mit `metaobjectUpdate` auf den Wert in der Spalte `vorher`.
+2. EN mit `translationsRemove`, Schlüssel `body`, Sprache `en`.
+3. Camping mit `collectionUpdate` und `sourcesToDelete` [`gid://shopify/CollectionConditionsSource/56892621133`].

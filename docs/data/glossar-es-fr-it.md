@@ -1,7 +1,7 @@
 # Glossar ES, FR, IT für den Übersetzungstest OLG
 
 **Für:** Leon, Daniel und die Asset-Instanz. Teil V, Abschnitt 5, Regel 3 und 4.
-**Stand:** 10.12.2026, 12:10 Uhr.
+**Stand:** 10.12.2026, 12:40 Uhr (Abschnitt 7 ergänzt).
 
 **Quelle der Begriffe:**
 - die vorhandenen Produkttitel und Beschreibungen in ES, FR und IT, alle 116 aktiven Produkte (Storefront-Abruf aus Teil U, 05.12., 09:00 Uhr);
@@ -125,3 +125,15 @@ Diese Felder und Werte bleiben unübersetzt:
 - **`label`:** nur für den Admin.
 - **Eigennamen:** HeiPard.
 - **Platzhalter wie `{lieferumfang}`** bleiben Zeichen für Zeichen.
+
+## 7. Begründete Ausnahmen (Alt-Texte OLG, Asset-Instanz, 10.12.)
+
+Die Asset-Instanz übersetzt die Alt-Texte der OLG-Bilder (Liste `Heipard Assets/reports/uebersetzung_test_olg_alt.csv`).
+Die Blockfelder `alt` mit gleichem DE-Text übernehmen im Test denselben Wortlaut, damit Galerie und Block gleich lauten.
+Drei Stellen weichen vom Glossar ab, wegen der 125 Zeichen für Alt-Texte oder wegen der Bedeutung:
+- **Vorgarten, FR:** „devant la maison“ statt „jardin devant la maison“. Sonst kämen die drei Tannen-Texte auf 132 bis
+  135 Zeichen.
+- **Hölzerner Torpfosten:** ES „poste de madera de la puerta“, FR „poteau en bois du portail“, IT „pilastro in legno
+  del cancello“. Mit dem Glossarbegriff am Stück wäre das Tor aus Holz, nicht der Pfosten. Ohne „hölzern“ gilt der
+  Glossarbegriff wörtlich.
+- **Skyline:** ES „perfil urbano“, FR und IT „skyline“.

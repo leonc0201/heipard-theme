@@ -1,0 +1,368 @@
+{
+ "dpm": [
+  {
+   "l": "/de",
+   "w": 1440,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/de",
+   "w": 390,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/en",
+   "w": 1440,
+   "alt": true,
+   "de": false,
+   "en": true,
+   "bloecke": 7
+  },
+  {
+   "l": "/en",
+   "w": 390,
+   "alt": true,
+   "de": false,
+   "en": true,
+   "bloecke": 7
+  },
+  {
+   "l": "/es",
+   "w": 1440,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/es",
+   "w": 390,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/fr",
+   "w": 1440,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/fr",
+   "w": 390,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/it",
+   "w": 1440,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  },
+  {
+   "l": "/it",
+   "w": 390,
+   "alt": false,
+   "de": true,
+   "en": false,
+   "bloecke": 7
+  }
+ ],
+ "camping": [
+  {
+   "l": "/de",
+   "w": 1440,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/de",
+   "w": 390,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/en",
+   "w": 1440,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/en",
+   "w": 390,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/es",
+   "w": 1440,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/es",
+   "w": 390,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/fr",
+   "w": 1440,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/fr",
+   "w": 390,
+   "status": "Camping | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/it",
+   "w": 1440,
+   "status": "Campeggio | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  },
+  {
+   "l": "/it",
+   "w": 390,
+   "status": "Campeggio | HeiPard",
+   "produkte": [
+    "hp-cl-2-eu",
+    "hp-cl-1-eu"
+   ],
+   "leer": false
+  }
+ ],
+ "start": [
+  {
+   "l": "/de",
+   "w": 1440,
+   "kacheln": [
+    {
+     "href": "/collections/camping",
+     "text": "Robust für unterwegs Camping & Outdoor Entdecken",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/collections/camping",
+     "text": "Camping & Unterwegs Licht, das mitkommt",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/de",
+   "w": 390,
+   "kacheln": [
+    {
+     "href": "/collections/camping",
+     "text": "Robust für unterwegs Camping & Outdoor Entdecken",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/collections/camping",
+     "text": "Camping & Unterwegs Licht, das mitkommt",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/en",
+   "w": 1440,
+   "kacheln": [
+    {
+     "href": "/en/collections/camping",
+     "text": "Robust for on the go Camping & Outdoors Discover",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/en/collections/camping",
+     "text": "Camping & Travel Light that comes with you",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/en",
+   "w": 390,
+   "kacheln": [
+    {
+     "href": "/en/collections/camping",
+     "text": "Robust for on the go Camping & Outdoors Discover",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/en/collections/camping",
+     "text": "Camping & Travel Light that comes with you",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/es",
+   "w": 1440,
+   "kacheln": [
+    {
+     "href": "/es/collections/camping",
+     "text": "Resistente para llevar Camping y exterior Descubrir",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/es/collections/camping",
+     "text": "Boda y fiesta Luz que te acompaña",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/es",
+   "w": 390,
+   "kacheln": [
+    {
+     "href": "/es/collections/camping",
+     "text": "Resistente para llevar Camping y exterior Descubrir",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/es/collections/camping",
+     "text": "Boda y fiesta Luz que te acompaña",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/fr",
+   "w": 1440,
+   "kacheln": [
+    {
+     "href": "/fr/collections/camping",
+     "text": "Robuste performance en déplacement Camping et plein air Découvrir",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/fr/collections/camping",
+     "text": "Mariage & Fête La lumière qui vous accompagne",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/fr",
+   "w": 390,
+   "kacheln": [
+    {
+     "href": "/fr/collections/camping",
+     "text": "Robuste performance en déplacement Camping et plein air Découvrir",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/fr/collections/camping",
+     "text": "Mariage & Fête La lumière qui vous accompagne",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/it",
+   "w": 1440,
+   "kacheln": [
+    {
+     "href": "/it/collections/camping",
+     "text": "Robusto per gli spostamenti Campeggio ed esterni Scopri",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/it/collections/camping",
+     "text": "Matrimonio e festa Luce che ti accompagna",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  },
+  {
+   "l": "/it",
+   "w": 390,
+   "kacheln": [
+    {
+     "href": "/it/collections/camping",
+     "text": "Robusto per gli spostamenti Campeggio ed esterni Scopri",
+     "s": 200,
+     "produktlinks": 2
+    },
+    {
+     "href": "/it/collections/camping",
+     "text": "Matrimonio e festa Luce che ti accompagna",
+     "s": 200,
+     "produktlinks": 2
+    }
+   ]
+  }
+ ]
+}
