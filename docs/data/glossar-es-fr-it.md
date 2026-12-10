@@ -1,7 +1,7 @@
 # Glossar ES, FR, IT für den Übersetzungstest OLG
 
 **Für:** Leon, Daniel und die Asset-Instanz. Teil V, Abschnitt 5, Regel 3 und 4.
-**Stand:** 10.12.2026, 12:30 Uhr (Abschnitt 7 ergänzt).
+**Stand:** 10.12.2026, 13:02 Uhr (Abschnitt 7 ergänzt um 12:30 Uhr; um 13:02 Uhr in 3 IT-Einträgen den geraden Apostroph gesetzt, wie Abschnitt 3 verlangt).
 
 **Quelle der Begriffe:**
 - die vorhandenen Produkttitel und Beschreibungen in ES, FR und IT, alle 116 aktiven Produkte (Storefront-Abruf aus Teil U, 05.12., 09:00 Uhr);
@@ -54,10 +54,10 @@ Ob sie auf „vous“ kommen, entscheidet Leon (Daniels Bereich).
 | an eine Steckdose angeschlossen | se conecta a una toma de corriente (45) | se branche sur une prise (57) | si collega a una presa di corrente (37) |
 | Fernbedienung | mando a distancia (60) | télécommande (60) | telecomando (60) |
 | Leuchtmodi | modos de iluminación (66) | modes d’éclairage (66) | modalità di illuminazione (66) |
-| in vier Stufen dimmen | regular la intensidad en cuatro niveles (36) | régler l’intensité lumineuse sur quatre niveaux (33) | regolare l’intensità su quattro livelli (37) |
+| in vier Stufen dimmen | regular la intensidad en cuatro niveles (36) | régler l’intensité lumineuse sur quatre niveaux (33) | regolare l'intensità su quattro livelli (37) |
 | Timer | temporizador (12) | minuteur (11) | timer (15) |
 | Ketten verbinden, koppeln | conectar (16) | relier entre elles, coupler (10) | collegare (19) |
-| nach IP44 gegen Spritzwasser geschützt | con protección IP44, protegida contra salpicaduras de agua (53) | avec son indice IP44, protégée contre les projections d’eau (52) | con grado di protezione IP44, protetta dagli schizzi d’acqua (52) |
+| nach IP44 gegen Spritzwasser geschützt | con protección IP44, protegida contra salpicaduras de agua (53) | avec son indice IP44, protégée contre les projections d’eau (52) | con grado di protezione IP44, protetta dagli schizzi d'acqua (52) |
 | für innen und außen | para interior y exterior (48) | pour intérieur et extérieur (50) | per interni ed esterni (57) |
 | Drinnen und draußen (Kicker) | Interior y exterior | Intérieur et extérieur | Interni ed esterni |
 | Weihnachtsbaum | árbol de Navidad (5) | sapin de Noël (6) | albero di Natale (5) |
@@ -70,7 +70,7 @@ Ob sie auf „vous“ kommen, entscheidet Leon (Daniels Bereich).
 | Steinmauer, Torpfosten | murete de piedra, poste de la puerta (je 2) | muret en pierre, poteau du portail (2) | muretto in pietra, pilastro del cancello (2) |
 | Äste, Zweige | ramas (13) | branches (13) | rami (13) |
 | Stamm | tronco (4) | tronc (4) | tronco (4) |
-| Baumspitze | punta del árbol | cime du sapin | punta dell’albero |
+| Baumspitze | punta del árbol | cime du sapin | punta dell'albero |
 | Stränge (Baumkette) | hilos | brins | fili |
 | Christbaumkugeln | bolas | boules | palline |
 | trockenes Tuch | paño seco | chiffon sec | panno asciutto |

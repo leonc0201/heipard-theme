@@ -1,9 +1,9 @@
 # Teil V: Bericht
 
-**Stand:** Donnerstag, 10.12.2026, 12:37 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
+**Stand:** Donnerstag, 10.12.2026, 13:02 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
 Neu am 10.12.: Glossar für Abschnitt 5 (`docs/data/glossar-es-fr-it.md`, Commit `def4fd2`). Leons Punkte 2 bis 4
 stehen unten bei Abschnitt 6.4/6.5. Abschnitt 6.1 und 6.2 erledigt, 6.3 bis auf die Meta-Description (Vorschlag bei
-Leon).
+Leon). Abschnitt 5 (Übersetzungstest OLG) geschrieben und geprüft, Ergebnis unten.
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -285,3 +285,44 @@ mit seinem OK per `translationsRegister` an der Shop-Ressource (Schlüssel `meta
 Translate & Adapt füllt fehlende Sprachen maschinell nach. ES, FR und IT prüfe ich deshalb danach mit.
 
 **Rückweg:** `git revert 7f64f0e`. Damit sind Feld und Snippet wie vorher, und die Startseite hat wieder kein `og:image`.
+
+## Abschnitt 5: Übersetzungstest OLG
+
+Ausführlich für Leon und Daniel in `docs/data/uebersetzung-test-olg.md`: Beispiele mit je 15 Zeilen pro Sprache, Zahlen,
+Dauer und die Schätzung für alle 2.865 Felder.
+
+**Vorher** (API-Lesung 12:37 Uhr, Asset-Instanz Lesung w1 12:37 bis 12:40 Uhr):
+- Auf den 8 OLG-Produkten waren Sets, Blöcke und Fragen in ES, FR und IT leer. Die Storefront zeigte dort DE.
+- Der Pflege-Text `kat-christmas-tree-lights` hatte eine veraltete Fassung vom 27.11., mit Netzteil am Fuß des Baums und
+  FR mit „tu“.
+
+**Geschrieben** (Liste `docs/data/uebersetzung-test-olg.csv` vorher committet, 5e090b5; Shop-Name 12:40:59 „HeiPard“):
+- 18 Metaobjekte: 3 Sets, 11 Blöcke, 3 Fragen, 1 Pflege-Text.
+- 55 Felder je Sprache, 165 Werte, je 1 Aufruf translationsRegister mit DE-Digest, 12:41:26 bis 12:44:11 Uhr.
+- Keine userErrors. Die Asset-Instanz war vorher und nachher informiert.
+
+**Nachher:**
+- Gegenlesung über die API, 12:44 Uhr: 165 von 165 gleich der Liste, nicht veraltet.
+- Asset-Instanz, Lesung w2 12:46 bis 12:49 Uhr:
+  - zwischen w1 und w2 genau diese 165 Änderungen, sonst keine;
+  - Steuerwerte gleich DE (dramaturgie und familie je 476, ausfuehrung 48), Stromquelle 460 von 460;
+  - ihre 135 Galerie-Alt-Werte unverändert.
+- Storefront 12:53 bis 12:58 Uhr, 8 Produkte in DE, ES, FR und IT, Desktop und mobil, also 64 Seiten:
+  - Blockfolge, Bildseite, Kettenplan, Symbolleiste und Serienleiste wie DE;
+  - alle Soll-Texte sichtbar, Fragen und Pflege vollständig;
+  - kein deutscher Rest in der Feature-Sektion.
+- Galerie-Alt der Asset-Liste: ES, FR, IT je 34 von 34. An die Asset-Instanz gemeldet um 12:54 Uhr.
+- Prüfungen aus Nachtrag 1, 5.2: 0 Funde.
+- Belege: `docs/data/uebersetzung-test-olg-belege/`.
+- Glossar berichtigt: 3 IT-Einträge hatten den typografischen Apostroph, laut Abschnitt 3 gilt in IT der gerade.
+  Die geschriebenen Werte waren schon richtig.
+
+**Befunde außerhalb des Tests** (Theme-Sprachtexte, die ich nicht ändere; Einzelheiten in der Testdatei):
+- FR duzt in 5 Theme-Texten.
+- IT „catena di luci“ statt „catena luminosa“ in Theme-Texten, im Lieferumfang von hp-olg-200m und im Titel von
+  hp-olg-100.
+- IT „30 fino a 100 m“ in der Serienleiste.
+
+**Rückweg:** `docs/data/uebersetzung-test-olg-rueckweg.json`. Darin stehen 18 Aufrufe translationsRemove für genau
+die geschriebenen Schlüssel in es, fr und it. Die alte Pflege-Fassung stellt das nicht wieder her. Sie steht für
+diesen Fall in derselben Datei.

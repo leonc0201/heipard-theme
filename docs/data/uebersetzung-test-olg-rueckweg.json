@@ -1,0 +1,265 @@
+{
+ "zweck": "Rückweg Teil V 5, Übersetzungstest OLG: entfernt genau die am 10.12.2026 um 12:41:26 bis 12:44:11 Uhr geschriebenen ES/FR/IT-Werte.",
+ "mutation": "mutation($id: ID!, $keys: [String!]!, $locales: [String!]!) { translationsRemove(resourceId: $id, translationKeys: $keys, locales: $locales) { translations { key locale } userErrors { field message } } }",
+ "aufrufe": [
+  {
+   "id": "gid://shopify/Metaobject/481780760909",
+   "handle": "olg",
+   "keys": [
+    "heading_kicker",
+    "heading"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481774862669",
+   "handle": "olg-b1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481774895437",
+   "handle": "olg-b2",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481774928205",
+   "handle": "olg-r1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/500366475597",
+   "handle": "olg-r2",
+   "keys": [
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/500366508365",
+   "handle": "olg-r3",
+   "keys": [
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505231343949",
+   "handle": "olg-200m",
+   "keys": [
+    "heading_kicker",
+    "heading"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230885197",
+   "handle": "olg-200m-b1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230917965",
+   "handle": "olg-200m-b2",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230950733",
+   "handle": "olg-200m-r1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505231311181",
+   "handle": "olg-200w",
+   "keys": [
+    "heading_kicker",
+    "heading"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230754125",
+   "handle": "olg-200w-b1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230786893",
+   "handle": "olg-200w-b2",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/505230819661",
+   "handle": "olg-200w-r1",
+   "keys": [
+    "kicker",
+    "title",
+    "body",
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481765458253",
+   "handle": "olg-frage-1",
+   "keys": [
+    "frage",
+    "antwort"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481765491021",
+   "handle": "olg-frage-2",
+   "keys": [
+    "frage",
+    "antwort"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481765523789",
+   "handle": "olg-frage-3",
+   "keys": [
+    "frage",
+    "antwort"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/440509235533",
+   "handle": "kat-christmas-tree-lights",
+   "keys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  }
+ ],
+ "hinweis_pflege": "Vor dem Test hatte kat-christmas-tree-lights eine veraltete ES/FR/IT-Fassung (mit Netzteil am Fuß des Baums, FR mit tu). translationsRemove stellt sie nicht wieder her. Wer sie zurück will, setzt sie mit translationsRegister und dem aktuellen DE-Digest; sie ist dann nicht mehr als veraltet markiert.",
+ "pflege_vorher": {
+  "es": "Cuelga la guirnalda desde la punta hacia abajo: el aro o el colgador va directamente en la punta del árbol y los hilos caen así de forma uniforme sobre las ramas. Distribúyelos de modo que el cable de alimentación baje por el tronco y llegue a la fuente de alimentación en la base.\nDecora el árbol solo cuando la guirnalda ya esté colgada: así las luces quedan dentro y las bolas fuera. Para quitarla, retira los hilos uno a uno hacia arriba, sin tirar. Límpiala con un paño seco y guárdala enrollada en su embalaje original o en una caja.",
+  "fr": "Accroche la guirlande en partant de la cime : l'anneau ou l'attache se place directement au sommet du sapin, et les brins retombent ensuite uniformément sur les branches. Répartis-les de manière à ce que le câble d'alimentation descende le long du tronc jusqu'au bloc d'alimentation au pied du sapin.\nNe décore le sapin qu'une fois la guirlande en place : les lumières restent à l'intérieur et les boules à l'extérieur. Pour la retirer, soulève les brins un par un vers le haut, sans tirer. Nettoyage avec un chiffon sec, rangement enroulé dans l'emballage d'origine ou dans une boîte.",
+  "it": "Appendi la catena dalla cima verso il basso: l'anello o il gancio va direttamente sulla punta dell'albero e i fili ricadono poi in modo uniforme sui rami. Distribuiscili in modo che il cavo di alimentazione scenda lungo il tronco e arrivi all'alimentatore alla base.\nDecora l'albero solo quando la catena è già appesa: così le luci restano all'interno e le palline all'esterno. Per smontarla, sfila i fili uno alla volta verso l'alto, senza tirare. Pulizia con un panno asciutto, conservazione avvolta nella confezione originale o in una scatola."
+ }
+}

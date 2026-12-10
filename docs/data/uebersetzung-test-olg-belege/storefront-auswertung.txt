@@ -1,0 +1,463 @@
+start 2026-12-10T11:53:42.666Z ende 2026-12-10T11:57:59.847Z seiten 64
+hp-olg-100     de 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     de  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     es 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     es  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     fr 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     fr  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-100     it 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [0, 0, 0, 0, 0, 0, 28, 0, 6, 0, 0, 0, 0, 0]
+hp-olg-100     it  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-200     de 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     de  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     es 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     es  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     fr 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     fr  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-200     it 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 5, 0, 0, 0, 0, 0]
+hp-olg-200     it  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 14 / 5 OK
+hp-olg-300-eu  de 1440 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 OK
+hp-olg-300-eu  de  390 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 OK
+hp-olg-300-eu  es 1440 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 OK
+hp-olg-300-eu  es  390 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 
+     hoehe% [5, 0, -7, 7, 0, 10, 33, 10, 21, 0, 0, 6, 8, 0]
+hp-olg-300-eu  fr 1440 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 7, 0, 0, 0, 0, 0]
+hp-olg-300-eu  fr  390 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 
+     hoehe% [5, 0, 0, 0, 0, 10, 33, 10, 21, 0, 0, 17, 7, 0]
+hp-olg-300-eu  it 1440 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 7, 0, 0, 0, 0, 0]
+hp-olg-300-eu  it  390 sek 1 mini 4 bl 14 serie 3 zb False kp True ic 0 gal 19 / 5 
+     hoehe% [5, 0, 0, 7, 0, 10, 33, 10, 25, 0, 0, 6, 7, 0]
+hp-olg-400     de 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 OK
+hp-olg-400     de  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 OK
+hp-olg-400     es 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 OK
+hp-olg-400     es  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 
+     hoehe% [5, 0, -7, 7, 0, 10, 33, 10, 23, 0, 0, 6, 8, 0]
+hp-olg-400     fr 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 OK
+hp-olg-400     fr  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 
+     hoehe% [5, 0, 0, 0, 0, 10, 33, 10, 23, 0, 0, 17, 7, 0]
+hp-olg-400     it 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 6, 0, 0, 0, 0, 0]
+hp-olg-400     it  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 13 / 5 
+     hoehe% [5, 0, 0, 7, 0, 10, 33, 10, 26, 0, 0, 6, 7, 0]
+hp-olg-600     de 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-600     de  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-600     es 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-600     es  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [5, 0, -7, 7, 0, 10, 33, 10, 23, 0, 0, 6, 8, 0]
+hp-olg-600     fr 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-600     fr  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [5, 0, 0, 0, 0, 10, 33, 10, 23, 0, 0, 17, 7, 0]
+hp-olg-600     it 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 6, 0, 0, 0, 0, 0]
+hp-olg-600     it  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [5, 0, 0, 7, 0, 10, 33, 10, 30, 0, 0, 6, 7, 0]
+hp-olg-800     de 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     de  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     es 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     es  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     fr 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     fr  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-800     it 1440 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 
+     hoehe% [0, 0, 0, 0, 0, 5, 28, 5, 6, 0, 0, 0, 0, 0]
+hp-olg-800     it  390 sek 1 mini 4 bl 14 serie 6 zb False kp True ic 0 gal 11 / 5 OK
+hp-olg-200m    de 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    de  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    es 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    es  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    fr 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    fr  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200m    it 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 
+     hoehe% [0, 0, 0, 5, 28, 5, 6, 0, 0, 0, 0, 0]
+hp-olg-200m    it  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    de 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    de  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    es 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    es  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    fr 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    fr  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+hp-olg-200w    it 1440 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 
+     hoehe% [0, 0, 0, 5, 28, 5, 6, 0, 0, 0, 0, 0]
+hp-olg-200w    it  390 sek 1 mini 4 bl 12 serie 6 zb False kp True ic 0 gal 7 / 2 OK
+
+GALERIE
+('es', 390) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+('es', 1440) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 10 m con 100 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Guirnalda de luces HeiPard de 30 a 100 m, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 40 m con 400 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 60 m con 600 LED, blanco cálido, cable verde'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 80 m con 800 LED, blanco cálido, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, multicolor, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Guirnalda de luces HeiPard de 20 m con 200 LED, blanco frío, para interior y exterior, cable verde'])
+('fr', 390) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+('fr', 1440) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 10 m avec 100 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Guirlande lumineuse HeiPard 30 à 100 m, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 40 m avec 400 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 60 m avec 600 LED, blanc chaud, câble vert'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 80 m avec 800 LED, blanc chaud, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, multicolore, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Guirlande lumineuse HeiPard 20 m avec 200 LED, blanc froid, pour intérieur et extérieur, câble vert'])
+('it', 390) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+('it', 1440) geprueft 34 gleich 34 abweichungen 59
+     ('hp-olg-100', '916Bv1zpgbL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91yB93vjT9L', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '813utHqmoHL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91OsZZjfQsL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '812QFdpD4pL', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-100', '91HwKR37x7L', 'nicht in Liste', ['', 'Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91tyc-t5mWL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91OEWx2lZVL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '816J0-uIcIL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91Byc2uQtTL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '8115Plr4JcL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '81dPNYkPSnL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '91cZZnGg7EL_eed039a5-b8a8-4a28-bec2-cc8ada60d600', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', 'A11q5gsSegL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-200', '71ieAItHQzL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91QqXaH14bL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91qwLmNcnAL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91Mz8ASLypL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91oyK01dcuL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '919vvWyF_DL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91Z-LUqnoIL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91ontJiCWKL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91TmVfOFEHL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '917y7PJP25L', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '918lW81zVvL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91ojU_lQT_L', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '914J9ogwUrL', 'nicht in Liste', ['', 'Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91NtoJ0bqkL', 'nicht in Liste', ['Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-300-eu', '91OiPzWUVUL', 'nicht in Liste', ['Catena luminosa HeiPard da 30 a 100 m, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91bBdELCf4L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91QIveVGm1L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '816J0-uIcIL_4f5333af-84cc-48dc-9455-043e29423208', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91Byc2uQtTL_9c559dd3-9049-4039-a4c8-3d79d210d1ca', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '8115Plr4JcL_06cd21ca-513f-40b3-a865-e1df83834caa', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '81dPNYkPSnL_f9c01341-d766-47a9-a588-4df31773882d', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', '91cZZnGg7EL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-400', 'A11q5gsSegL_7a991104-5973-4e2f-811c-1000aca4627b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 40 m con 400 LED, luce bianca calda, per interni ed esterni, cavo verde'])
+     ('hp-olg-600', '91eOGkFs6_L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91yB93vjT9L_bc082cab-fcf3-4fad-b902-f360d9749691', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91OsZZjfQsL_55de5850-895b-496d-a0e1-b94573236862', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '813utHqmoHL_584f490f-9615-408c-842c-6fec5c0be68b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '812QFdpD4pL_44dabb34-d24a-414e-8d79-1d1483465fb0', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-600', '91HwKR37x7L_ba8fb2c8-344b-4b55-95e1-15cd81896fab', 'nicht in Liste', ['', 'Catena luminosa HeiPard 60 m con 600 LED, luce bianca calda, cavo verde'])
+     ('hp-olg-800', '912yI0nredL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91yB93vjT9L_969443ec-f599-4640-a26b-7b19f9df0a5e', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91OsZZjfQsL_922e89e8-3c8c-4b83-8ce5-6b7ac7223ddd', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '813utHqmoHL_93fdc6d9-5ef7-4c14-a9c7-f86192a2cf44', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '812QFdpD4pL_63966589-51c7-44c1-aed5-e8f623971a3b', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-800', '91HwKR37x7L_8283827b-cbe4-4dbb-8b7a-4704b7dcbdb1', 'nicht in Liste', ['', 'Catena luminosa HeiPard 80 m con 800 LED, bianco caldo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '91lakRDrmLL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '91ei0JcNyPL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '919q2iTjE-L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '81iQyoqOlCL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200m', '81DqLDQca6L', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, multicolore, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81P4S-EwyfL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '91-e9oICkgL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '91G3sNSMrtL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81QD66cG3tL', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+     ('hp-olg-200w', '81pUgvd5hML', 'nicht in Liste', ['', 'Catena luminosa HeiPard 20 m con 200 LED, bianco freddo, per interni ed esterni, cavo verde'])
+
+DE Folge je Produkt
+hp-olg-100 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 664, 180, 138, 452, 296, 873]
+hp-olg-100 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 385, 127, 161, 357, 275, 253]
+hp-olg-200 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 711, 142, 138, 452, 296, 873]
+hp-olg-200 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 432, 127, 161, 357, 275, 253]
+hp-olg-200m 390 full+full--light,row,row+row--reverse+row--r1,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 402, 400, 412, 165, 412, 664, 180, 138, 452, 296, 873]
+hp-olg-200m 1440 full+full--light,row,row+row--reverse+row--r1,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 394, 98, 394, 385, 127, 161, 357, 275, 253]
+hp-olg-200w 390 full+full--light,row,row+row--reverse+row--r1,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 402, 400, 412, 165, 412, 664, 180, 138, 452, 296, 873]
+hp-olg-200w 1440 full+full--light,row,row+row--reverse+row--r1,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 394, 98, 394, 385, 127, 161, 357, 275, 253]
+hp-olg-300-eu 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 524, 104, 138, 452, 296, 512]
+hp-olg-300-eu 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 338, 127, 161, 357, 275, 253]
+hp-olg-400 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 664, 142, 138, 452, 296, 873]
+hp-olg-400 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 385, 127, 161, 357, 275, 253]
+hp-olg-600 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 664, 180, 195, 452, 296, 873]
+hp-olg-600 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 385, 127, 218, 357, 275, 253]
+hp-olg-800 390 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [495, 400, 400, 371, 371, 412, 165, 412, 664, 180, 138, 452, 296, 873]
+hp-olg-800 1440 full+full--light,row,row+row--reverse+row--r1,row+row--szene,row+row--reverse+row--szene,card+kettenplan,minis+minis--block+minis--4,card+kettenplan,technik,lieferumfang,nachweise,pflege,fragen,serienleiter ['bild-rechts', 'bild-links', 'bild-rechts', 'bild-links', 'bild-rechts', '', '', '', '', '', '', '', '', ''] [557, 354, 354, 354, 354, 394, 98, 394, 385, 127, 161, 357, 275, 253]
