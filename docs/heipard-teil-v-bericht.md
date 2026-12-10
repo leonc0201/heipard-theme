@@ -1,6 +1,8 @@
 # Teil V: Bericht
 
-**Stand:** Mittwoch, 09.12.2026, 21:30 Uhr (deutsche Zeit).
+**Stand:** Donnerstag, 10.12.2026, 12:25 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
+Neu am 10.12.: Glossar für Abschnitt 5 (`docs/data/glossar-es-fr-it.md`, Commit `def4fd2`). Leons Punkte 2 bis 4
+stehen unten bei Abschnitt 6.4/6.5.
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -135,7 +137,74 @@ Leon, Asset-Bericht `reports/nach-dem-launch.md` Abschnitt 7. Die zwei Befunde u
 | hp-ol-25, Frage `ol-frage-1` | Antwort | Es gibt sie mit 15, 25, 75 oder 100 Birnen. | Frage aus der Liste von hp-ol-25 nehmen (nur eine Ausführung) |
 | hp-dgm-002, Frage `dgm-w1-frage-1` | Antwort | Je nach Produkt 48 oder 70 LEDs. | 70 LEDs. |
 
-Nicht geschrieben. Das hängt davon ab, ob die Entwürfe nur bis zu den Bildern gelten (dann bleiben die Texte) oder
-dauerhaft (dann DE und EN neu, ES, FR und IT gelten danach als veraltet). Frage an Leon.
+Am 09.12. nicht geschrieben, Frage an Leon.
 
-**Rückweg:** nichts geschrieben, nichts zurückzunehmen.
+### Nachtrag 10.12.: Leons Entscheidungen umgesetzt
+
+**Leon:**
+- Die Entwürfe gelten, bis Bild bzw. Karton da sind.
+- Die Texte gehen trotzdem jetzt live, DE und EN, nur mit Werten aus den Metafeldern.
+- Die Weiterleitung zeigt vorübergehend auf hp-ol-25.
+- Die Asset-Instanz setzt die zwei fehlenden Kettenplan-Werte.
+
+**Wer hängt an den Texten** (API, vor dem Schreiben):
+- Set `ol`, `ol-frage-1` und `ol-frage-2`: hp-ol-25 (aktiv) und die Entwürfe hp-ol-15, hp-ol-15-g, hp-ol-75, hp-ol-100.
+- `ol-frage-3`: dieselben ohne hp-ol-15-g.
+- Die Blöcke `ol-b1`, `ol-b2` und `ol-r1` stecken nur im Set `ol`.
+- Die Szenen `ola-g40-r2` und `ola-g40-r3` stecken auch in `ol-g40` und `ola-g40`, haben aber keine Zahlen und bleiben.
+- `dgm-w1-frage-1`: hp-dgm-002 (aktiv) und der Entwurf hp-dgm-048. Das Set `dgm-w1` hängt nur an hp-dgm-002.
+
+Aktiv ist also je Text genau ein Produkt, und die neuen Texte passen zu ihm.
+
+**Werte aus den Metafeldern von hp-ol-25:**
+- `beleuchtete_laenge_m` 12,0
+- `gesamtlaenge_m` 15,0
+- `led_anzahl` 25
+- `einsatzbereich` „Innen & Außen“
+- `anzahl_leuchtmodi` 3: passt zu `ol-frage-3`, die bleibt.
+
+**Wert an hp-dgm-002:** `led_anzahl` 70.
+
+**Zusätzlich zum Vorschlag:** Der Kicker von `ol-b2` hieß „Vier Längen“. Jetzt heißt er „Zwölf Meter Licht“, EN
+„Twelve meters of light“.
+
+**Liste vor dem Schreiben:** `docs/data/teilv-ol25-dgm002.csv` (Commit `0445982`). Sie enthält je Feld vorher,
+nachher und den neuen DE-Digest.
+
+**Geschrieben** (Shop-Name vorher jedes Mal „HeiPard“):
+
+| Uhrzeit | Was | Ergebnis |
+|---|---|---|
+| 12:16 | DE: `ol` heading, `ol-b1` body, `ol-b2` kicker, title und body, `dgm-w1-frage-1` antwort | ohne Fehler. Die 6 Digests vom Server sind gleich den berechneten |
+| 12:16 | EN, dieselben 6 Felder, mit dem neuen DE-Digest | ohne Fehler, keines veraltet |
+| 12:17 | hp-ol-25 `heipard.fragen`: `ol-frage-1` entfernt | ohne Fehler, abgesichert über den Digest des alten Werts |
+| 12:17 | Weiterleitung `/products/hp-ol-15-g`: Ziel `/products/hp-ol-25` statt `/products/hp-ol-15` | ohne Fehler |
+
+ES, FR und IT hatten an diesen Feldern keine Übersetzung. Sie zeigen den neuen deutschen Text, wie vorher den alten.
+
+**Storefront** (12:18 bis 12:19 Uhr, hp-ol-25 und hp-dgm-002, in fünf Sprachen, Desktop 1440 und mobil 390):
+- In keiner Ansicht steht noch eine alte Fassung, an hp-ol-25 stehen die fünf neuen Texte.
+- hp-ol-25 zeigt 2 Fragen (Strom, Leuchtmodi). hp-dgm-002 antwortet „70 LEDs.“
+- Blockzahl überall 6, wie vorher.
+- Der Kettenplan von hp-ol-25 sagt dasselbe wie die Texte: 12 m Lichterkette, 15 m gesamt, 25 Lichtpunkte.
+- Die Weiterleitung `/products/hp-ol-15-g` endet mit 200 auf `/products/hp-ol-25`, auch unter `/en` und `/fr`.
+- Aufnahmen in `docs/data/teilv-entwuerfe/` (`ol25_*`).
+
+Nebenbei gesehen: Die Fragen von hp-ol-25 und hp-dgm-002 sind auf ES, FR und IT deutsch. Sie haben dort keine
+Übersetzung, das war vorher schon so. Das gehört zum Übersetzungstest und Leons Entscheidung danach.
+
+**Kettenplan nach den zwei Werten der Asset-Instanz** (gesetzt 12:10, Storefront 12:14 Uhr, Desktop und mobil):
+- hp-npt-210 Multicolor zeigt jetzt „210 Lichtpunkte“.
+- hp-rpm-200 40 m zeigt „10 cm Abstand“.
+- Die anderen drei Varianten sind unverändert.
+- Aufnahmen `plan_*_1214.png`.
+
+**Für die Zeit nach dem Launch:** Die alten Fassungen DE und EN, die Fragenliste und das alte Ziel der Weiterleitung
+stehen in `docs/nach-dem-launch.md`, Abschnitt 8. Sie gelten als „zurück, sobald OL-15/75/100 bzw. DGM-048 wieder
+aktiv“.
+
+**Rückweg:** über `docs/data/teilv-ol25-dgm002.csv`.
+1. DE mit `metaobjectUpdate` auf den Wert in der Spalte `vorher`.
+2. EN mit `translationsRegister` und dem Digest des alten DE-Werts.
+3. `heipard.fragen` mit allen drei Fragen.
+4. Weiterleitung zurück auf `/products/hp-ol-15`.

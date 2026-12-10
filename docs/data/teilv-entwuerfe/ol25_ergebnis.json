@@ -1,0 +1,461 @@
+{
+ "seiten": [
+  {
+   "h": "hp-ol-25",
+   "l": "/de",
+   "w": 1440,
+   "lang": "de",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/de",
+   "w": 390,
+   "lang": "de",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/en",
+   "w": 1440,
+   "lang": "en",
+   "alt": [],
+   "neu": [
+    "for indoors and outdoors",
+    "It carries 25 bulbs along 12 m",
+    "Twelve meters of light",
+    "Long enough for balcony and terrace",
+    "measures 15 m in total"
+   ],
+   "fragen": [
+    "How are the string lights powered?",
+    "How many lighting modes are there?"
+   ],
+   "antworten": [
+    "They plug into an outlet.",
+    "3 lighting modes."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/en",
+   "w": 390,
+   "lang": "en",
+   "alt": [],
+   "neu": [
+    "for indoors and outdoors",
+    "It carries 25 bulbs along 12 m",
+    "Twelve meters of light",
+    "Long enough for balcony and terrace",
+    "measures 15 m in total"
+   ],
+   "fragen": [
+    "How are the string lights powered?",
+    "How many lighting modes are there?"
+   ],
+   "antworten": [
+    "They plug into an outlet.",
+    "3 lighting modes."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/es",
+   "w": 1440,
+   "lang": "es",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/es",
+   "w": 390,
+   "lang": "es",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/fr",
+   "w": 1440,
+   "lang": "fr",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/fr",
+   "w": 390,
+   "lang": "fr",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/it",
+   "w": 1440,
+   "lang": "it",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-ol-25",
+   "l": "/it",
+   "w": 390,
+   "lang": "it",
+   "alt": [],
+   "neu": [
+    "für drinnen und draußen",
+    "An 12 m hängen 25 Birnen",
+    "Zwölf Meter Licht",
+    "Lang genug für Balkon und Terrasse",
+    "insgesamt misst die Kette 15 m"
+   ],
+   "fragen": [
+    "Wie wird die Lichterkette mit Strom versorgt?",
+    "Wie viele Leuchtmodi gibt es?"
+   ],
+   "antworten": [
+    "Sie wird an eine Steckdose angeschlossen.",
+    "3 Leuchtmodi."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/de",
+   "w": 1440,
+   "lang": "de",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/de",
+   "w": 390,
+   "lang": "de",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/en",
+   "w": 1440,
+   "lang": "en",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "How many LEDs does the decoration have?",
+    "Does the decoration have a timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Yes, with a 6-hour timer."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/en",
+   "w": 390,
+   "lang": "en",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "How many LEDs does the decoration have?",
+    "Does the decoration have a timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Yes, with a 6-hour timer."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/es",
+   "w": 1440,
+   "lang": "es",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/es",
+   "w": 390,
+   "lang": "es",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/fr",
+   "w": 1440,
+   "lang": "fr",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/fr",
+   "w": 390,
+   "lang": "fr",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/it",
+   "w": 1440,
+   "lang": "it",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  },
+  {
+   "h": "hp-dgm-002",
+   "l": "/it",
+   "w": 390,
+   "lang": "it",
+   "alt": [],
+   "neu": [
+    "70 LEDs."
+   ],
+   "fragen": [
+    "Wie viele LEDs hat die Deko?",
+    "Hat die Deko einen Timer?"
+   ],
+   "antworten": [
+    "70 LEDs.",
+    "Ja, mit einem Timer von 6 Stunden."
+   ],
+   "bloecke": 6,
+   "folge": "card,technik,lieferumfang,nachweise,pflege,fragen"
+  }
+ ],
+ "redirect": [
+  {
+   "u": "/products/hp-ol-15-g",
+   "s": 200,
+   "end": "/products/hp-ol-25"
+  },
+  {
+   "u": "/en/products/hp-ol-15-g",
+   "s": 200,
+   "end": "/en/products/hp-ol-25"
+  },
+  {
+   "u": "/fr/products/hp-ol-15-g",
+   "s": 200,
+   "end": "/fr/products/hp-ol-25"
+  }
+ ]
+}

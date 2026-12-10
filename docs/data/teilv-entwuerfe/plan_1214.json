@@ -1,0 +1,74 @@
+{
+ "plan": [
+  {
+   "h": "hp-npt-210",
+   "t": "Warmweiß",
+   "w": 1440,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-npt-210",
+   "t": "Warmweiß",
+   "w": 390,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-npt-210",
+   "t": "Weiß",
+   "w": 1440,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-npt-210",
+   "t": "Weiß",
+   "w": 390,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-npt-210",
+   "t": "Multicolor",
+   "w": 1440,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-npt-210",
+   "t": "Multicolor",
+   "w": 390,
+   "txt": "ABMESSUNGEN So groß ist die Lichtfläche 3 m breit 2 m hoch 210 Lichtpunkte",
+   "cls": "heipard-plan heipard-plan--flaeche"
+  },
+  {
+   "h": "hp-rpm-200",
+   "t": "20 m",
+   "w": 1440,
+   "txt": "ABMESSUNGEN So verläuft deine Lichterkette 20 m Lichterkette 20 m gesamt 200 Lichtpunkte 10 cm Abstand",
+   "cls": "heipard-plan heipard-plan--linie"
+  },
+  {
+   "h": "hp-rpm-200",
+   "t": "20 m",
+   "w": 390,
+   "txt": "ABMESSUNGEN So verläuft deine Lichterkette 20 m Lichterkette 20 m gesamt 200 Lichtpunkte 10 cm Abstand",
+   "cls": "heipard-plan heipard-plan--linie"
+  },
+  {
+   "h": "hp-rpm-200",
+   "t": "40 m",
+   "w": 1440,
+   "txt": "ABMESSUNGEN So verläuft deine Lichterkette 40 m Lichterkette 40 m gesamt 400 Lichtpunkte 10 cm Abstand",
+   "cls": "heipard-plan heipard-plan--linie"
+  },
+  {
+   "h": "hp-rpm-200",
+   "t": "40 m",
+   "w": 390,
+   "txt": "ABMESSUNGEN So verläuft deine Lichterkette 40 m Lichterkette 40 m gesamt 400 Lichtpunkte 10 cm Abstand",
+   "cls": "heipard-plan heipard-plan--linie"
+  }
+ ]
+}

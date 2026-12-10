@@ -1,6 +1,6 @@
 # Nach dem Launch
 
-**Stand:** Freitag, 04.12.2026, 03:50 Uhr (deutsche Zeit). Angelegt in Teil U, ergänzt mit Nachtrag 2.
+**Stand:** Donnerstag, 10.12.2026, 12:20 Uhr (deutsche Zeit). Angelegt in Teil U, ergänzt mit Nachtrag 2 und Teil V (Abschnitt 8).
 
 **Wozu:** Im Launch-Modus (Teil U) mache ich nur, was im Auftrag steht. Alles andere, was mir dabei auffällt, steht
 hier, mit Fundstelle und Vorschlag. Nichts davon ist umgesetzt. Funde, die vor dem Launch wichtig sind, stehen
@@ -106,3 +106,36 @@ Showroom-Modus“ (16 Varianten mit 0,00 € als Platzhalter, UK-Varianten von h
 - Bei den Bewertungen muss sichtbar stehen, ob und wie ihre Echtheit geprüft wird.
 - Amazon-Bewertungen werden nur mit Leons ausdrücklicher Freigabe übernommen.
 - Die Seite „Hilfe & Kontakt“ (QR-Code auf der Verpackung) bittet nie um Bewertungen (Amazon-Regel für Beileger).
+
+## 8. Zurück, sobald die Entwürfe wieder aktiv sind
+
+**Fundstelle:** Teil V, Abschnitt 6.4 und 6.5, Leons Entscheidung vom 10.12. (Punkte 2 und 3). Geschrieben am 10.12.
+zwischen 12:16 und 12:17 Uhr. Alle Werte, vorher und nachher, stehen in `docs/data/teilv-ol25-dgm002.csv`. Der Rückweg
+läuft über diese Liste.
+
+**Warum:** Die Entwürfe gelten, bis Bild bzw. Karton da sind. Bis dahin sind hp-ol-25 und hp-dgm-002 die einzigen
+aktiven Produkte an diesen Texten, und die Texte nennen nur ihre Werte aus den Metafeldern.
+
+**Zurück, sobald OL-15, OL-75 und OL-100 wieder aktiv sind** (Set `ol` hängt auch an hp-ol-15, hp-ol-15-g, hp-ol-75
+und hp-ol-100):
+
+| Wo | Feld | heute (seit 10.12.) | zurück auf DE | zurück auf EN |
+|---|---|---|---|---|
+| Set `ol` | heading | Gemütliches Licht für drinnen und draußen | Gemütliches Licht in vier Längen | Cozy light in four lengths |
+| Block `ol-b1` | body, 2. Satz | An 12 m hängen 25 Birnen. | Je nach Länge trägt sie 15 bis 100 Birnen. | Depending on the length, it carries 15 to 100 bulbs. |
+| Block `ol-b2` | kicker | Zwölf Meter Licht | Vier Längen | Four lengths |
+| Block `ol-b2` | title | Lang genug für Balkon und Terrasse | Die richtige Länge für deinen Platz | The right length for your spot |
+| Block `ol-b2` | body | Die Birnen verteilen sich auf 12 m, insgesamt misst die Kette 15 m. | Ein kleiner Balkon braucht weniger Kette als eine große Terrasse. Es gibt sie mit 15, 25, 75 und 100 Birnen. | A small balcony needs shorter string lights than a large terrace. They come with 15, 25, 75 and 100 bulbs. |
+| hp-ol-25 | `heipard.fragen` | ol-frage-2, ol-frage-3 | ol-frage-1 wieder an den Anfang | |
+
+Den ersten Satz von `ol-b1` lässt der Rückweg, wie er ist. Zuerst DE schreiben, dann EN mit dem neuen Digest
+registrieren. Gibt es dann schon ES, FR oder IT an diesen Feldern, gelten sie danach als veraltet.
+
+**Zurück, sobald DGM-048 wieder aktiv ist** (Frage hängt auch an hp-dgm-048):
+
+| Wo | Feld | heute | zurück auf DE | zurück auf EN |
+|---|---|---|---|---|
+| Frage `dgm-w1-frage-1` | antwort | 70 LEDs. | Je nach Produkt 48 oder 70 LEDs. | Depending on the product, 48 or 70 LEDs. |
+
+**Weiterleitung:** `/products/hp-ol-15-g` zeigt vorübergehend auf `/products/hp-ol-25`. Zurück auf `/products/hp-ol-15`,
+sobald hp-ol-15 aktiv ist (UrlRedirect 1118212686157).
