@@ -1,7 +1,7 @@
 # Glossar ES, FR, IT für den Übersetzungstest OLG
 
 **Für:** Leon, Daniel und die Asset-Instanz. Teil V, Abschnitt 5, Regel 3 und 4.
-**Stand:** 10.12.2026, 12:40 Uhr.
+**Stand:** 10.12.2026, 12:10 Uhr.
 
 **Quelle der Begriffe:**
 - die vorhandenen Produkttitel und Beschreibungen in ES, FR und IT, alle 116 aktiven Produkte (Storefront-Abruf aus Teil U, 05.12., 09:00 Uhr);
