@@ -1,8 +1,9 @@
 # Teil V: Bericht
 
-**Stand:** Donnerstag, 10.12.2026, 12:40 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
+**Stand:** Donnerstag, 10.12.2026, 12:37 Uhr (deutsche Zeit). Abschnitte 2, 3 (EN), 4 und 6.4/6.5 abgenommen.
 Neu am 10.12.: Glossar für Abschnitt 5 (`docs/data/glossar-es-fr-it.md`, Commit `def4fd2`). Leons Punkte 2 bis 4
-stehen unten bei Abschnitt 6.4/6.5. Abschnitt 6.1 und 6.2 erledigt, 6.3 folgt.
+stehen unten bei Abschnitt 6.4/6.5. Abschnitt 6.1 und 6.2 erledigt, 6.3 bis auf die Meta-Description (Vorschlag bei
+Leon).
 **Auftrag:** `heipard-theme-auftrag-teil-v.md`. Heute Abschnitt 3, 4 und 2, bis Freitag 5 und 6.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Vor jedem Commit `git pull` und Theme Check.
 
@@ -244,3 +245,43 @@ Shop-Name vorher jedes Mal „HeiPard“, alle drei ohne Fehler. `outdoor` bleib
 1. `dpm-b2` DE mit `metaobjectUpdate` auf den Wert in der Spalte `vorher`.
 2. EN mit `translationsRemove`, Schlüssel `body`, Sprache `en`.
 3. Camping mit `collectionUpdate` und `sourcesToDelete` [`gid://shopify/CollectionConditionsSource/56892621133`].
+
+## Abschnitt 6, Punkt 3: Startseite
+
+**Vorher** (Storefront 12:30 Uhr): Die Startseite hat kein `og:image` und keine Meta-Description.
+- `og:description` und `twitter:description` sagen nur „HeiPard“.
+- Die Shop-Felder `meta_title` und `meta_description` sind leer, in DE wie in EN.
+- Im Theme gab es kein Feld für ein Bild für soziale Medien. Dawn nimmt `page_image`, auf der Startseite ist das leer.
+- Die Admin-API kann weder das Bild aus den Shop-Einstellungen noch die Meta-Description der Startseite setzen.
+
+**Bild für soziale Medien** (Commit `7f64f0e`, live 12:35 Uhr, MD5 der drei Dateien gleich Git):
+- In den Theme-Einstellungen gibt es jetzt unter „Soziale Medien“ das Feld „Bild für soziale Medien“ (`share_image`).
+- Gesetzt ist es auf das Hero-Bild `HOME-03_Bento_gross_Party_Terrasse.webp` (5504 × 3072). Im Tag steht es 1200 px
+  breit.
+- `snippets/meta-tags.liquid` nimmt zuerst das Bild der Seite (Produkt, Kategorie mit Bild, Beitrag), sonst dieses.
+- Leon kann es im Theme-Editor tauschen. Setzt er später im Admin ein Bild unter Onlineshop, Einstellungen, geht das
+  vor, weil es als `page_image` ankommt.
+- Theme Check vorher und nachher 1 Fehler, 14 Warnungen.
+
+**Nachher** (Storefront 12:36 Uhr):
+- Startseite DE, EN, ES, FR und IT: `og:image` mit dem Hero-Bild, 1200 × 670. Das Bild antwortet mit 200.
+- Auch `/pages/help` und `/collections/camping` zeigen es, weil sie kein eigenes Bild haben.
+- hp-ol-25 zeigt weiter sein eigenes Galeriebild (2048 × 2048).
+- Kein „Liquid error“ auf den 8 geprüften Seiten.
+
+**Meta-Description, Vorschlag an Leon** (nur Aussagen, die auf der Startseite und in den Kategorien stehen):
+
+| | Text | Zeichen |
+|---|---|---|
+| DE | Lichterketten, Eisregen, Lichtervorhänge, Solarleuchten und Camping-Lichter von HeiPard. Licht für Weihnachten, Garten, Terrasse und unterwegs. | 143 |
+| EN | String lights, icicle lights, curtain lights, solar lights and camping lights from HeiPard. Light for Christmas, the garden, the patio and on the go. | 149 |
+
+Belege: die Kategorien Lichterketten, Eisregen-Lichterketten, Lichtervorhänge, Solar & Garten und Camping, die
+Hero-Unterzeile („Lichterketten, Solarlaternen und Camping-Lichter“) und die Anlässe (Gartenparty, Weihnachten, Camping
+& Unterwegs).
+
+Leon trägt DE im Admin ein: Onlineshop, Einstellungen, Titel und Meta-Beschreibung der Startseite. EN setze ich danach
+mit seinem OK per `translationsRegister` an der Shop-Ressource (Schlüssel `meta_description`) mit dem neuen DE-Digest.
+Translate & Adapt füllt fehlende Sprachen maschinell nach. ES, FR und IT prüfe ich deshalb danach mit.
+
+**Rückweg:** `git revert 7f64f0e`. Damit sind Feld und Snippet wie vorher, und die Startseite hat wieder kein `og:image`.
