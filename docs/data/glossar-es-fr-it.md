@@ -1,0 +1,127 @@
+# Glossar ES, FR, IT für den Übersetzungstest OLG
+
+**Für:** Leon, Daniel und die Asset-Instanz. Teil V, Abschnitt 5, Regel 3 und 4.
+**Stand:** 10.12.2026, 12:40 Uhr.
+
+**Quelle der Begriffe:**
+- die vorhandenen Produkttitel und Beschreibungen in ES, FR und IT, alle 116 aktiven Produkte (Storefront-Abruf aus Teil U, 05.12., 09:00 Uhr);
+- fünf Produkte heute frisch über die Admin-API gelesen.
+
+Die Zahl in Klammern sagt, in wie vielen der 116 Produkte (Titel oder Beschreibung) der Begriff steht.
+
+Was das Theme nur in genau einer Schreibweise erkennt (Stromquelle, „nicht enthalten“, Optionsnamen), steht in
+`launch-daniel-es-fr-it.md`, Abschnitt „Genau so übernehmen“. Das gilt unverändert. In den Textfeldern des Tests kommt
+davon nichts vor.
+
+## 1. Anrede
+
+**Geprüft an fünf Beschreibungen** (heute, Admin-API): hp-olg-200, hp-ol-s11-50, hp-dlm-100h, hp-isl-486 und hp-dpt-300.
+
+| Sprache | Ergebnis der fünf | Alle 116 Beschreibungen (05.12.) | Im Test |
+|---|---|---|---|
+| ES | 5 × „tú“ („Puedes elegir“, „donde los necesites“) | 39 × tú, 0 × usted, 77 ohne Anrede oder leer | **tú** |
+| FR | 3 × „vous“, 2 × „tu“ (hp-dlm-100h, hp-isl-486: „Tu peux choisir“) | 30 × vous, 19 × tu, nie beides in einem Text | **vous** |
+| IT | 5 × „tu“ („Puoi scegliere“, „dove ne hai bisogno“) | 37 × tu, 0 × Lei | **tu** |
+
+FR ist also nicht einheitlich. Für den Test nehme ich „vous“: Es ist die Mehrheit und steht so im Auftrag. Bei
+Anweisungen im Pflege-Text heißt das „Accrochez“, nicht „Accroche“.
+
+Die 19 FR-Beschreibungen mit „tu“ sind:
+- hp-blt-100-eu-1, hp-ctl-180m, hp-ctl-240m, hp-dfm-400-eu-2, hp-dlm-100h,
+- hp-isl-264, hp-isl-360-eu, hp-isl-486, hp-npt-210, hp-ol-15,
+- hp-ol-50, hp-ol-st38-15, hp-ola-g40-15-eu, hp-rgb-500a, hp-sblb-100l-ww-new,
+- hp-sblb-60l-ww-new, hp-vit-586l-eu-1, hp-vit-864l-eu-1, hp-wwf-180.
+
+Ob sie auf „vous“ kommen, entscheidet Leon (Daniels Bereich).
+
+## 2. Begriffe
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Lichterkette (Name, Titel) | guirnalda de luces (14) | guirlande lumineuse (12) | catena luminosa (7) |
+| die Kette (im Text) | la guirnalda (35) | la guirlande (63) | la catena (65) |
+| LED-Lichterkette | guirnalda de luces LED | guirlande lumineuse LED | catena luminosa LED |
+| LEDs (Mehrzahl) | LED (73), ohne „s“ | LED (75), ohne „s“ | LED (76) |
+| Lichtpunkte | puntos de luz (8) | points lumineux (9) | punti luce (8) |
+| Birnen | bombillas (32) | ampoules (32) | lampadine (32) |
+| warmweiß (Lichtfarbe) | blanco cálido (92) | blanc chaud (94) | bianco caldo (70) |
+| warmweiß leuchten | emitir una luz blanca cálida | diffuser une lumière blanc chaud | emettere una luce bianca calda |
+| kaltweiß | blanco frío (10) | blanc froid (10) | bianco freddo (10) |
+| bunt, Multicolor | multicolor (24) | multicolore (24) | multicolore (22) |
+| grünes Kabel, dunkelgrün | cable verde (8), verde oscuro | câble vert (8), vert foncé | cavo verde (8), verde scuro |
+| Kupferdraht | cable de cobre (8) | fil de cuivre (10) | filo di rame (10) |
+| Zuleitung | cable de alimentación (54) | câble d’alimentation (58) | cavo di alimentazione (51) |
+| an eine Steckdose angeschlossen | se conecta a una toma de corriente (45) | se branche sur une prise (57) | si collega a una presa di corrente (37) |
+| Fernbedienung | mando a distancia (60) | télécommande (60) | telecomando (60) |
+| Leuchtmodi | modos de iluminación (66) | modes d’éclairage (66) | modalità di illuminazione (66) |
+| in vier Stufen dimmen | regular la intensidad en cuatro niveles (36) | régler l’intensité lumineuse sur quatre niveaux (33) | regolare l’intensità su quattro livelli (37) |
+| Timer | temporizador (12) | minuteur (11) | timer (15) |
+| Ketten verbinden, koppeln | conectar (16) | relier entre elles, coupler (10) | collegare (19) |
+| nach IP44 gegen Spritzwasser geschützt | con protección IP44, protegida contra salpicaduras de agua (53) | avec son indice IP44, protégée contre les projections d’eau (52) | con grado di protezione IP44, protetta dagli schizzi d’acqua (52) |
+| für innen und außen | para interior y exterior (48) | pour intérieur et extérieur (50) | per interni ed esterni (57) |
+| Drinnen und draußen (Kicker) | Interior y exterior | Intérieur et extérieur | Interni ed esterni |
+| Weihnachtsbaum | árbol de Navidad (5) | sapin de Noël (6) | albero di Natale (5) |
+| Tanne | abeto (9) | sapin (15) | abete (7) |
+| Vorgarten | jardín delantero (10) | jardin devant la maison | giardino davanti a casa |
+| Zaun, Gartenzaun | valla (6) | clôture (6) | recinzione (6) |
+| Geländer | barandilla (11) | rambarde (10) | ringhiera (12) |
+| Handlauf | pasamanos (1) | main courante | corrimano (1) |
+| Dämmerung | anochecer (9) | crépuscule (4) | crepuscolo (9) |
+| Steinmauer, Torpfosten | murete de piedra, poste de la puerta (je 2) | muret en pierre, poteau du portail (2) | muretto in pietra, pilastro del cancello (2) |
+| Äste, Zweige | ramas (13) | branches (13) | rami (13) |
+| Stamm | tronco (4) | tronc (4) | tronco (4) |
+| Baumspitze | punta del árbol | cime du sapin | punta dell’albero |
+| Stränge (Baumkette) | hilos | brins | fili |
+| Christbaumkugeln | bolas | boules | palline |
+| trockenes Tuch | paño seco | chiffon sec | panno asciutto |
+| Originalverpackung | embalaje original | emballage d’origine | confezione originale |
+| Serie (Produktreihe) | serie | série | serie |
+
+Die Begriffe ohne Zahl sind gängig, stehen aber in keiner Beschreibung. „Baumspitze“ bis „Originalverpackung“ stehen so
+in der vorhandenen, veralteten Übersetzung des Pflege-Texts `kat-christmas-tree-lights` (siehe 5.).
+
+## 3. Zahlen, Einheiten, Zeichen
+
+- **Zahlen:** wie im DE.
+  - Ziffern bleiben Ziffern: „8 Leuchtmodi“ heißt „8 modos“.
+  - Zahlwörter bleiben Zahlwörter: „Acht Leuchtmodi“ heißt „Ocho modos de iluminación“.
+  - Dezimalzeichen ist das Komma.
+  - Tausender ohne Leerzeichen, wie im DE: „1000 LEDs“ heißt „1000 LED“, auch in FR.
+- **Einheiten:** „m“, „cm“, „LED“ und „IP44“ bleiben, wie sie sind.
+- **Apostroph:**
+  - FR typografisch ’, wie in 417 von 518 Fällen der Beschreibungen.
+  - IT gerade ', wie in 203 von 222 Fällen.
+  - Seit Teil U (N2.2) zeigt die Storefront beide richtig. Ich prüfe es im Test trotzdem an der Storefront.
+- **FR:** Leerzeichen vor „:“ und „;“, wie in den Beschreibungen.
+- **Verboten:** Gedankenstriche (Halbgeviert- und Geviertstrich, U+2013 und U+2014), fremde Schriftzeichen und deutsche Reste. Eigennamen und Codes sind
+  erlaubt: HeiPard, IP44, LED, Kelvin.
+
+## 4. Netzteil-Regel
+
+- Ein Netzteil, einen Adapter oder einen Trafo nennt die Übersetzung nur, wenn das DE eines nennt. Eine Verneinung
+  („liegt nicht bei“) bleibt eine Verneinung.
+- Die Begriffe dafür, wie in den Beschreibungen:
+  - **Netzteil:** ES fuente de alimentación, FR bloc d’alimentation (bei USB adaptateur secteur), IT alimentatore.
+  - **Transformator:** ES transformador, FR transformateur, IT trasformatore.
+- OLG wird laut DE „an eine Steckdose angeschlossen“. Also nur „toma de corriente“, „prise“ und „presa di corrente“,
+  kein Netzteil.
+
+## 5. Nicht verwenden
+
+- **„LEDs“ mit „s“ in ES und FR.** Es steht in 7 ES- und 2 FR-Texten, die Titel schreiben „LED“.
+- **IT „Lucchetta“.** Das ist kein italienisches Wort. Es steht als Produkttyp an hp-dlm-100h („Lucchetta luminosa di
+  Halloween“) und hp-ol-s11-50 („Lucchetta da esterno“), gesehen in der Stichprobe. Richtig wäre „Catena luminosa“.
+  Für Daniel.
+- **Die heutige Übersetzung des Pflege-Texts `kat-christmas-tree-lights`.**
+  - Sie ist als veraltet markiert, in FR mit „tu“.
+  - Sie nennt in allen drei Sprachen ein Netzteil am Fuß des Baums, das im DE nicht mehr steht.
+  - Der Test ersetzt sie.
+
+## 6. Bleibt unübersetzt
+
+Diese Felder und Werte bleiben unübersetzt:
+- **Steuerfelder:** `layout`, `variant`, `media_type`, `media_side`, `overlay_theme`.
+- **Codes in `data`.**
+- **`label`:** nur für den Admin.
+- **Eigennamen:** HeiPard.
+- **Platzhalter wie `{lieferumfang}`** bleiben Zeichen für Zeichen.
