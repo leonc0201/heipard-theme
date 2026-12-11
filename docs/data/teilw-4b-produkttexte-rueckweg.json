@@ -1,0 +1,251 @@
+{
+ "zweck": "Teil W 4 B Produkttexte: alte Werte wieder registrieren (translationsRegister)",
+ "aufrufe": [
+  {
+   "resourceId": "gid://shopify/Product/10812085502285",
+   "handle": "hp-blt-100-eu-1",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Au-dessus de la table de jardin, au balcon ou sur une étagère, cette guirlande n’a pas besoin d’être branchée sur une prise, elle fonctionne sur piles. Tu peux la trouver avec 100 LED sur 10 m ou avec 150 LED sur 15 m, en blanc chaud.</p><p>Tu as le choix entre 8 modes d’éclairage, la guirlande fonctionne sous 4,5 V et est protégée contre les projections d’eau selon l’indice IP44. Elle peut donc être suspendue aussi bien à l’intérieur qu’à l’extérieur.</p>",
+     "translatableContentDigest": "51e5f8787600cfd271ae03dac63c1ba6590efa2a9b9a5dacfb12e0756aba8301"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058218317",
+   "handle": "hp-ctl-180m",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Placée sur le dessus de l’arbre à partir de la cime, la guirlande lumineuse retombe uniformément sur les branches, sans que tu aies besoin de l’enrouler tour après tour. 180 LED multicolores sont réparties tous les 10 cm sur une longueur de 1,5 m.</p><p>Grâce à la télécommande fournie, tu peux choisir parmi 8 modes d’éclairage et régler l’intensité lumineuse sur quatre niveaux. La guirlande se branche sur une prise électrique, le câble d’alimentation mesure 3 m et, grâce à son indice de protection IP44, elle résiste aux projections d’eau et peut être utilisée aussi bien à l’intérieur qu’à l’extérieur.</p>",
+     "translatableContentDigest": "70ace5de0f599b5b9920dc2c80d2e35bb59c608c6ff20a890081bfb9a39f2f2d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058316621",
+   "handle": "hp-ctl-240m",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Posée sur l’arbre à partir de la pointe, la guirlande lumineuse retombe uniformément sur les branches, sans que tu aies besoin de l’enrouler tour après tour. 240 LED multicolores sont réparties tous les 10 cm sur une longueur de 2 m.</p><p>Grâce à la télécommande fournie, tu peux choisir parmi 8 modes d’éclairage et régler l’intensité lumineuse sur quatre niveaux. La guirlande se branche sur une prise électrique. Le câble d’alimentation mesure 3 m et, grâce à son indice de protection IP44, elle est protégée contre les projections d’eau et peut éclairer aussi bien à l’intérieur qu’à l’extérieur.</p>",
+     "translatableContentDigest": "a1fb9663b500bddfb5f4bfe9dacb456d2cbfb44cf160f4bef0bac820bd40c3cb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086321485",
+   "handle": "hp-dfm-400-eu-2",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Enroulée autour d’un arbre, d’une rambarde ou d’une guirlande, les LED sont si rapprochées que la guirlande ressemble à un ruban lumineux continu. Elle est disponible avec 400 LED sur 6 m ou 1 000 LED sur 15 m, en blanc chaud, blanc froid ou multicolore.</p><p>Tu peux régler l’intensité lumineuse sur quatre niveaux, de 25 à 100 pour cent, et choisir parmi 8 modes d’éclairage. La guirlande se branche sur une prise et offre une protection contre les projections d’eau conforme à l’indice IP44.</p>",
+     "translatableContentDigest": "e6d65e28fe5b90d7f4776db89b87e1378760798a0d8ba3e41aee7603a68e68a3"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086419789",
+   "handle": "hp-dlm-100h",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>À l’entrée de la maison, sur la clôture ou dans l’arbre devant la maison, la guirlande s’illumine en orange et en violet, transformant le chemin menant à la porte en un sentier effrayant pour Halloween. Elle est disponible avec 100 LED sur 10 m ou avec 200 LED sur 20 m, les LED étant montées sur du fil de cuivre.</p>\n<p>Tu peux choisir parmi 8 modes d’éclairage et régler l’intensité lumineuse sur quatre niveaux ; une télécommande est fournie. Avec son indice IP44, la guirlande est protégée contre les projections d’eau. Elle se branche sur une prise et mesure 13 m ou 23 m avec son câble d’alimentation de 3 m. Tu peux raccorder jusqu’à 3 guirlandes de 10 m ou jusqu’à 2 guirlandes de 20 m.</p>",
+     "translatableContentDigest": "f236cc87942202e58848e35383ba33065e3c7bfe1e1106adf4c1ab6c9639f674"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta luminosa di Halloween",
+     "translatableContentDigest": "4e961e54983a1a0f6c753ed27873715b9ace6bc58776dbaab407c66f357bffa1"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086780237",
+   "handle": "hp-isl-264",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le long de la gouttière, du bord du toit de la maison en bois ou du bord avant de la pergola, les guirlandes pendent verticalement et dessinent des stalactites lumineuses le soir. Tu peux choisir la guirlande avec 108 LED sur 3,38 m ou 264 LED sur 8,25 m de longueur éclairée, chacune disponible en blanc chaud, blanc froid ou multicolore.</p>\n<p>Tu peux choisir parmi 8 modes d'éclairage et varier l'intensité sur quatre niveaux ; une télécommande est incluse. Avec son indice IP44, la guirlande est protégée contre les projections d'eau. Elle peut être couplée à d'autres guirlandes, se branche sur une prise de courant et, avec son câble d'alimentation de 3 m, mesure 6,38 m ou 11,25 m au total.</p>",
+     "translatableContentDigest": "9b46fc4c14fab1806f29f8b20b6fe4fa6a40c632b6b3f6028c3fa40918503e87"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086813005",
+   "handle": "hp-isl-360-eu",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le long de la ligne de toit, de la gouttière ou au-dessus de la fenêtre, les guirlandes pendent verticalement et dessinent des stalactites de lumière le soir. Tu peux obtenir la guirlande avec 360 LED sur 9 m, 586 LED sur 15 m ou 1008 LED sur 25 m de longueur éclairée, chacune en blanc chaud, blanc froid ou multicolore.</p>\n<p>Tu peux choisir entre 8 modes d'éclairage. Avec l'indice IP44, la guirlande est protégée contre les projections d'eau et destinée à l'extérieur, elle est alimentée par une prise de courant, et avec le câble d'alimentation de 5 m, elle mesure 14 m, 20 m ou 30 m.</p>",
+     "translatableContentDigest": "76d2347f993c36e45950d4be345409f626079d55f38d22c9aae2f2be2ed2bebf"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058939213",
+   "handle": "hp-isl-486",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le long de la ligne de toit, de la gouttière ou du balcon, les guirlandes pendent verticalement et dessinent des stalactites de lumière le soir. Tu peux choisir la guirlande avec 486 LED sur 12,15 m ou 648 LED sur 16,2 m de longueur éclairée, chacune en blanc chaud, blanc froid ou multicolore.</p>\n<p>Avec la télécommande fournie, tu peux choisir parmi 8 modes d'éclairage, varier l'intensité en quatre niveaux et régler l'un des trois minuteurs : avec 6H, la guirlande s'allume par exemple pendant 6 heures puis reste éteinte pendant 18 heures. Avec son indice IP44, elle est protégée contre les projections d'eau et conçue pour l'extérieur, elle est alimentée par une prise de courant. En blanc chaud, le câble d'alimentation mesure 3 m, la guirlande mesure donc 15,15 m ou 19,2 m. En blanc froid et multicolore, il mesure 5 m, la guirlande mesure donc 17,15 m ou 21,2 m. Deux guirlandes de 12,15 m peuvent être reliées entre elles.</p>",
+     "translatableContentDigest": "e2e8b505326f4f7c49be7bd2fbdcc1f17c6475d0bc5e72c60ced63c821808b9e"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059004749",
+   "handle": "hp-npt-210",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Posé sur une haie ou un buisson, ou fixé au mur, le filet répartit ses points lumineux sur toute la surface, sans que tu aies besoin d'installer une guirlande branche après branche. Il mesure 3 x 2 m et brille en blanc chaud, blanc ou multicolore.</p><p>Tu choisis parmi 8 modes d'éclairage, tu régles l'intensité sur quatre niveaux et tu fais en sorte que le minuteur s'éteigne après 6 ou 8 heures. Pour les plus grandes surfaces, tu branches d'autres filets. Le filet se branche sur une prise électrique.</p>",
+     "translatableContentDigest": "b87788237e0f72ab64f940cbf836b596907a12a04fe4d1c00adf383e5fa6d21a"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812087009613",
+   "handle": "hp-ol-50",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Lors de la fête dans le jardin, la guirlande est suspendue au bord du toit de la cabane de jardin ou en zigzag au-dessus de la cour en gravier, et ses ampoules G40 diffusent une lumière blanc chaud de 2 200 kelvins lors de soirées que personne ne veut terminer. Sur 27 m, 50 ampoules en plastique incassable sont espacées de 55 cm et, avec le câble d’alimentation de 3 m, la guirlande mesure 30 m.</p>\n<p>Grâce à la télécommande fournie, tu peux régler l’intensité lumineuse sur quatre niveaux, de 25 à 100 %, choisir entre les modes fixe, respiration et clignotant, et programmer le minuteur pour 6 ou 8 heures ; la fonction mémoire mémorise le mode et l’intensité. Avec son indice IP45, la guirlande est protégée contre les jets d’eau et convient à une utilisation intérieure et extérieure. Elle fonctionne sous 24 volts via le transformateur fourni, qui doit être installé dans un endroit protégé. Tu peux coupler jusqu’à 4 guirlandes, et 3 ampoules de rechange sont incluses.</p>",
+     "translatableContentDigest": "6fa5b4ff889778606781f916c446759732a10074f9d07fa2515a5a23e2cdb9db"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088418637",
+   "handle": "hp-ol-st38-15",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Au-dessus de la terrasse, en arc sur la véranda couverte ou au-dessus des carrés potagers du jardin urbain, les ampoules ST38 sont suspendues et diffusent une lumière blanc chaud de 2200 kelvins qui invite à la détente plutôt qu’à éblouir. Sur 7,35 m, 15 ampoules sont suspendues à 52,5 cm d’intervalle et, avec le câble d’alimentation de 2,5 m, la guirlande mesure 10 m.</p>\n<p>Grâce à la télécommande fournie, tu peux varier l’intensité lumineuse en quatre niveaux et choisir parmi 3 modes d’éclairage. Avec son indice IP45, la guirlande est protégée contre les jets d’eau, si bien qu’une averse ne met pas fin à la soirée : elle est conçue pour une utilisation intérieure et extérieure. La guirlande se branche sur une prise, tu peux coupler jusqu’à 4 guirlandes et une ampoule de rechange est incluse.</p>",
+     "translatableContentDigest": "179da584af988c699343d48699f6d4751fb6a55465bdc720ec06655e56fd999f"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088516941",
+   "handle": "hp-ola-g40-15-eu",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Au-dessus du jardin, le long de la bordure du toit de la serre ou en zigzag au-dessus de la cour en gravier, les ampoules rondes G40 sont suspendues et diffusent une lumière blanc chaud de 2 700 kelvins, même par temps de bruine. 15 ampoules sont suspendues à 50 cm d’intervalle sur 7 m ; avec le câble d’alimentation de 3 m, la guirlande mesure 10 m.</p>\n<p>Tu les contrôles via l’application ou avec la télécommande fournie, tu règles l’intensité lumineuse sur quatre niveaux de 25 à 100 % et tu choisis parmi 3 modes d’éclairage. Grâce à son indice IP44, la guirlande est protégée contre les projections d’eau et conçue pour une utilisation en extérieur. L’alimentation est assurée par le bloc d’alimentation fourni, tu peux coupler jusqu’à 5 guirlandes et une ampoule de rechange est incluse.</p>",
+     "translatableContentDigest": "c1a758d5764f1d205d60e76c159ea8562f9cbe7ccce2fdf38e623bd501508053"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059561805",
+   "handle": "hp-rgb-500a",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Enroulée autour de la main courante, le long de la poutre en bois de la pergola ou dans le salon, la guirlande crée des points lumineux colorés espacés de 10 cm. Sur 50 m, 500 LED RGB brillent.</p>\n<p>Tu contrôles la guirlande via l'application ou avec la télécommande, et grâce au microphone de ton téléphone, les lumières suivent le rythme de la musique dans l'application. Le bloc d'alimentation est inclus, et avec le câble d'alimentation de 3 m, la guirlande mesure 53 m. Classée IP44, elle est protégée contre les projections d'eau et conçue pour une utilisation en intérieur comme en extérieur.</p>",
+     "translatableContentDigest": "9494988a703f5c7d0835aae1c217f8e0d6ba8d9a2b1affa31db7c94686594445"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091367757",
+   "handle": "hp-sblb-100l-ww-new",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le panneau solaire se recharge dans le massif pendant la journée. À la tombée de la nuit, la guirlande s’allume et brille jusqu’à 12 heures, sans aucune prise. Les 100 boules en cristal s’étendent sur 15 m, et avec le câble d’alimentation de 2 m relié au panneau, la guirlande mesure 17 m. C’est suffisant même pour une grande terrasse.</p><p>Tu peux choisir parmi 8 modes d’éclairage et, grâce au câble d’alimentation, placer le panneau là où il reçoit le plus de soleil. Une pique de fixation pour le sol avec connecteur est incluse.</p>",
+     "translatableContentDigest": "435aed378cf86c89df5b43a079f0769eba005e1a2158b0d71466aaf2e566b29b"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091466061",
+   "handle": "hp-sblb-60l-ww-new",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le panneau solaire se recharge dans le massif pendant la journée, et à la tombée de la nuit, la guirlande s’allume et brille jusqu’à 12 heures, sans aucune prise. Les 60 boules en cristal s’étendent sur 9 m, et avec le câble d’alimentation de 2 m relié au panneau, la guirlande mesure 11 m au total, diffusant une lumière douce sur la terrasse et l’espace de détente.</p><p>Tu peux choisir parmi 8 modes d’éclairage et, grâce au câble d’alimentation, placer le panneau là où il reçoit le plus de soleil. Une pique de fixation pour sol avec connecteur est incluse.</p>",
+     "translatableContentDigest": "cbd791a9f303da7305cb612b22e776997b30a02fd95025434ff19630b1a418fd"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812092776781",
+   "handle": "hp-vit-586l-eu-1",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>Le long du bord du toit, de la gouttière ou de la rambarde du balcon, les guirlandes pendent librement vers le bas comme des stalactites de lumière, sur une longueur de 15 m. Tu peux basculer entre le blanc chaud et les couleurs et choisir l'ambiance appropriée parmi 11 modes d'éclairage.</p><p>Tu règles la luminosité sur quatre niveaux, et tu contrôles le mode et la luminosité avec la télécommande fournie. Avec l'indice IP44, la guirlande est protégée contre les projections d'eau et se branche sur une prise électrique.</p>",
+     "translatableContentDigest": "c961eb65a4ab26bcec7c0fe3e668e9a4df64ddc189e489d9cc3426b8fb74f8ed"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060086093",
+   "handle": "hp-wwf-180",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "fr",
+     "value": "<p>À côté du canapé, devant le rideau ou à l’entrée de la maison, se dresse le bouleau, ses branches sont ornées de petites LED et sa cime scintille le soir sans éblouir. Tu peux choisir l’arbre lumineux en version 1,8 m de haut avec 144 LED ou 2,1 m de haut avec 176 LED, la lumière est blanc chaud.</p>\n<p>Le bouleau est conçu pour l’intérieur comme pour l’extérieur et bénéficie d’une protection contre les projections d’eau conforme à l’indice IP44. Le bouleau se branche sur une prise murale et son câble d’alimentation mesure 3 m de long.</p>",
+     "translatableContentDigest": "c8a2848ab73a2eacf8dffe755ad572fb8db1463813f324f589c4ffb1111713b2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061232973",
+   "handle": "hp-csl-200-c",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "es",
+     "value": "<p>Colgado frente a la ventana, la puerta de la terraza o en la pared del pasillo, este cortina de luces transforma una superficie desnuda en un llamativo elemento decorativo por la noche. La cortina mide 3 m de ancho y 2 m de alto, y sus 200 LED emiten una luz blanca fría.</p>\n<p>Puedes atenuarla en cuatro niveles y elegir entre 8 modos de iluminación. Incluye un mando a distancia y un temporizador que apaga la cortina después de 6 horas. Con protección IP44 contra salpicaduras de agua, cuenta con un cable de alimentación de 3 m y se conecta a la corriente mediante USB.</p>",
+     "translatableContentDigest": "4102c77aa3294433fa450c4b307a1ddb3497ac1bdafac2aaddd64614c9b09496"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059070285",
+   "handle": "hp-olg-100",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci HeiPard 10 m con 100 LED, bianco caldo, per interni ed esterni, cavo verde",
+     "translatableContentDigest": "1bf47e7d63dfd4ca6cd5d4ea8a3bc90e7578d1ef923d4176bc2c9846ecb2ec0f"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929062183245",
+   "handle": "hp-ol-s11-50",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  }
+ ]
+}

@@ -1,13 +1,14 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 19:31 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 19:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 A: Alle geplanten Familien sind durch. Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3,
 Translate & Adapt hat nichts überschrieben). Alle Familien sind geschrieben, gegengelesen und auf der Storefront
 geprüft, zuletzt Rest11 (DPM, DPT, OLS-S11, OLS-ST38, UCP, UCT, VAM, VLM, FSF, FXF, RMP und die Alt-Felder von RPM).
 Bewusst offen sind die Sets der Entwürfe SOLM, STT und DGM-048. Ob sonst kein Feld fehlt, zeigt die Schlussmessung
-4 D. Die Stichprobe 4 C für den 11.12. ist mit allen 53 Familien neu gezogen. Als Nächstes kommen 4 B (Sprachdateien nach Daniels Liste) und am Ende 4 D.
-Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde). Offen für Daniel: FR „rouleau“ oder
-„bobine“ für die Kabelrolle.
+4 D. Abschnitt 4 B ist erledigt (19:35 bis 19:46 Uhr, Sprachdateien Commit `d31d1dc`, 32 Übersetzungswerte im Admin).
+Die Stichprobe 4 C für den 11.12. ist mit allen 53 Familien neu gezogen. Als Nächstes kommt 4 D.
+Offen für Leon: die Theme-Texte der Feature-Blöcke, drei DE-Befunde und IT „Lucchetta“ und „catena di luci“ an
+weiteren Titeln und Typen (4 B). Offen für Daniel: FR „rouleau“ oder „bobine“ für die Kabelrolle.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -649,6 +650,71 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
 - **Asset-Instanz:** Rest11 um 19:20 Uhr gemeldet, mit den beiden Korrekturen. Ihre Wache w12 läuft. Sie schreibt ihre
   eigenen Werte (feature_*_alt, Lieferumfang, Metafelder) erst danach, damit die Wache sauber getrennt bleibt.
 
+### 4 B, Daniels Handarbeit (11.12.)
+
+**Stand vorher**, gelesen 19:33 bis 19:44 Uhr. Einen Teil hatte Daniel schon selbst übersetzt.
+
+| Punkt im Auftrag | Stand vorher | Getan |
+|---|---|---|
+| 1. 46 Platzhalterzeilen (Kopf, Fuß, Hilfe) und Seitentitel Hilfe | `heipard.hilfe.*`, `mega_menu.*` und `footer.copyright` hatte Daniel übersetzt. Seite `contact`: Titel, SEO-Titel und SEO-Beschreibung in ES, FR und IT vorhanden, nichts veraltet. | nichts |
+| 2. Rang 2 und 3 | Schon richtig: Fuß-Überschrift „Kontakt“, Story, Hero, Saison (3.2), Lieferzeiten (ohne Strich), `zeitband.*`, `fragen.liste_*`, `farbwechsel.multi`. Menü Eisregen FR heißt „Pluie de glace“ (seit 09.12.). Offen war nur der Kicker „Passt dazu“: ES „Combina con“, FR „Cela va avec“, IT „Si abbina a“, der Satz bricht ab. | Kicker ES „Combina bien“, FR „À associer“, IT „Da abbinare“ |
+| 3. FR „vous“, 5 Theme-Texte | `kettenplan.title_line` und `pflege.title` waren schon „vous“. | `shipping_note`, `returns_body`, `kettenplan.title_couple` |
+| 3. FR „vous“, 19 Beschreibungen (Liste im Glossar) | 17 davon sind aktive Produkte, hp-ol-15 und hp-vit-864l-eu-1 sind Entwürfe. | die 17 aktiven, nur tu → vous |
+| 4. IT „catena luminosa“ | Kettenplan schon richtig. Die Serienleiste sagte „Stessa catena di luci …“ und „30 fino a 100 m“. | `serienleiter.title`, `range`, `range_total`; Titel hp-olg-100 |
+| 4. IT „Lucchetta“ | Kein italienisches Wort. Es ist die maschinelle Übersetzung von „Lichterkette“ in den DE-Typen „Halloween-Lichterkette“ und „Außenlichterkette“. | Produkttyp hp-dlm-100h „Catena luminosa per Halloween“, hp-ol-s11-50 „Catena luminosa da esterno“, beide wie der IT-Titel |
+| 5. ES hp-csl-200-c | „Colgado … este cortina“ | „Colgada … esta cortina“ (Partizip mit angeglichen) |
+| Untertitel `heipard.subtitle` (mit der Asset-Instanz abgesprochen, mein Bereich) | 19 aktive Produkte haben einen. ES, FR und IT sind vorhanden und aktuell. Gegen das Glossar: 5 × ES „LEDs“, 1 × FR „LEDs“, 2 × FR „jusqu'à“. | diese 8 Werte |
+
+**Bei den Beschreibungen** habe ich nur die Anrede geändert, also Verbform, Pronomen und Possessiv („ton téléphone“ →
+„votre téléphone“). Mit „vous réglez“ verschwindet in hp-npt-210 auch der Tippfehler „tu régles“. Gerade Apostrophe
+stehen in 6 der 17 Texte (ISL, NPT, RGB-500A, VIT-586L). Ich habe sie gelassen, weil sie nicht zu den genannten
+Fehlern gehören.
+
+**Geschrieben** (Shop vor jedem Lauf geprüft, jedes Mal „HeiPard“; 0 userErrors):
+
+| Zeit | Was | Werte |
+|---|---|---|
+| 19:35:26 | Commit `d31d1dc`, gepusht 19:35:28, live 19:35:37: `locales/fr.json` (3 Schlüssel) und `locales/it.json` (3 Schlüssel) | 6 |
+| 19:39:10 | Teil 1: FR `body_html` von 9 Produkten, IT `product_type` hp-dlm-100h | 10 |
+| 19:39:57 bis 19:39:58 | Teil 2: FR `body_html` von 8 Produkten, ES `body_html` hp-csl-200-c, IT `title` hp-olg-100, IT `product_type` hp-ol-s11-50 | 11 |
+| 19:45:57 | Kicker „Passt dazu“ ES, FR, IT (Produktvorlage) und 8 Untertitel | 11 |
+
+**Prüfungen:**
+- **Vor dem Commit:** Theme Check unverändert (tc15 = tc2), `git pull` ohne Änderung.
+- **Live-Dateien:** gleich dem Git-Stand (fr `7cfad11a…`, it `189017fb…`, Shopify speichert mit LF).
+- **Mutationen:** Gesendet gleich Liste (Teil 1 10 von 10, Teil 2 11 von 11, nichts fehlt, nichts anders, nichts
+  zusätzlich). Digest jeweils SHA-256 des DE-Werts, vorher an vier bekannten Digests nachgeprüft.
+- **Zurückgelesen:** um 19:40 Uhr im Admin alle 21 Werte mit neuem Zeitstempel und keiner veraltet, die übrigen
+  Schlüssel derselben Produkte unverändert. Im Storefront-JSON 21 von 21 wie geschrieben. Kicker und Untertitel um
+  19:46 Uhr: 11 von 11.
+- **FR gesamt:** In den 110 aktiven Produkten steht in Titel, Typ und Beschreibung keine Du-Form mehr.
+- **Storefront** 19:40:56 bis 19:41:46 Uhr, 1440 und 390 px:
+  - FR hp-dlm-100h, hp-ol-50 und hp-npt-210: neue Sätze in der Sie-Form, keine Du-Form;
+  - IT hp-olg-100: Titel „Catena luminosa HeiPard …“, Serienleiste „Stessa catena luminosa in una lunghezza diversa“
+    mit „da 30 a 100 m“, ebenso an hp-olt-100;
+  - ES hp-csl-200-c: neuer Satz;
+  - Kicker um 19:46 Uhr in ES, FR und IT sichtbar, Untertitel NPT „aprox. 200 LED“ und „environ 200 LED“.
+- **Nicht sichtbar, über die Prüfsumme der Datei belegt:**
+  - Versandhinweis und Widerruf: Das Akkordeon ist im Showroom-Modus aus.
+  - Kettenplan-Titel `title_couple`: Die Variante „koppel“ zeigt keines der geprüften Produkte.
+- **Kein Fehler:** IT „È disponibile da 10 m con 100 LED fino a 100 m“ an OLT ist ein Feature-Text und richtiges
+  Italienisch.
+
+**Listen und Rückweg:**
+- `docs/data/teilw-4b-produkttexte.csv` (21 Zeilen, vorher und nachher) mit `…-rueckweg.json`.
+- `docs/data/teilw-4b-kicker-untertitel.csv` (11 Zeilen) mit `…-rueckweg.json`.
+- Sprachdateien: `git revert d31d1dc`.
+
+**Asset-Instanz:** Um 19:47 Uhr gemeldet, was ich geschrieben habe. Ihre Wache w12 war ohne Befund. Danach hat sie
+feature_*_alt (162 Werte), Lieferumfang (268) und Material/Einsatzbereich (35) geschrieben und gegengelesen. Im
+Lieferumfang steht jetzt auch IT „catena luminosa“.
+
+**Offen für Leon** (Titel und Typen fasse ich laut Auftrag nur an den genannten Stellen an):
+- IT-Produkttyp „Lucchetta“ steht noch an 12 Produkten: hp-cl-1-eu, hp-ol-50, hp-ol-s11-25, hp-ol-s11-30,
+  hp-ol-st38-25, hp-ol-st38-50, hp-ola-g40-27-eu, hp-ola-g40-42-eu, hp-ola-s14-15-eu, -30-eu, -50-eu, hp-olh-g40-25.
+- IT „catena di luci“ statt „catena luminosa“ steht noch in 21 Titeln, 38 Produkttypen und 14 Beschreibungen. Die
+  Listen kann ich jederzeit ausgeben.
+
 ### 4 C, Stichprobe 11.12.
 
 - `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages, zufällig gezogen,
@@ -666,7 +732,15 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
 - **Apostrophe auf der Startseite:** FR hat in sechs bestehenden Werten den geraden Apostroph („S'allume“,
   „d'Allemagne“, „l'intérieur“, „qu'une“), IT im Saison-Text den typografischen („l’albero“). Das Glossar verlangt es
   umgekehrt. Nicht angefasst, weil sonst nichts an den Werten falsch ist.
-- **FR Fuß:** „Entreprises: info@…“ ohne Leerzeichen vor dem Doppelpunkt. Gehört zu den Sprachdateien (Abschnitt 4 B).
+- **FR Fuß:** „Entreprises: info@…“ ohne Leerzeichen vor dem Doppelpunkt. Nachgesehen in 4 B: Der Sprachschlüssel
+  heißt nur „Entreprises“, den Doppelpunkt setzt die Fuß-Vorlage für alle Sprachen. Nicht auf Daniels Liste, nicht
+  geändert.
+- **Aus 4 B, nicht geändert:**
+  - ES hp-rct-400 beginnt mit „Colgado frente a la ventana …“. Gemeint ist der Vorhang (la cortina), also wäre es
+    „Colgada“. Der Satz hat aber kein ausdrückliches Subjekt und steht nicht auf der Liste.
+  - IT hp-csl-200-c: Die Beschreibung sagt „il tendaggio luminoso“, der Titel „Tenda luminosa“.
+  - FR: Die Entwürfe hp-ol-15 und hp-vit-864l-eu-1 duzen noch in der Beschreibung. Sie sind nicht aktiv, deshalb nicht
+    angefasst.
 - **IT-Produkttypen und Titel weichen vom Glossar ab.** Das hat die Asset-Instanz gemeldet. Titel und Produkttypen
   sind Übersetzungen der Produkte (Translate & Adapt) und gehören nicht zu 4 A. Ich habe sie nicht geändert, bitte Leon
   oder Daniel entscheiden:

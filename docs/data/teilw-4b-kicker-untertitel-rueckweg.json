@@ -1,0 +1,119 @@
+{
+ "zweck": "Teil W 4 B: Kicker „Passt dazu“ und Untertitel. Rückweg: alte Werte per translationsRegister",
+ "aufrufe": [
+  {
+   "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=192437387597",
+   "handle": "Vorlage Produkt",
+   "translations": [
+    {
+     "key": "section.product.json.related.kicker:2ckoq46viq1br",
+     "locale": "es",
+     "value": "Combina con",
+     "translatableContentDigest": "50c922da4e076a67d331a2d48f62cf223ce7074091930f2e4e9377094b08c78d"
+    },
+    {
+     "key": "section.product.json.related.kicker:2ckoq46viq1br",
+     "locale": "fr",
+     "value": "Cela va avec",
+     "translatableContentDigest": "50c922da4e076a67d331a2d48f62cf223ce7074091930f2e4e9377094b08c78d"
+    },
+    {
+     "key": "section.product.json.related.kicker:2ckoq46viq1br",
+     "locale": "it",
+     "value": "Si abbina a",
+     "translatableContentDigest": "50c922da4e076a67d331a2d48f62cf223ce7074091930f2e4e9377094b08c78d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383221727565",
+   "handle": "hp-blt-100-eu-1",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "es",
+     "value": "100 o 150 LEDs · Batería · IP44",
+     "translatableContentDigest": "f5735da2dcf88bfc8739a64346fa9a8bebe106fa6d925bbd90681a5102282bc5"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383225299277",
+   "handle": "hp-dfm-400-eu-2",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "es",
+     "value": "400 o 1000 LEDs · regulable · IP44",
+     "translatableContentDigest": "7f19d225dc8e4666300f440b3f8dda0a5127eeb5e906f8bb3c5b9b3284bcdd72"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383227429197",
+   "handle": "hp-dfm-600",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "es",
+     "value": "600 o 1200 LEDs · regulable · IP44",
+     "translatableContentDigest": "5e5645332434a9f17dca824289a659d9849b5b35233366e7516ccd36629181c2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383228772685",
+   "handle": "hp-dfm-750-eu",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "es",
+     "value": "750 o 1500 LEDs · regulable · IP44",
+     "translatableContentDigest": "70d49f5afcde711dc181a1c82b538dc66137d8cb7bfd2ab961c73accadf25d39"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64382941299021",
+   "handle": "hp-npt-210",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "es",
+     "value": "3 x 2 m · aprox. 200 LEDs · conectable en serie",
+     "translatableContentDigest": "a472dd73fcedad52a8de9c5e1e2c90c96cd2fc4ef547a5aebe0e86e6648f8bf1"
+    },
+    {
+     "key": "value",
+     "locale": "fr",
+     "value": "3 x 2 m · environ 200 LEDs · connectable",
+     "translatableContentDigest": "a472dd73fcedad52a8de9c5e1e2c90c96cd2fc4ef547a5aebe0e86e6648f8bf1"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383231918413",
+   "handle": "hp-sblb-100l-ww-new",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "fr",
+     "value": "100 boules · Solaire · jusqu'à 12 h",
+     "translatableContentDigest": "42a43dce7c549e881d99d916c67fd74e0bef90964dc7b5759215b52b4eb361d2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metafield/64383230673229",
+   "handle": "hp-sblb-60l-ww-new",
+   "translations": [
+    {
+     "key": "value",
+     "locale": "fr",
+     "value": "60 boules · Solaire · jusqu'à 12 h",
+     "translatableContentDigest": "a494cad2602a6255edd1b6aabe70e4f70cd719ca65d23b5f08ff23e4712e3e19"
+    }
+   ]
+  }
+ ]
+}
