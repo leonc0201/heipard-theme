@@ -1,0 +1,180 @@
+{
+ "familie": "RGB",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 16:35 Uhr",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481781154125",
+   "handle": "rgb",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776042317",
+   "handle": "rgb-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776075085",
+   "handle": "rgb-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776107853",
+   "handle": "rgb-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500367491405",
+   "handle": "rgb-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500367524173",
+   "handle": "rgb-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481766834509",
+   "handle": "rgb-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481766867277",
+   "handle": "rgb-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481766900045",
+   "handle": "rgb-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481766932813",
+   "handle": "rgb-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509399373",
+   "handle": "kat-smart",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "La configuración del control por app se explica en las instrucciones que acompañan al producto. Coloca el controlador en un lugar accesible y que no quede detrás de metal o de paredes gruesas: así mejora la conexión.\nAl colgarla se aplican las mismas reglas que para cualquier guirnalda: no doblar el cable, tener en cuenta el cable de alimentación hasta la fuente y encenderla una vez antes de fijarla. Límpiala con un paño seco, desenchufándola antes. Guárdala enrollada sin apretar y en un lugar seco, junto con el controlador.\nSi el producto puede usarse al aire libre lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "8005384b3c4cfd639a177c3915f1958423a23df306d69283b16e95ad48ac82bd"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "La configuration du pilotage par application est expliquée dans la notice fournie avec le produit. Place le contrôleur à un endroit accessible, pas derrière du métal ou des murs épais : la connexion n'en sera que meilleure.\nPour l'accrocher, les règles sont les mêmes que pour toute guirlande lumineuse : ne pas plier le câble, prévoir le câble d'alimentation jusqu'au bloc d'alimentation, l'allumer une fois avant de la fixer. Nettoyage avec un chiffon sec, après avoir débranché. Range-la enroulée sans serrer et au sec, avec le contrôleur.\nPour savoir si le produit peut être utilisé dehors, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "8005384b3c4cfd639a177c3915f1958423a23df306d69283b16e95ad48ac82bd"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "La configurazione del controllo tramite app è spiegata nelle istruzioni incluse con il prodotto. Posiziona il controller in un punto raggiungibile e non dietro metallo o pareti spesse: così la connessione migliora.\nPer appenderla valgono le stesse regole di qualsiasi catena luminosa: non piegare il cavo, tenere conto del cavo di alimentazione fino all'alimentatore, accenderla una volta prima di fissarla. Pulizia con un panno asciutto, dopo averla scollegata. Conservala avvolta senza stringere e all'asciutto, insieme al controller.\nSe il prodotto può essere usato all'aperto lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "8005384b3c4cfd639a177c3915f1958423a23df306d69283b16e95ad48ac82bd"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

@@ -356,3 +356,30 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   der Wortlaut vom 27.10. bleibt. Die alten Werte stehen im Rückweg `uebersetzung-wbf-rueckweg.json`.
 - **Pflege `kat-curtain` (11.12. 15:49 Uhr) und `kat-led` (Daniel, 11:22 Uhr):** aktuell, nicht angefasst.
 - **Platzhalter:** `wbf-frage-1` behält `{lieferumfang}` unverändert („El paquete incluye {lieferumfang}.“).
+
+### Rest5: ISL, OLA-G40, OLS-G40, RGB (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Eisregen-Lichterkette | guirnalda de luces (LED) efecto lluvia de hielo | guirlande lumineuse (LED) effet pluie de glace | catena luminosa (LED) a pioggia di ghiaccio |
+| Vorderkante des Pergola-Dachs | borde frontal del techo de la pérgola | bord avant du toit de la pergola | bordo anteriore del tetto della pergola |
+| Holzhaus | casa de madera | maison en bois | casa di legno |
+| Gartenschuppen | cobertizo de jardín | remise de jardin | capanno da giardino |
+| Feuerstelle | zona de fogata | foyer extérieur | braciere |
+| Holzbänke | bancos de madera | bancs en bois | panche di legno |
+| Beete | parterres | massifs | aiuole |
+| Vorgarten | jardín delantero | devant la maison | giardino davanti a casa |
+| kleiner Baum | arbolito | petit arbre | alberello |
+| Pergola-Balken | viga de la pérgola | poutre de la pergola | trave della pergola |
+| Smart-Lichterkette, smarte | guirnalda de luces inteligente | guirlande lumineuse intelligente | catena luminosa smart |
+| Solarpanel | panel solar | panneau solaire | pannello solare |
+| nieseln | lloviznar | bruine (sous la bruine) | piovigginare |
+
+- **Begriffe aus den Alt-Texten der Asset-Instanz:** Eisregen-Lichterkette, Holzhaus, Gartenschuppen, Feuerstelle,
+  Holzbänke, Vorgarten, kleiner Baum, Pergola-Balken und Handlauf folgen `alt_uebersetzung_rest5.csv`. Dachkante,
+  Regenrinne und Eiszapfen stehen schon weiter oben.
+- **Pflege `kat-smart` (27.10.):** FR stand in der Du-Form mit geraden Apostrophen und wird in der Sie-Form mit ’ neu
+  gesetzt. ES nannte das Netzteil nur „la fuente“, jetzt „la fuente de alimentación“ (Netzteil-Regel), sonst wörtlich.
+  IT bleibt wörtlich. Die alten Werte stehen im Rückweg `uebersetzung-rgb-rueckweg.json`.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-icicle` (11.12. 15:35 Uhr), `kat-led` (Daniel, 11:22 Uhr),
+  `kat-solar` (ES und IT 27.10., FR 11.12.) und die Blöcke `ola-g40-r2` und `ola-g40-r3` (Hero7a, 15:30 Uhr).

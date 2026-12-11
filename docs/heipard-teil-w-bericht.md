@@ -1,10 +1,11 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 16:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 17:05 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
 überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
-BSL) und Rest4 (CSL, OL-S11, OL-ST38, WBF) sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes
-ISL, OLA-G40, OLS-G40 und RGB. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
+BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF) und Rest5 (ISL, OLA-G40, OLS-G40, RGB) sind geschrieben, gegengelesen und auf
+der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als Nächstes CL, SCWL, U20 und WWF. Offen für Leon:
+die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -354,10 +355,53 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
 - **Storefront 16:32 bis 16:37 Uhr:** 72 von 72 Seiten bestanden: hp-csl-300-w, -200-c, -300-c, hp-ol-s11-15, -50,
   hp-ol-st38-15, -50, hp-wbf-180 und -210, je DE, ES, FR und IT bei 1440 und 390. Je Seite 19 bis 26 Texte und 3 bis
   5 Alt-Texte. Am Bild OL-ST38 IT mobil nachgesehen: Umbrüche sauber, Kacheln und Technik-Tabelle lesbar.
-- **Asset-Instanz:** Zeiten, Alt-Quelle und `kat-motif` gemeldet um 16:32 Uhr. Sie prüft Rest4 und ihre eigenen
-  Rest6-Alts (16:34 Uhr geschrieben) in der Lesung w6. Ergebnis folgt.
+- **Asset-Instanz:** Zeiten, Alt-Quelle und `kat-motif` gemeldet um 16:32 Uhr. Ihre Lesung w6 (16:35:43 bis
+  16:40:09 Uhr, deckt Rest4 und ihre eigenen Rest6-Alts von 16:34 Uhr ab) ist ohne Befund: alle 888 geänderten Werte
+  seit w5 zugeordnet, nichts veraltet, keine DE- oder EN-Änderung, 78 von 78 Alt-Texten wörtlich aus ihrer Liste,
+  Steuerwerte gleich DE.
 - **Tag `todo-text`:** steht noch an hp-ol-st38-50, hp-wbf-180 und hp-wbf-210 (und an elf weiteren Produkten). Nicht
   angefasst, Tags sind nicht Teil des Auftrags.
+
+### 4 A, Rest5: ISL, OLA-G40, OLS-G40 und RGB (12 Produkte)
+
+- **Umfang:** 38 Metaobjekte, 315 Werte. Alle 12 Produkte sind aktiv:
+  - ISL (hp-isl-264, -360-eu, -486): Set `isl`, 5 Blöcke, 3 Fragen; 9 Metaobjekte, 78 Werte.
+  - OLA-G40 (hp-ola-g40-15-eu, -27-eu, -42-eu): Set `ola-g40`, 3 Blöcke (b1, b2, r1), 4 Fragen; 8 Metaobjekte,
+    66 Werte. Die Blöcke r2 und r3 waren schon in Hero7a übersetzt (15:30 Uhr) und sind nur geprüft.
+  - OLS-G40 (hp-ols-g40-16, -25, -35): Set `ols-g40`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+  - RGB (hp-rgb-200a, -300a, -500a): Set `rgb`, 5 Blöcke, 4 Fragen, Pflege `kat-smart`; 11 Metaobjekte, 87 Werte.
+- **Alt-Felder:** 54 Werte wörtlich aus `alt_uebersetzung_rest5.csv` der Asset-Instanz, keine eigenen.
+- **Glossar:** Abschnitt Rest5 ergänzt (Eisregen-Lichterkette, Gartenschuppen, Feuerstelle, Holzbänke, Vorgarten,
+  Pergola-Balken, Solarpanel u. a.). 29 der 87 DE-Texte waren schon aus früheren Familien übersetzt (vor allem
+  Fragen und Kicker) und haben denselben Wortlaut.
+- **Pflege `kat-smart`:** stand seit 27.10., FR in der Du-Form mit geraden Apostrophen. FR neu in der Sie-Form, ES nur
+  „hasta la fuente“ zu „hasta la fuente de alimentación“ (Netzteil-Regel), IT gleich. Alte Werte im Rückweg.
+  Nur geprüft und unverändert: `kat-icicle` (15:35 Uhr), `kat-led` (Daniel, 11:22 Uhr), `kat-solar` (ES und IT
+  27.10., FR 15:33 Uhr).
+- **Vorher:** ES, FR und IT an 37 der 38 Metaobjekte leer, nur `kat-smart` hatte Werte. Gelesen um 16:35 Uhr und
+  direkt vor dem Schreiben um 16:45 Uhr erneut (DE-Digests unverändert). Rückwege: `uebersetzung-isl-rueckweg.json`,
+  `-olag40-`, `-olsg40-` und `-rgb-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien.
+- **Geschrieben** je Familie in einem Teil, keine `userErrors`:
+  - ISL 16:46:39 bis 16:46:42 Uhr (9 Metaobjekte, 78 Werte);
+  - OLA-G40 16:47:43 bis 16:47:46 Uhr (8, 66);
+  - OLS-G40 16:49:00 bis 16:49:03 Uhr (10, 84);
+  - RGB 16:50:27 bis 16:50:31 Uhr (11, 87).
+- **Gegenlesung 16:50 Uhr:** 43 Ressourcen einschließlich der fünf nur geprüften. 315 von 315 gleich Soll, keine
+  veraltet. Die nur geprüften Ressourcen haben ihre alten Zeitstempel. `kat-smart` IT behält den Zeitstempel vom
+  27.10., weil der Wert gleich geblieben ist.
+- **Storefront 16:51 bis 16:55 Uhr:** 64 von 64 Seiten bestanden: hp-isl-264, -486, hp-ola-g40-15-eu, -42-eu,
+  hp-ols-g40-16, -35, hp-rgb-200a und -500a, je DE, ES, FR und IT bei 1440 und 390. Je Seite 24 bis 26 Texte und
+  5 Alt-Texte. Am Bild OLS-G40 FR mobil nachgesehen: Umbrüche sauber, Szenen, Kacheln und Pflege-Text lesbar.
+- **Asset-Instanz:** Zeiten, Alt-Quelle und `kat-smart` gemeldet um 16:53 Uhr. Ihre Lesung w7m (16:52:23 bis
+  16:52:41 Uhr, nur Metaobjekte) ist ohne Befund: 314 geänderte Werte auf 38 Metaobjekten, mit dem gleich
+  gebliebenen IT-Wert von `kat-smart` genau die 315; 54 von 54 Alt-Texten wörtlich aus ihrer Liste, keine DE- oder
+  EN-Änderung, nichts veraltet.
+
+### 4 C, Stichprobe 11.12.
+
+- `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages (22 Familien),
+  zufällig gezogen, DE daneben. Daniels Anmerkungen dazu kommen ins Glossar.
 
 ## Befunde, nicht geändert
 
