@@ -1,0 +1,119 @@
+{
+ "familie": "VLM",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 18:42 Uhr",
+ "vorher": "an allen Feldern ES, FR und IT ohne Übersetzung",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481782432077",
+   "handle": "vlm",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779155277",
+   "handle": "vlm-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779188045",
+   "handle": "vlm-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779220813",
+   "handle": "vlm-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481770668365",
+   "handle": "vlm-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481770701133",
+   "handle": "vlm-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481770733901",
+   "handle": "vlm-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481770766669",
+   "handle": "vlm-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  }
+ ]
+}

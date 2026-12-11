@@ -1,0 +1,147 @@
+{
+ "familie": "DPM",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 18:42 Uhr",
+ "vorher": "an allen Feldern ES, FR und IT ohne Übersetzung",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481781383501",
+   "handle": "dpm",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481777090893",
+   "handle": "dpm-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481777123661",
+   "handle": "dpm-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481777156429",
+   "handle": "dpm-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365525325",
+   "handle": "dpm-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365558093",
+   "handle": "dpm-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481768079693",
+   "handle": "dpm-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481768112461",
+   "handle": "dpm-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481768145229",
+   "handle": "dpm-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481768177997",
+   "handle": "dpm-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  }
+ ]
+}

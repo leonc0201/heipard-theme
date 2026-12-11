@@ -1,0 +1,69 @@
+{
+ "familie": "RPM",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 18:42 Uhr",
+ "vorher": "an allen Feldern ES, FR und IT ohne Übersetzung",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481778008397",
+   "handle": "rpm-b1",
+   "translationKeys": [
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481778073933",
+   "handle": "rpm-b2",
+   "translationKeys": [
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481778106701",
+   "handle": "rpm-r1",
+   "translationKeys": [
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368310605",
+   "handle": "rpm-r2",
+   "translationKeys": [
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368343373",
+   "handle": "rpm-r3",
+   "translationKeys": [
+    "alt"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  }
+ ]
+}

@@ -534,3 +534,45 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
 - **TPM:** Die Alts der Blöcke `tpm-b1` und `tpm-b2` sind eigene Übersetzungen nach diesem Glossar, sie stehen nicht in
   der Asset-Liste. Der Alt von `tpm-b1` hat denselben DE-Text wie `ctl-b1` und lautet deshalb wörtlich wie dort.
   Nur geprüft, nicht geschrieben: die CTL-Blöcke `ctl-r2` und `ctl-r3` (14:40 Uhr) und `kat-led`.
+
+### Rest11: DPM, DPT, OLS-S11, OLS-ST38, UCP, UCT, VAM, VLM, FSF, FXF, RMP, RPM-Alts (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Kabelspule (DPM) | carrete de cable, kurz „carrete“ | bobine de câble, kurz „bobine“ | bobina |
+| Kabelrolle (DPT, RPM) | carrete | rouleau de câble, kurz „rouleau“ (wie Daniel) | bobina |
+| Lichterturm | torre de luces | colonne lumineuse | torre luminosa |
+| Motivleuchte | figura luminosa | figurine lumineuse | figura luminosa |
+| Schneemann | muñeco de nieve | bonhomme de neige | pupazzo di neve |
+| Zylinder (Hut) | chistera | haut-de-forme | cilindro |
+| Schal | bufanda | écharpe | sciarpa |
+| Rentier und Schlitten | reno y trineo | renne et traîneau | renna e slitta |
+| Schlitten im Garten (am Gartenhaus) | trineo | luge | slittino |
+| Geweih | cornamenta | bois | corna |
+| Lichtschlauch | tubo de luz | tube lumineux | tubo luminoso |
+
+- **Kabelspule und Kabelrolle in FR:** DPM sagt „Kabelspule“ und bekommt „bobine“, DPT und RPM sagen „Kabelrolle“ und
+  bekommen Daniels „rouleau“. Die Alt-Texte der Asset-Instanz sagen bei beiden „bobine“, zum Beispiel heißt der Kicker
+  an `dpt-b2` „Sur le rouleau“, der Alt im selben Block aber „bobine transparente“. Das steht als Befund im Bericht.
+  Eine Angleichung entscheidet Daniel.
+- **Gleicher DE-Text wie in Daniels RPM (11:22 Uhr):** Diese Texte übernehmen seinen Wortlaut, auch wenn der Pool
+  anders lautet. „Auf der Rolle“ (`dpt-b2`) wird „En el carrete“, „Sur le rouleau“, „Sulla bobina“. „Am Gartenzaun“
+  (`dpm-r2`) wird „En la valla del jardín“, „Sur la clôture du jardin“, „Sulla recinzione del giardino“.
+- **Daniels RPM weicht an drei Stellen vom Pool ab.** Sein Wortlaut bleibt dort stehen. Der Pool bleibt, bis Daniel
+  eine Fassung festlegt:
+  - „Für draußen“: IT „Per esterni“ (Pool „Per l'esterno“).
+  - „Wie lang ist die Lichterkette, und wie viele LEDs hat sie?“: FR „… et combien de LED compte-t-elle ?“ (Pool „…, et
+    combien de LED a-t-elle ?“).
+  - „Kann ich die Lichterkette auch draußen nutzen?“: ES „… también en el exterior?“, IT „… anche all'esterno?“ (Pool
+    „en exterior“, „all'aperto“).
+- **Genus vor Gleichlaut.** Derselbe DE-Text bekommt dieselbe Übersetzung, außer das Bezugswort hat in ES oder IT ein
+  anderes Genus. „Er ist für drinnen und draußen gedacht …“ steht an `ctl-w1-frage-2`, `rtm-frage-3` und `wwf-frage-3`
+  für einen Baum (árbol, albero, männlich). An `uct-frage-3` meint er den Lichtervorhang (cortina, tenda, weiblich):
+  ES „Está pensada … está protegida …“, IT „È pensata … è protetta …“. FR bleibt gleich (rideau, männlich). Vor jedem
+  Lauf prüft `genus_pruef.py` alle ES/IT-Felder mit Partizip gegen das Bezugswort der Familie.
+- **IP44-Satz ohne eigenes Subjekt** auch dort, wo der erste Satz ein anderes Subjekt hat: An `dpm-b1` steht jetzt
+  „En invierno, en la fachada de la casa, la guirnalda recibe nieve y humedad. Con protección IP44, está protegida …“
+  (FR und IT ebenso). Vorher war die Fassade Subjekt des ersten Satzes und die Kette musste im IP44-Satz neu genannt
+  werden.
+- **Nur geprüft, nicht geschrieben:** Block `ol-s11-b1` (Rest4, 16:28 Uhr, an OLS-S11 mitbenutzt), Daniels RPM-Texte
+  (11:22 Uhr), Pflege `kat-led`, `kat-curtain`, `kat-solar` und `kat-motif`.

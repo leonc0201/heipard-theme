@@ -1,14 +1,13 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 18:37 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
-Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
-BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB), Rest6 (CL, SCWL, U20, WWF), Rest7
-(BAUM-PEC, BAUM-PVC, BSM, BSX, DGM), Rest8 (DLM, DNM, OLS-A60, OLS-S17), Rest9 (RCT, RFM, RIT, RNM) und Rest10 (RSP,
-RTM, TPM) sind geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als
-Nächstes die übrigen Familien (UCP, UCT, VAM, VLM, DPM, DPT, OLS-S11, OLS-ST38, RMP, RPM, FSF, FXF), sobald die
-Alt-Liste rest9 der Asset-Instanz da ist. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde
-(Befunde).
+**Stand:** Freitag, 11.12.2026, 19:31 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+Abschnitt 4 A: Alle geplanten Familien sind durch. Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3,
+Translate & Adapt hat nichts überschrieben). Alle Familien sind geschrieben, gegengelesen und auf der Storefront
+geprüft, zuletzt Rest11 (DPM, DPT, OLS-S11, OLS-ST38, UCP, UCT, VAM, VLM, FSF, FXF, RMP und die Alt-Felder von RPM).
+Bewusst offen sind die Sets der Entwürfe SOLM, STT und DGM-048. Ob sonst kein Feld fehlt, zeigt die Schlussmessung
+4 D. Die Stichprobe 4 C für den 11.12. ist mit allen 53 Familien neu gezogen. Als Nächstes kommen 4 B (Sprachdateien nach Daniels Liste) und am Ende 4 D.
+Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde). Offen für Daniel: FR „rouleau“ oder
+„bobine“ für die Kabelrolle.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -567,10 +566,95 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     überall gleich übersetzt ist, habe ich um 18:33:55 Uhr ES und FR an `ctl-b1` angeglichen (2 Werte, Shop direkt
     davor gelesen, keine `userErrors`). Die Liste `uebersetzung-tpm.csv` nennt es in der Spalte Quelle.
 
+### 4 A, Rest11: DPM, DPT, OLS-S11, OLS-ST38, UCP, UCT, VAM, VLM, FSF, FXF, RMP und RPM (12 Produkte)
+
+- **Umfang:** 94 Metaobjekte, 777 Werte. Jede Familie hat genau ein aktives Produkt (`referencedBy`, gelesen 19:18 Uhr):
+
+  | Familie | Produkt | Metaobjekte | Werte |
+  |---|---|---|---|
+  | DPM | hp-dpm-300 | 10 | 84 |
+  | DPT | hp-dpt-300 | 7 | 63 |
+  | OLS-S11 | hp-ols-s11-16 | 9 | 72 |
+  | OLS-ST38 | hp-ols-st38-16 | 10 | 84 |
+  | UCP | hp-ucp-200 | 10 | 84 |
+  | UCT | hp-uct-200-eu | 7 | 60 |
+  | VAM | hp-vam-400l-eu-1 | 8 | 69 |
+  | VLM | hp-vlm-100l | 8 | 66 |
+  | FSF | hp-fsf-120 | 7 | 63 |
+  | FXF | hp-fxf-001 | 6 | 54 |
+  | RMP | hp-rmp-180 | 7 | 63 |
+  | RPM | hp-rpm-200 | 5 | 15 (nur Alt-Felder) |
+
+  - UCP nutzt die Szenen `uct-r2` und `uct-r3` von UCT, VAM die Szenen `vlm-r2` und `vlm-r3` von VLM.
+  - OLS-S11 nutzt den Block `ol-s11-b1` von OL-S11 (Rest4, 16:28 Uhr). Er ist nur geprüft.
+- **RPM:** Daniels Handübersetzung von 11:22 Uhr bleibt stehen (63 Werte an 9 Metaobjekten). Geschrieben habe ich nur
+  die 15 Alt-Felder der fünf Blöcke, die ihm fehlten, wörtlich aus der Alt-Liste. Gleiche DE-Texte in DPM und DPT
+  übernehmen seinen Wortlaut: „Auf der Rolle“ und „Am Gartenzaun“. An drei Stellen weicht er vom Pool ab (Glossar
+  Rest11). Dort bleibt sein Wortlaut stehen, bis er eine Fassung festlegt.
+- **Alt-Felder:** alle 165 Werte wörtlich aus `alt_uebersetzung_rest9_voll.csv`, keine eigenen.
+- **Glossar:** Abschnitt Rest11 ergänzt:
+  - Begriffe: Kabelspule, Kabelrolle, Lichterturm, Motivleuchte, Schneemann, Zylinder, Schal, Rentier und Schlitten,
+    Schlitten im Garten, Geweih, Lichtschlauch;
+  - Daniels Überschneidungen;
+  - die Regel „Genus vor Gleichlaut“;
+  - der IP44-Satz an `dpm-b1`.
+- **Zwei Korrekturen vor dem Schreiben:**
+  - `uct-frage-3`, Antwort: Der Pool-Wert stammt aus den Baum-Familien (árbol, albero, männlich). Hier ist der
+    Lichtervorhang gemeint (cortina, tenda, weiblich). ES lautet jetzt „Está pensada … está protegida …“, IT „È pensata
+    … è protetta …“, FR bleibt.
+    - Gefunden mit `genus_pruef.py`, das alle ES/IT-Felder mit Partizip gegen das Bezugswort der Familie prüft.
+    - Die übrigen Familien sind ohne Fund, auch die vorher geschriebenen.
+    - UCT Teil 1 blieb byte-gleich, Teil 2 hat sich nur in diesem Feld geändert.
+  - `fsf-r2`, Text IT: „uno slittino è appoggiato“ statt „una slitta“, wie im Alt-Text und passend zu FR „luge“. „Slitta“
+    bleibt für den Rentierschlitten (FXF).
+- **Vorher:** ES, FR und IT leer, außer an RPM (Daniel) und `ol-s11-b1`.
+  - Gelesen um 18:42 Uhr und direkt vor dem Schreiben von 18:54 bis 18:56 Uhr erneut: 104 Ressourcen, 777 Werte,
+    keine DE-Digest-Abweichung.
+  - Die 5 Unterschiede gegen den Plan sind die erwarteten vorhandenen Übersetzungen an den RPM-Blöcken.
+  - Rückwege: `uebersetzung-<familie>-rueckweg.json` für alle zwölf Familien.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen Familien.
+- **Geschrieben** in je zwei Teilen (RPM in einem), keine `userErrors`. Der Shop-Name stand direkt vor jedem Teil auf
+  „HeiPard“, gesendet war jeweils gleich Plan:
+
+  | Familie | Teil 1 | Teil 2 |
+  |---|---|---|
+  | DPM | 18:58:19 Uhr, 51 | 18:59:00 Uhr, 33 |
+  | DPT | 18:59:48 Uhr, 39 | 19:00:21 Uhr, 24 |
+  | OLS-S11 | 19:01:09 Uhr, 39 | 19:01:50 Uhr, 33 |
+  | OLS-ST38 | 19:02:49 Uhr, 51 | 19:03:30 Uhr, 33 |
+  | UCP | 19:04:31 Uhr, 51 | 19:05:11 Uhr, 33 |
+  | UCT | 19:06:02 Uhr, 42 | 19:07:48 Uhr, 18 |
+  | VAM | 19:08:32 Uhr, 39 | 19:09:11 Uhr, 30 |
+  | VLM | 19:10:00 Uhr, 42 | 19:10:34 Uhr, 24 |
+  | FSF | 19:11:17 Uhr, 39 | 19:12:10 Uhr, 24 |
+  | FXF | 19:13:50 Uhr, 27 | 19:14:26 Uhr, 27 |
+  | RMP | 19:15:17 Uhr, 39 | 19:15:48 Uhr, 24 |
+  | RPM | 19:16:16 Uhr, 15 | |
+- **Gegenlesung 19:16 bis 19:17 Uhr:** 100 Metaobjekte (dazu `auto-kennzahl`, ohne Übersetzung), 852 Werte, keiner
+  veraltet.
+  - 777 von 777 gleich Soll, je Familie 0 Funde, die Listen sind byte-gleich neu gebaut.
+  - Die übrigen 75 Werte sind Daniels RPM (63, 11:22 Uhr) und `ol-s11-b1` (12, 16:28 Uhr). Ihre Zeitstempel sind
+    unverändert.
+- **Storefront 19:22 bis 19:28 Uhr:** alle zwölf Produkte in DE, ES, FR und IT, je 1440 und 390. Je Seite wurden 13 bis
+  23 Texte und 3 bis 5 Alt-Texte geprüft, an RPM einschließlich Daniels Texten.
+  - 88 von 96 Seiten haben bestanden.
+  - Die 8 Funde stehen alle an hp-vam-400l-eu-1, auch in DE: Dort fehlt `vam-frage-1`. Die Frage hängt seit 04.12. nicht
+    mehr am Produkt (`heipard.fragen` enthält nur `vam-frage-2`), meine Soll-Liste hatte sie aus der Gruppe übernommen.
+  - Mit berichtigtem Soll von 19:29 bis 19:30 Uhr erneut geprüft: 8 von 8 bestanden.
+  - `vam-frage-1` ist übersetzt, bleibt aber unsichtbar, solange sie an keinem Produkt hängt.
+  - Am Bild nachgesehen, ohne Befund:
+    - FSF IT Desktop: „uno slittino“ passt zum Holzschlitten am Gartenhaus.
+    - UCT IT mobil: Die Fragen stehen sauber im Akkordeon. Die Antwort zu `uct-frage-3` hat die Textprüfung im
+      Seitenquelltext gefunden.
+- **Asset-Instanz:** Rest11 um 19:20 Uhr gemeldet, mit den beiden Korrekturen. Ihre Wache w12 läuft. Sie schreibt ihre
+  eigenen Werte (feature_*_alt, Lieferumfang, Metafelder) erst danach, damit die Wache sauber getrennt bleibt.
+
 ### 4 C, Stichprobe 11.12.
 
-- `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages (22 Familien),
-  zufällig gezogen, DE daneben. Daniels Anmerkungen dazu kommen ins Glossar.
+- `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages, zufällig gezogen,
+  DE daneben. Daniels Anmerkungen dazu kommen ins Glossar.
+- Die erste Fassung um 16:55 Uhr umfasste 22 Familien. Um 19:26 Uhr habe ich sie mit allen 53 Familien des Tages neu
+  gezogen, also mit Rest6 bis Rest11. Startwert und Verfahren sind gleich geblieben, RPM fehlt (nur Alt-Felder).
 
 ## Befunde, nicht geändert
 
@@ -678,6 +762,21 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - hp-vam-400l-eu-1, hp-vlm-100l, hp-dpm-300 und hp-dpt-300: ES-Produkttyp „Cadena de luces“.
     - hp-dpt-300, FR: „sur rouleau“ neben „bobine“.
     - hp-ols-s11-16 und hp-ols-st38-16, IT: „Catena di luci solari“.
+- **Rest11, FR Kabelrolle „rouleau“ und „bobine“.** DPT und RPM sagen „Kabelrolle“, DPM „Kabelspule“.
+  - In den Metaobjekten gilt: Kabelrolle wird in FR „rouleau“ (Daniels Wort in RPM), Kabelspule wird „bobine“.
+  - Die Alt-Texte der Asset-Instanz sagen bei beiden „bobine“. Am Block `dpt-b2` steht deshalb der Kicker „Sur le
+    rouleau“ über dem Alt „… bobine transparente …“.
+  - Die Asset-Instanz setzt den FR-Lieferumfang von hp-rpm-200 auf „sur bobine“. Der alte Wert stammt vom 05.11., nicht
+    von Daniel.
+  - Bitte Daniel entscheiden, ob „rouleau“ bleibt oder alles „bobine“ wird. Danach gleiche ich die Texte an.
+- **Rest11, Daniels RPM gegen den Pool:** drei Stellen, im Glossar Rest11 aufgeführt. Es geht um IT „Per esterni“, FR
+  „compte-t-elle“ sowie ES „en el exterior“ und IT „all'esterno“. Nichts geändert.
+- **Entwürfe ohne ES/FR/IT:** Diese Sets hängen nur an Entwürfen und sind noch nicht übersetzt:
+  - `solm` (hp-solm-12m-ww);
+  - `stt` (hp-stt-050);
+  - `dgm-w1-048` (hp-dgm-048).
+
+  Sie kommen dran, sobald die Produkte aktiv werden sollen.
 - **BSM, Alt-Text am Block `bsm-r1` (DE):** „Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand …“.
   Das Produkt ist der Hirsch (LED-Hängedeko Hirsch), alle anderen Texte der Familie sagen Hirsch. Die Übersetzung folgt
   dem DE-Text der Asset-Liste (reno, renne, renna). Alt-Texte gehören der Asset-Instanz, an sie gemeldet.
