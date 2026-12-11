@@ -169,3 +169,28 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
 - **„der Baum“ in den Fragen von `ctl-w1`** meint das Produkt, nicht den Weihnachtsbaum. Darum ES „árbol“, FR „arbre“,
   IT „albero“, nicht „sapin“.
 - **Pflege `kat-christmas-tree-lights`** ist seit dem OLG-Test übersetzt und bleibt, wie sie ist.
+
+### DFM, Cluster-Lichterkette (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Cluster-Lichterkette | guirnalda de luces en racimo | guirlande lumineuse à grappes | catena luminosa a grappolo |
+| Cluster-Kette (im Text) | guirnalda en racimo | guirlande à grappes | catena a grappolo |
+| als Girlande, Girlande (Deko) | en festón, festón | en feston, feston | a festone, festone |
+| dicht um … gewickelt | bien ceñida a | serrée autour de | avvolta fitta su |
+| dicht an dicht (LEDs) | muy juntos | serrées les unes contre les autres | fitti uno accanto all'altro |
+| Außentreppe zur Haustür | escalera de entrada | perron | scala d'ingresso |
+| Gartenbogen, Holzbogen | arco del jardín, arco de madera | arche du jardin, arche en bois | arco del giardino, arco in legno |
+| Kaminsims | repisa de la chimenea | manteau de la cheminée | mensola del camino |
+| Regler (Schieber) | control | curseur | cursore |
+| Abzweige (Pflege) | ramificaciones | ramifications | diramazioni |
+
+- **„Baum“ in der Überschrift** („für Baum und Raum“) meint jeden Baum, auch den im Garten. Darum FR „arbre“. Wo der
+  Text den Weihnachtsbaum im Wohnzimmer zeigt, gilt „sapin“.
+- **„nach IP44 auch für draußen“** ist nicht der Spritzwasser-Satz aus Abschnitt 2. Es bleibt kurz: „con protección
+  IP44, también para exterior“, „avec son indice IP44, s’utilise aussi à l’extérieur“, „con grado di protezione IP44,
+  anche per l'esterno“.
+- **Pflege `kat-cluster`:** Die vorhandene Übersetzung war veraltet, in FR mit „tu“, und nannte in allen drei Sprachen
+  ein Netzteil statt der Steckdose. Sie wird ersetzt. „Technische Details“ und „Schutzart“ heißen wie in den
+  Sprachdateien: „Detalles técnicos“, „Grado de protección“; „Détails techniques“, „Indice de protection“; „Dettagli
+  tecnici“, „Grado di protezione“. Das Feld `kategorie` ist nur für den Admin und bleibt, wie im OLG-Test.

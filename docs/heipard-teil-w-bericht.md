@@ -1,8 +1,8 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 14:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 15:05 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL ist geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes DFM.
+überschrieben). CTL und DFM sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes OLAS14.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -160,6 +160,38 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   An einem Bild (FR mobil) habe ich nachgesehen: Der Apostroph ist typografisch, die Umbrüche sind sauber.
 - **Asset-Instanz:** Zeiten gemeldet um 14:45 Uhr, sie liest die Wache für CTL.
 
+### 4 A, DFM (Cluster-Lichterkette, 3 Produkte)
+
+- **Umfang:** 17 Metaobjekte: 3 Sets (`dfm`, `dfm-600`, `dfm-750`), 9 Blöcke, 4 Fragen und der Pflege-Eintrag
+  `kat-cluster`. Das sind 43 Felder je Sprache, also 129 Übersetzungen.
+- **Alt-Felder:** wörtlich aus `Heipard Assets/reports/alt_uebersetzung_dfm.csv`. Die Asset-Instanz hat ihre Alts um
+  14:35 Uhr geschrieben.
+- **Glossar:** Abschnitt 8 um DFM ergänzt, mit den Begriffen der Asset-Instanz (Cluster-Lichterkette, Girlande,
+  Kaminsims, Gartenbogen, Außentreppe, Regler, Abzweige).
+- **Pflege `kat-cluster`:** Hier gab es schon eine Übersetzung vom 27.11., die seit der DE-Änderung veraltet war. FR
+  stand darin in der Du-Form, und alle drei Sprachen nannten ein Netzteil statt der Steckdose. Ersetzt. Die alten
+  Werte stehen als `vorherWerte` im Rückweg. Das Feld `kategorie` ist unberührt, wie im OLG-Test.
+- **Vorher:** sonst ES, FR und IT an allen 17 Metaobjekten leer, gelesen um 14:53 Uhr und direkt vor dem Schreiben
+  erneut. Rückweg: `uebersetzung-dfm-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde.
+- **Geschrieben** in zwei Teilen, keine `userErrors`:
+  - 14:54:58 bis 14:55:01 Uhr (8 Metaobjekte, 69 Werte);
+  - 14:56:03 bis 14:56:05 Uhr (9 Metaobjekte, 60 Werte).
+- **Gegenlesung 14:57 Uhr:** alle 129 gleich Soll, keine veraltet, DE-Digests unverändert. Auch der Pflege-Text
+  `kat-cluster` ist jetzt aktuell.
+- **Storefront 15:02 bis 15:04 Uhr:** 24 von 24 Seiten bestanden. Geprüft: hp-dfm-400-eu-2 (`dfm`), hp-dfm-600
+  (`dfm-600`, mit Fernbedienungs-Hotspot) und hp-dfm-750-eu (`dfm-750`), je DE, ES, FR und IT bei 1440 und 390.
+  Geprüft wurden dieselben Punkte wie bei CTL, dazu der Pflege-Text. Am Bild FR mobil nachgesehen: Apostroph,
+  Leerzeichen vor dem Doppelpunkt und Umbrüche sind sauber.
+- **Zwei Korrekturen am Prüfskript, nicht an der Seite.** Der erste Lauf um 14:58 Uhr fand in allen Sprachen,
+  auch in DE, vier fehlende Texte. Dafür gab es zwei Ursachen:
+  - `dfm-schieber` hat kein Bild (Label „Bilder folgen“). Ohne Bild rendert das Snippet nichts. Die Übersetzung ist
+    trotzdem geschrieben und erscheint, sobald das Bild da ist.
+  - Den Pflege-Text gibt das Theme als einen Absatz je Zeile aus. Die Soll-Liste teilt mehrzeilige Felder jetzt
+    ebenso auf.
+- **Asset-Instanz:** Zeiten gemeldet um 15:05 Uhr. Ihre Frage zum Set „OL ·“ ist beantwortet: Es ist das Set `ol`
+  an hp-ol-25 (aktiv) sowie hp-ol-100, -15, -15-g und -75 (Entwurf).
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -182,3 +214,16 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     grappolo“. hp-rpm-200 wurde heute Vormittag schon so umgestellt.
   - **OLAS14, IT:** Die drei Titel sagen „Catena di luci da esterno“, der Produkttyp „Lucchetta da esterno“. Nach Glossar:
     „Catena luminosa da esterno“. „Lucchetta“ steht schon in Glossar Abschnitt 5.
+  - **OL-G40, IT:** gleiche Lage. hp-ol-30 und hp-ol-50 haben im Titel „Catena di luci da esterno“, hp-ol-50 als
+    Produkttyp „Lucchetta da esterno“.
+  - **BLT und BLM:** Die FR-Titel sagen „sur piles“, der FR-Produkttyp „à piles“. Der IT-Produkttyp lautet „Catena di
+    luci a batteria“, nach Glossar „Catena luminosa a batteria“.
+  - **SBLB, IT:** Der Produkttyp ist „Catena di luci solari“. Bei den Titeln steht an hp-sblb-100l-ww-new „Catena di luci
+    solari“, an hp-sblb-60l „Catena luminosa solare“. Im FR-Titel von hp-sblb-100l-ww-new steht in „pour l'extérieur“
+    der gerade Apostroph.
+  - **VIT:** Die ES-Titel sagen einmal „efecto lluvia de hielo“ (586L), einmal „HeiPard lluvia de hielo“ (864L). Im
+    FR-Titel stehen „Pluie de Glace“ und „Pluie de glace“ nebeneinander.
+  - **NPT, IT:** Der Produkttyp ist „Rete di luci a LED“, der Titel sagt „Rete luminosa“. Nach Glossar: „Rete luminosa
+    a LED“.
+- **`dfm-schieber` ohne Bild:** Der Vergleichs-Schieber (Licht aus und an) steht im Set `dfm` und in den Sets für
+  600 und 750, ist aber unsichtbar, solange das Bild fehlt. Das ist bekannt („Bilder folgen“), nur zur Erinnerung.

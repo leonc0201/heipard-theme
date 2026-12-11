@@ -1,0 +1,260 @@
+{
+ "familie": "DFM",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026, 14:53 Uhr",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974854989",
+   "handle": "dfm",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/451689120077",
+   "handle": "dfm-600",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/503017636173",
+   "handle": "dfm-750",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972495693",
+   "handle": "dfm-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972528461",
+   "handle": "dfm-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/502922477901",
+   "handle": "dfm-b2-zwei",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972561229",
+   "handle": "dfm-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972593997",
+   "handle": "dfm-kennzahl",
+   "translationKeys": [
+    "body"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365132109",
+   "handle": "dfm-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365164877",
+   "handle": "dfm-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823254861",
+   "handle": "dfm-schieber",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823451469",
+   "handle": "dfm-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948378445",
+   "handle": "dfm-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948411213",
+   "handle": "dfm-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948443981",
+   "handle": "dfm-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948476749",
+   "handle": "dfm-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509268301",
+   "handle": "kat-cluster",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Las guirnaldas clúster lucen más cuando no las estiras: enrolladas en barandillas, ramas, guirnaldas o pasamanos, los puntos de luz quedan bien juntos. Ten un poco de paciencia al desenrollarla, porque las muchas ramificaciones cortas se enganchan fácilmente: no tires, aflójalas.\nLleva el cable de alimentación hasta la fuente, que debe estar en un lugar seco y accesible. Para limpiarla basta con un paño seco. Para guardarla, enróllala sin apretar en un rollo o un trozo de cartón: así no se enredará el próximo año.\nSi la guirnalda puede colgarse al aire libre lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "20547d6e209afad16f24fa91c6f16c1d85f7dacd5983570fc45066d9c97ae401"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Les guirlandes cluster font le plus bel effet quand on ne les étire pas : enroulées autour d'une rambarde, de branches, de guirlandes ou d'une rampe d'escalier, les points lumineux restent serrés. Sois un peu patient en la déroulant, les nombreuses petites ramifications s'accrochent facilement : ne tire pas, desserre-les.\nFais passer le câble d'alimentation jusqu'au bloc d'alimentation, placé au sec et à portée de main. Un chiffon sec suffit pour le nettoyage. Pour le rangement, enroule la guirlande sans serrer autour d'un rouleau ou d'un morceau de carton : elle restera sans nœuds l'année suivante.\nPour savoir si la guirlande peut être installée dehors, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "20547d6e209afad16f24fa91c6f16c1d85f7dacd5983570fc45066d9c97ae401"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Le catene cluster rendono al meglio quando non le tendi: avvolte intorno a ringhiere, rami, ghirlande o corrimano, i punti luce restano vicini. Abbi un po' di pazienza quando la srotoli, perché le tante piccole diramazioni si impigliano facilmente: non tirare, allentale.\nPorta il cavo di alimentazione fino all'alimentatore, collocato in un punto asciutto e raggiungibile. Per pulirla basta un panno asciutto. Per conservarla, avvolgila senza stringere intorno a un rotolo o a un pezzo di cartone: così l'anno prossimo sarà senza nodi.\nSe la catena può essere appesa all'aperto lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "20547d6e209afad16f24fa91c6f16c1d85f7dacd5983570fc45066d9c97ae401"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}
