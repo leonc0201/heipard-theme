@@ -2,6 +2,7 @@
 
 **Für:** Leon, Daniel und die Asset-Instanz. Teil V, Abschnitt 5, Regel 3 und 4.
 **Stand:** 10.12.2026, 13:02 Uhr (Abschnitt 7 ergänzt um 12:30 Uhr; um 13:02 Uhr in 3 IT-Einträgen den geraden Apostroph gesetzt, wie Abschnitt 3 verlangt).
+**Ergänzt:** 11.12.2026, Abschnitt 8 je Familie der großen Runde (Teil W, 4 A), vor dem Schreiben der Familie.
 
 **Quelle der Begriffe:**
 - die vorhandenen Produkttitel und Beschreibungen in ES, FR und IT, alle 116 aktiven Produkte (Storefront-Abruf aus Teil U, 05.12., 09:00 Uhr);
@@ -137,3 +138,34 @@ Drei Stellen weichen vom Glossar ab, wegen der 125 Zeichen für Alt-Texte oder w
   del cancello“. Mit dem Glossarbegriff am Stück wäre das Tor aus Holz, nicht der Pfosten. Ohne „hölzern“ gilt der
   Glossarbegriff wörtlich.
 - **Skyline:** ES „perfil urbano“, FR und IT „skyline“.
+
+## 8. Ergänzungen je Familie (Teil W, 4 A)
+
+Die Abschnitte 1 bis 7 gelten weiter. Hier stehen nur die neuen Begriffe einer Familie. Die Begriffe aus den Alt-Texten
+stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich lauten.
+
+**Zum IP44-Satz (Abschnitt 2):** Im ganzen Satz darf ein Verb davor stehen, wie schon im OLG-Test: „está protegida“,
+„elle est protégée“, „è protetta“. Das Geschlecht folgt dem Bezugswort (der Baum: „protegido“, „protégé“, „protetto“).
+
+### CTL, Baum-Lichterkette (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Baum-Lichterkette | guirnalda de luces para árbol | guirlande lumineuse pour arbre | catena luminosa per albero |
+| LED-Baummantel (Alt-Texte) | guirnalda de luces LED (para árbol) | guirlande lumineuse LED (pour arbre) | catena luminosa LED (per albero) |
+| Ring (auf der Baumspitze) | aro | anneau | anello |
+| warmweißes Licht (Nomen) | luz blanca cálida | lumière blanc chaud | luce bianca calda |
+| Wohnzimmer | salón | salon | soggiorno |
+| Kamin | chimenea | cheminée | camino |
+| Veranda | porche | porche („sous le porche“) | portico |
+| Erkerfenster | mirador | bow-window | bovindo |
+| Heiligabend | Nochebuena | la veille de Noël | la vigilia di Natale |
+| Bescherung, Geschenke auspacken | abrir los regalos | l’ouverture des cadeaux, déballer les cadeaux | lo scambio dei regali, scartare i regali |
+| Wipfel | copa | cime | cima |
+| Dimmstufen | niveles de intensidad | niveaux d’intensité | livelli di intensità |
+| 25 bis 100 Prozent | del 25 al 100 por ciento | de 25 à 100 pour cent | dal 25 al 100 per cento |
+| Helligkeit (Frage) | intensidad | luminosité | luminosità |
+
+- **„der Baum“ in den Fragen von `ctl-w1`** meint das Produkt, nicht den Weihnachtsbaum. Darum ES „árbol“, FR „arbre“,
+  IT „albero“, nicht „sapin“.
+- **Pflege `kat-christmas-tree-lights`** ist seit dem OLG-Test übersetzt und bleibt, wie sie ist.

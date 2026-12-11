@@ -1,8 +1,8 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 14:30 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
-Abschnitt 4 hat begonnen: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). Erste Familie ist CTL.
+**Stand:** Freitag, 11.12.2026, 14:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
+überschrieben). CTL ist geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes DFM.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -115,6 +115,51 @@ Daniel von Hand in Translate & Adapt. Das war nicht ich; die Werte behandle ich 
 
 Die Asset-Instanz arbeitet dieselbe Familie im Takt (Alt-Texte, Lieferumfang, Optionswerte, technische Metafelder).
 
+**Ablauf je Familie**, wie im OLG-Test:
+1. Glossar ergänzen (`docs/data/glossar-es-fr-it.md`, Abschnitt 8).
+2. Liste `docs/data/uebersetzung-<familie>.csv` bauen und prüfen. Geprüft werden:
+   - DE-Digest gleich Shopify;
+   - Zahlen, Platzhalter, Zeilenumbrüche, Semikolon;
+   - Gedankenstriche, fremde Zeichen, deutsche Reste;
+   - Anrede (FR vous), Apostroph (FR ’, IT '), FR-Leerzeichen vor : ; ? !;
+   - „LEDs“, Netzteil, HeiPard, IP44-Satz nach Glossar.
+3. Rückweg `docs/data/uebersetzung-<familie>-rueckweg.json`, Vorher-Zustand direkt vor dem Schreiben gelesen.
+4. Schreiben, nach Shop-Name „HeiPard“.
+5. Gegenlesung: Ist gegen Soll, outdated, DE-Digest.
+6. Meldung an die Asset-Instanz.
+7. Storefront DE, ES, FR, IT, je 1440 und 390.
+
+Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn der DE-Text gleich ist. Nicht
+übersetzt werden die `auto-*`-Blöcke und die Felder `layout`, `variant`, `media_*`, `overlay_theme`, `data` und
+`label` (Glossar Abschnitt 6).
+
+### 4 A, CTL (Baum-Lichterkette, 8 Produkte)
+
+- **Umfang:** 27 Metaobjekte: 3 Sets (`ctl`, `ctl-w1`, `ctl-m`), 15 Blöcke, 9 Fragen. Das sind 78 Felder je Sprache, also
+  234 Übersetzungen.
+- **Alt-Felder:** 36 Werte wörtlich aus `Heipard Assets/reports/alt_uebersetzung_ctl.csv`. Die Asset-Instanz hat ihre
+  50 Dateien um 14:28 Uhr geschrieben. Eigene Übersetzung nur an `ctl-b2`, weil dessen DE-Alt nicht in der Liste steht.
+- **Pflege `kat-christmas-tree-lights`:** seit dem OLG-Test übersetzt, nicht angefasst.
+- **Vorher:** ES, FR und IT an allen 27 Metaobjekten leer, um 14:30 Uhr gelesen und um 14:39 Uhr direkt vor dem
+  Schreiben erneut. Rückweg: `translationsRemove`, siehe `uebersetzung-ctl-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde. Einmal habe ich dabei die Prüfregel angepasst. Der IP44-Satz darf ein Verb
+  enthalten („está protegida“), so wie er im OLG-Test abgenommen wurde. Das steht jetzt so im Glossar.
+- **Geschrieben** in drei Teilen zu je 9 Metaobjekten, keine `userErrors`:
+  - 14:40:50 bis 14:40:54 Uhr;
+  - 14:42:20 bis 14:42:23 Uhr;
+  - 14:43:12 bis 14:43:14 Uhr.
+- **Gegenlesung 14:44 Uhr:** 234 von 234 gleich Soll, keine veraltet, DE-Digests unverändert.
+- **Storefront 14:44 bis 14:46 Uhr:** 24 von 24 Seiten bestanden. Geprüft wurden 3 Produkte, eines je Set:
+  hp-ctl-210-eu-1 (`ctl`), hp-ctl-240 (`ctl-w1`) und hp-ctl-180m (`ctl-m`), jeweils in DE, ES, FR und IT, bei 1440 und
+  390 Pixel Breite. An jeder Seite stimmen:
+  - die richtige `lang`;
+  - alle Soll-Texte und alle Alt-Texte;
+  - kein deutscher Rest, auch nicht in den `auto-*`-Blöcken;
+  - kein Strich, kein waagrechter Überlauf.
+
+  An einem Bild (FR mobil) habe ich nachgesehen: Der Apostroph ist typografisch, die Umbrüche sind sauber.
+- **Asset-Instanz:** Zeiten gemeldet um 14:45 Uhr, sie liest die Wache für CTL.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -126,5 +171,14 @@ Die Asset-Instanz arbeitet dieselbe Familie im Takt (Alt-Texte, Lieferumfang, Op
   „d'Allemagne“, „l'intérieur“, „qu'une“), IT im Saison-Text den typografischen („l’albero“). Das Glossar verlangt es
   umgekehrt. Nicht angefasst, weil sonst nichts an den Werten falsch ist.
 - **FR Fuß:** „Entreprises: info@…“ ohne Leerzeichen vor dem Doppelpunkt. Gehört zu den Sprachdateien (Abschnitt 4 B).
-- **IT-Produkttyp der CTL-Produkte** uneinheitlich („Catena di luci per albero“, „Catena di luci ad albero“,
-  „Luccicante per alberi“), gemeldet von der Asset-Instanz. Kommt mit der CTL-Runde.
+- **IT-Produkttypen und Titel weichen vom Glossar ab.** Das hat die Asset-Instanz gemeldet. Titel und Produkttypen
+  sind Übersetzungen der Produkte (Translate & Adapt) und gehören nicht zu 4 A. Ich habe sie nicht geändert, bitte Leon
+  oder Daniel entscheiden:
+  - **CTL, IT-Produkttyp:** dreierlei Wortlaut, „Catena di luci per albero“, „Catena di luci ad albero“ und
+    „Luccicante per alberi“, an hp-ctl-240, -300-eu, -180m und -240m. Nach Glossar: „Catena luminosa per albero“.
+  - **DFM, FR-Titel:** hp-dfm-400-eu-2 und hp-dfm-750-eu schreiben „à grappes“, hp-dfm-600 „en grappes“; der FR-Produkttyp
+    lautet „Guirlande lumineuse en grappe“. Die Asset-Instanz nimmt „à grappes“.
+  - **DFM, IT:** Der Produkttyp aller drei Produkte ist „Catena di luci a grappolo“. Nach Glossar: „Catena luminosa a
+    grappolo“. hp-rpm-200 wurde heute Vormittag schon so umgestellt.
+  - **OLAS14, IT:** Die drei Titel sagen „Catena di luci da esterno“, der Produkttyp „Lucchetta da esterno“. Nach Glossar:
+    „Catena luminosa da esterno“. „Lucchetta“ steht schon in Glossar Abschnitt 5.
