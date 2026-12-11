@@ -212,10 +212,10 @@
           "zone_domestic": "Allemagne",
           "zone_eu": "Pays de l'UE",
           "zone_world": "Autres pays",
-          "shipping_note": "Tous les prix s'entendent TVA comprise. Les frais de livraison pour ton adresse sont indiqués lors du paiement, avant la validation de la commande.",
+          "shipping_note": "Tous les prix s’entendent TVA comprise. Les frais de livraison pour votre adresse sont indiqués lors du paiement, avant la validation de la commande.",
           "link_shipping_policy": "Politique d'expédition",
           "returns_heading": "Retours et rétractation",
-          "returns_body": "Tu peux te rétracter du contrat dans un délai de 14 jours après réception de la marchandise, sans avoir à motiver ta décision. Les détails, y compris la prise en charge des frais de retour, figurent dans les informations sur la rétractation."
+          "returns_body": "Vous pouvez vous rétracter du contrat dans un délai de 14 jours après réception de la marchandise, sans avoir à motiver votre décision. Les détails, y compris la prise en charge des frais de retour, figurent dans les informations sur la rétractation."
         }
       }
     },
@@ -668,7 +668,7 @@
         "kicker": "Dimensions",
         "title_line": "Voici le chemin de votre guirlande lumineuse",
         "title_area": "Voici la taille de la surface lumineuse",
-        "title_couple": "Voici jusqu’à combien tu peux prolonger",
+        "title_couple": "Voici jusqu’où vous pouvez prolonger",
         "plug": "Prise",
         "lead": "{{ value }} m de câble d’alimentation",
         "chain": "{{ value }} m de guirlande lumineuse",
