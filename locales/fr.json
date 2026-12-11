@@ -665,7 +665,7 @@
     "blocks": {
       "kettenplan": {
         "kicker": "Dimensions",
-        "title_line": "Voici le chemin de ta guirlande lumineuse",
+        "title_line": "Voici le chemin de votre guirlande lumineuse",
         "title_area": "Voici la taille de la surface lumineuse",
         "title_couple": "Voici jusqu’à combien tu peux prolonger",
         "plug": "Prise",
@@ -831,7 +831,7 @@
       },
       "pflege": {
         "kicker": "Installation & Entretien",
-        "title": "Voici comment tu en garderas longtemps le plaisir"
+        "title": "Voici comment vous en garderez longtemps le plaisir"
       },
       "lieferumfang": {
         "kicker": "Contenu de la livraison",
