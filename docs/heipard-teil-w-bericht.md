@@ -1,8 +1,9 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 15:05 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 15:17 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL und DFM sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes OLAS14.
+überschrieben). CTL, DFM und OLAS14 sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes die
+übrigen Hero-Familien (BLT, BLM, OL-G40, SBLB, VIT, DCT, NPT).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -192,6 +193,28 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
 - **Asset-Instanz:** Zeiten gemeldet um 15:05 Uhr. Ihre Frage zum Set „OL ·“ ist beantwortet: Es ist das Set `ol`
   an hp-ol-25 (aktiv) sowie hp-ol-100, -15, -15-g und -75 (Entwurf).
 
+### 4 A, OLAS14 (Außenlichterkette S14, 3 Produkte)
+
+- **Umfang:** 13 Metaobjekte: das Set `olas14`, 8 Blöcke (b1, b2, r1, r2, r3, Steuerung, Sticky, Hotspot) und 4
+  Fragen. Das sind 37 Felder je Sprache, also 111 Übersetzungen.
+- **Alt-Felder:** 18 Werte wörtlich aus `Heipard Assets/reports/alt_uebersetzung_olas14.csv`.
+- **Glossar:** Abschnitt 8 um OLAS14 ergänzt, mit den Begriffen der Asset-Instanz.
+- **Sticky-Block:** Seine Zeilen haben die Form „Begriff | Satz“. Der Strich und die Zeilenumbrüche bleiben.
+- **Pflege `kat-led`:** Die Produkte tragen `kat-led`, und dieser Eintrag geht vor `kat-stringlights`. Er ist seit
+  heute 11:22 Uhr übersetzt und nicht veraltet, vermutlich von Daniel, zur selben Zeit wie hp-rpm-200. Nicht
+  angefasst; die Storefront prüft ihn trotzdem mit.
+- **Vorher:** ES, FR und IT an allen 13 Metaobjekten leer, gelesen um 15:08 Uhr und direkt vor dem Schreiben erneut.
+  Rückweg: `uebersetzung-olas14-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde.
+- **Geschrieben** in zwei Teilen, keine `userErrors`:
+  - 15:10:52 bis 15:10:54 Uhr (6 Metaobjekte, 60 Werte);
+  - 15:11:42 bis 15:11:44 Uhr (7 Metaobjekte, 51 Werte).
+- **Gegenlesung 15:12 Uhr:** 111 von 111 gleich Soll, keine veraltet, DE-Digests unverändert.
+- **Storefront 15:12 bis 15:14 Uhr:** 24 von 24 Seiten bestanden: alle drei Produkte, je DE, ES, FR und IT, bei 1440
+  und 390. Geprüft wurden 41 Texte und 6 Alt-Texte je Seite, einschließlich Pflege-Text und Sticky-Zeilen. Am Bild
+  IT mobil nachgesehen: Umbrüche und Apostrophe sind sauber.
+- **Asset-Instanz:** Zeiten gemeldet um 15:15 Uhr.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -225,5 +248,17 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     FR-Titel stehen „Pluie de Glace“ und „Pluie de glace“ nebeneinander.
   - **NPT, IT:** Der Produkttyp ist „Rete di luci a LED“, der Titel sagt „Rete luminosa“. Nach Glossar: „Rete luminosa
     a LED“.
+  - **OLH-G40:**
+    - IT-Titel: hp-olh-g40-20 und -35 sagen „Catena di luci da esterno“, die anderen drei „Catena luminosa da esterno“.
+    - IT-Produkttyp: an hp-olh-g40-25 „Lucchetta da esterno“, an den anderen „Catena di luci da esterno“.
+    - ES-Titel: -15, -20 und -25 sagen „de exterior“, -35 und -50 nur „exterior“.
+  - **OLT:**
+    - Der ES-Produkttyp ist „Cadena de luces“, die Titel sagen „Guirnalda de luces“.
+    - IT-Titel: an -400 „bianco caldo“, an den anderen „luce bianca calda“.
+  - **BSL:**
+    - Die FR-Titel sagen „sur piles“, der Produkttyp „à piles“, wie bei BLT.
+    - Im FR-Titel von hp-bsl-100-1p steht „100 LEDs“, an den anderen „100 LED“ und „50 LED“.
+    - IT-Titel: an -100-1p, -100-2p und -50-2p „a batterie“, an -50-1p „a batteria“. Der IT-Produkttyp lautet „Catena
+      di luci a batteria“.
 - **`dfm-schieber` ohne Bild:** Der Vergleichs-Schieber (Licht aus und an) steht im Set `dfm` und in den Sets für
   600 und 750, ist aber unsichtbar, solange das Bild fehlt. Das ist bekannt („Bilder folgen“), nur zur Erinnerung.

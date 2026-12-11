@@ -194,3 +194,30 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   ein Netzteil statt der Steckdose. Sie wird ersetzt. „Technische Details“ und „Schutzart“ heißen wie in den
   Sprachdateien: „Detalles técnicos“, „Grado de protección“; „Détails techniques“, „Indice de protection“; „Dettagli
   tecnici“, „Grado di protezione“. Das Feld `kategorie` ist nur für den Admin und bleibt, wie im OLG-Test.
+
+### OLAS14, Außenlichterkette S14 (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Außenlichterkette | guirnalda de luces de exterior | guirlande lumineuse extérieure | catena luminosa da esterno |
+| Außenkette (im Text) | guirnalda de exterior | guirlande extérieure | catena da esterno |
+| in Bögen, in zwei Bögen | en arcos, en dos arcos | en arcs, en deux arcs | ad archi, in due archi |
+| Dachkante | alero | toit (le long du toit) | gronda |
+| Deck (Alt-Texte) | tarima | petite terrasse en bois | pedana |
+| Terrasse | terraza | terrasse | terrazza |
+| Tafel (langer Tisch) | toda la mesa | la tablée | la tavolata |
+| Bistrotisch | mesa de bistró | table de bistrot | tavolino da bistrot |
+| Gartenhaus | caseta de jardín | abri de jardin | casetta da giardino |
+| Liegestuhl | tumbona | chaise longue | sdraio |
+| per App | con la app | depuis l’application | tramite app |
+| Ersatzbirnen | bombillas de repuesto | ampoules de rechange | lampadine di ricambio |
+| koppelbar | conectable | raccordable | collegabile |
+| Kleinspannung | muy baja tensión | très basse tension | bassissima tensione |
+| klassische Glühbirne | bombilla incandescente clásica | ampoule à incandescence classique | lampadina a incandescenza classica |
+| blaue Stunde | la hora azul | l’heure bleue | l'ora blu |
+
+- **Sticky-Block (`olas14-sticky`):** Jede Zeile hat die Form „Begriff | Satz“. Der senkrechte Strich mit den
+  Leerzeichen bleibt, ebenso die Zeilenumbrüche.
+- **„drei Leuchtmodi“** ist ein Zahlwort und bleibt eines: „tres“, „trois“, „tre“ (Abschnitt 3).
+- **Pflege `kat-led`:** Die Produkte tragen `kat-led`, der Eintrag geht vor `kat-stringlights`. Er ist seit 11.12.,
+  11:22 Uhr übersetzt und nicht veraltet, vermutlich von Daniel. Er bleibt, wie er ist.
