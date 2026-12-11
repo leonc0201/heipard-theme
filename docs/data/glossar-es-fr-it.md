@@ -281,3 +281,35 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   die Steckdose. Beide in allen drei Sprachen ersetzt.
 - **Semikolon:** Die Prüfung lässt kein Semikolon zu, wenn der DE-Text keines hat. Wo die erste Fassung eines hatte,
   steht jetzt Komma oder Punkt.
+
+### Rest3: OLT, OLH-G40, OL, BSL (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Glühbirnen (G40, Kicker) | bombillas | ampoules | lampadine |
+| Pergolabalken | viga de pérgola | poutre de pergola | trave di pergola |
+| Gartentreppe | escalera del jardín | escalier du jardin | scala del giardino |
+| Balkongeländer | barandilla del balcón | rambarde du balcon | ringhiera del balcone |
+| Lorbeerbäumchen | laurel | petit laurier | piccolo alloro |
+| Wintergarten | jardín de invierno | jardin d’hiver | giardino d'inverno |
+| Hof | patio | cour | cortile |
+| Hängematte | hamaca | hamac | amaca |
+| Carport | cochera | carport | tettoia per auto |
+| First (Dach) | cumbrera | faîte | colmo |
+| Kieseinfahrt | entrada de grava | allée de gravier | vialetto di ghiaia |
+| Glasvase | jarrón de vidrio | vase en verre | vaso di vetro |
+| Tannengirlande | guirnalda de abeto | guirlande de sapin | ghirlanda di abete |
+| Fensterbank | alféizar | rebord de fenêtre | davanzale |
+| Nachttisch | mesita de noche | table de nuit | comodino |
+| Farbtemperatur | temperatura de color | température de couleur | temperatura di colore |
+
+- **Zahlwörter in Kickern:** „Neun Längen“, „Fünf Längen“, „Zwei Größen“ und „Zwölf Meter Licht“ bleiben Zahlwörter
+  („Nueve longitudes“, „Cinq longueurs“, „Due misure“, „Dodici metri di luce“), Ziffern im Fließtext bleiben Ziffern.
+- **Tannengirlande neben Lichterkette:** In ES und FR heißen beide „guirnalda“ bzw. „guirlande“. Unterschieden wird
+  über den Zusatz: „guirnalda de abeto“ und „guirnalda de luces“, „guirlande de sapin“ und „guirlande lumineuse“.
+  IT trennt ohnehin („ghirlanda di abete“, „catena luminosa“).
+- **Carport:** FR übernimmt „carport“, das ist im Französischen üblich. ES „cochera“, IT „tettoia per auto“.
+- **Pflege `kat-christmas-tree-lights` (10.12.) und `kat-led` (11.12. 11:22 Uhr):** aktuell, nicht angefasst. `kat-led`
+  hat in ES, FR und IT ein Semikolon, das im DE-Text nicht steht. Der Stand kommt vermutlich von Daniel, deshalb nur
+  im Bericht vermerkt.
+- **Blöcke aus anderen Familien:** OL nutzt `ola-g40-r2` und `ola-g40-r3` (Hero7a), dort nicht neu geschrieben.

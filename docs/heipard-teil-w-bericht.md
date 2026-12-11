@@ -1,10 +1,10 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 16:00 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 16:20 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT) und Hero7b (DCT, NPT) sind geschrieben,
-gegengelesen und auf der Storefront geprüft. Als Nächstes OLT, OLH-G40, OL und BSL. Offen für Leon: die Theme-Texte
-der Feature-Blöcke (Befunde).
+überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT) und Rest3 (OLT,
+OLH-G40, OL, BSL) sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes CSL, OL-S11, OL-ST38
+und WBF. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -292,6 +292,40 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   (Theme-Text, siehe Befunde).
 - **Asset-Instanz:** Zeiten gemeldet um 15:53 Uhr.
 
+### 4 A, Rest3: OLT, OLH-G40, OL und BSL (21 Produkte)
+
+- **Umfang:** 35 Metaobjekte, 300 Werte:
+  - OLT (7 Produkte, alle aktiv): Set `olt`, 5 Blöcke (b1, b2, r1, r2, r3), 3 Fragen; 9 Metaobjekte, 78 Werte.
+  - OLH-G40 (5 Produkte, alle aktiv): Set `olh-g40`, 5 Blöcke, 3 Fragen; 9 Metaobjekte, 78 Werte.
+  - OL (hp-ol-25 aktiv, hp-ol-15, hp-ol-15-g und hp-ol-100 Entwurf): Set `ol`, 3 Blöcke (b1, b2, r1), 3 Fragen;
+    7 Metaobjekte, 60 Werte. Die Blöcke r2 und r3 sind `ola-g40-r2` und `ola-g40-r3` aus Hero7a.
+  - BSL (4 Produkte, alle aktiv): Set `bsl`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+- **Alt-Felder:** 54 Werte wörtlich aus den Listen der Asset-Instanz, keine eigenen. Der Alt-Text von `ol-b2` steht nur
+  in `alt_uebersetzung_hero7.csv`; für OL habe ich deshalb `alt_uebersetzung_rest3.csv` und `…_hero7.csv`
+  zusammengeführt (vorher geprüft: gleicher DE-Text hat in beiden Listen denselben Wortlaut).
+- **Glossar:** Abschnitt 8 um Rest3 ergänzt (Pergolabalken, Gartentreppe, Lorbeerbäumchen, Carport, First,
+  Kieseinfahrt, Wintergarten, Tannengirlande, Fensterbank, Nachttisch u. a.). 17 DE-Texte waren schon aus anderen
+  Familien übersetzt und haben denselben Wortlaut.
+- **Pflege:** `kat-christmas-tree-lights` (hp-olt-100 bis -400, vom 10.12.) und `kat-led` (die übrigen, vom 11.12.
+  11:22 Uhr) sind aktuell und nicht veraltet. Nicht angefasst, die Storefront prüft sie mit. Zu `kat-led` siehe Befunde.
+- **Vorher:** ES, FR und IT an allen 35 Metaobjekten leer, gelesen um 15:57 Uhr und direkt vor dem Schreiben erneut.
+  Rückwege: `uebersetzung-olt-rueckweg.json`, `-olhg40-`, `-ol-` und `-bsl-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien.
+- **Geschrieben** je Familie in einem Teil, keine `userErrors`:
+  - OLT 16:03:24 bis 16:03:27 Uhr (9 Metaobjekte, 78 Werte);
+  - OLH-G40 16:04:41 bis 16:04:44 Uhr (9, 78);
+  - OL 16:05:40 bis 16:05:42 Uhr (7, 60);
+  - BSL 16:07:06 bis 16:07:09 Uhr (10, 84).
+- **Gegenlesung 16:09 Uhr:** 39 Ressourcen einschließlich der beiden Pflege-Einträge und `ola-g40-r2/r3`. 300 von 300
+  gleich Soll, keine veraltet, DE-Digests unverändert. Die vier nur geprüften Ressourcen haben ihre alten Zeitstempel.
+- **Storefront 16:09 bis 16:13 Uhr:** 56 von 56 Seiten bestanden: hp-olt-100, hp-olt-600, hp-olh-g40-15,
+  hp-olh-g40-50, hp-ol-25, hp-bsl-100-1p und hp-bsl-50-1p, je DE, ES, FR und IT bei 1440 und 390. Je Seite 22 bis
+  26 Texte und 5 Alt-Texte, einschließlich Pflege-Text. Am Bild OLT FR mobil nachgesehen: Umbrüche sauber, ’ in
+  meinen Texten. Die geraden Apostrophe in „Toutes les données en un coup d'œil“ und „Modes d'éclairage“ stehen in
+  Theme-Texten und technischen Bezeichnungen, nicht in den Metaobjekten.
+- **Asset-Instanz:** Zeiten gemeldet um 16:10 Uhr. Ihre Lesung w6m (16:10:35 bis 16:10:54 Uhr) ist ohne Befund:
+  300 Werte, 54 von 54 Alt-Texten aus ihren Listen, keine DE- oder EN-Änderung.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -345,10 +379,36 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     an hp-ol-s11-25, -30, -50 und hp-ol-st38-25 „Lucchetta da esterno“, an den anderen „Catena di luci da esterno“.
   - **OL-ST38, ES:** Die Titel von hp-ol-st38-15 und -25 sagen „exterior“ ohne „de“, der Produkttyp „Guirnalda de luces
     exterior“.
+  - **ISL** (Hinweis der Asset-Instanz, 16 Uhr):
+    - ES-Titel schreiben es uneinheitlich: „de lluvia de hielo“, „Lluvia de Hielo“, „efecto lluvia de hielo“.
+    - FR: „Pluie de Glace“ neben „Pluie de glace“.
+    - IT-Produkttyp: „con effetto“ neben „effetto“.
+  - **OLA-G40:** Der ES-Titel von hp-ola-g40-42-eu sagt „exterior“ ohne „de“, der ES-Produkttyp „Guirnalda de luces
+    exterior“. Der IT-Produkttyp an -27 und -42 lautet „Lucchetta da esterno“.
+  - **OLS-G40:**
+    - Der ES-Produkttyp lautet „Guirnalda de luces solares“ (Mehrzahl), der Titel sagt „solar“.
+    - IT-Titel: einmal „luce bianca calda“, sonst „bianco caldo“.
+    - Der IT-Produkttyp lautet „Catena di luci solari“, der Titel „Catena luminosa solare“.
+  - **RGB:**
+    - Die ES-Titel von rgb-200 und rgb-300 schreiben „LEDs“.
+    - Der FR-Produkttyp von rgb-300 sagt „RVB“.
+    - Der IT-Produkttyp von rgb-200 lautet „Luccicante RGB smart“.
+    - Der IT-Titel von rgb-500 sagt „intelligente“, die anderen „smart“.
 - **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
   und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
   Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen
   der geänderten Felder neu geschrieben werden (sie werden sonst veraltet).
+- **OLT, Zahl der Längen im DE-Text:** `olt-b2` sagt „Neun Längen“ und „von 10 m mit 100 LEDs bis 100 m mit 1000 LEDs“,
+  `olt-frage-1` zählt neun Längen auf (10, 15, 20, 30, 40, 50, 60, 80 und 100 m). Im Shop gibt es sieben OLT-Produkte
+  (hp-olt-100, -150, -200, -300-eu, -400, -600, -800), es fehlen 50 m und 100 m. Wörtlich übersetzt; bitte Leon oder
+  Daniel entscheiden, ob der Text oder das Sortiment gilt.
+- **OL, Set für mehrere Längen:** Das Set `ol` hängt an hp-ol-25 (aktiv) und an den Entwürfen hp-ol-15, hp-ol-15-g und
+  hp-ol-100. Seine Texte nennen fest 25 Birnen auf 12 m und 15 m Gesamtlänge (`ol-b1`, `ol-b2`). Für hp-ol-25 stimmt
+  das. Werden die Entwürfe aktiv, zeigen sie dieselben Zahlen. `ol-frage-1` („15, 25, 75 oder 100 Birnen“) hängt nur
+  an den Entwürfen.
+- **Pflege `kat-led`, Semikolon:** Der Eintrag (11.12. 11:22 Uhr, vermutlich Daniel) hat in ES, FR und IT an derselben
+  Stelle ein Semikolon („accesible; si funciona con pilas“), der DE-Text hat dort ein Komma. Sonst ohne Befund. Nach
+  unserer Glossar-Regel wäre es ein Komma oder Punkt. Nicht angefasst, weil es Daniels Stand ist.
 - **Theme-Texte der Feature-Blöcke (`heipard.blocks.*`) in ES, FR und IT.** Sie stehen nicht in Daniels Liste vom
   6.12., deshalb habe ich sie nicht geändert (Abschnitt 4 B erlaubt nur die Schlüssel der Liste). Sichtbar auf der
   Storefront, gesehen am 11.12. um 15:40 Uhr an hp-vit-586l-eu-1 FR:
