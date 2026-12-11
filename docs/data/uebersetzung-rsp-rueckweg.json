@@ -1,0 +1,180 @@
+{
+ "familie": "RSP",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 17:52 Uhr",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481782628685",
+   "handle": "rsp",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779548493",
+   "handle": "rsp-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/487032095053",
+   "handle": "rsp-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779581261",
+   "handle": "rsp-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368376141",
+   "handle": "rsp-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368408909",
+   "handle": "rsp-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481769652557",
+   "handle": "rsp-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481769685325",
+   "handle": "rsp-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481769718093",
+   "handle": "rsp-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481769750861",
+   "handle": "rsp-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509432141",
+   "handle": "kat-weihnachtsbaum",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Monta las partes del árbol de abajo arriba: las uniones encajan solas, sin necesidad de forzar. Conecta las luces en las conexiones entre los segmentos y después lleva el cable de alimentación desde la base hasta la fuente. Enciéndelo una vez antes de decorarlo y abre todas las ramas.\nPara desmontarlo, sigue el orden inverso: separa los segmentos uno a uno y pliega las ramas. Guárdalo en un lugar seco, en su embalaje original o en una bolsa para árbol; las luces se quedan en el árbol.",
+     "translatableContentDigest": "c88af2981dc1c0c676a212bf279379a96d4104544877a68bc5aeff5167632a48"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Assemble les parties du sapin de bas en haut : les raccords s'emboîtent tout seuls, inutile de forcer. Branche les lumières aux connecteurs entre les segments, puis fais passer le câble d'alimentation depuis le pied jusqu'au bloc d'alimentation. Allume-le une fois avant de le décorer et déploie toutes les branches.\nPour le démonter, procède dans l'ordre inverse : sépare les segments un par un et replie les branches. Range-le au sec dans l'emballage d'origine ou dans une housse à sapin ; les lumières restent sur le sapin.",
+     "translatableContentDigest": "c88af2981dc1c0c676a212bf279379a96d4104544877a68bc5aeff5167632a48"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Assembla le parti dell'albero dal basso verso l'alto: gli innesti si incastrano da soli, senza forzare. Collega le luci ai connettori tra i segmenti, poi porta il cavo di alimentazione dalla base all'alimentatore. Accendilo una volta prima di decorarlo e apri tutti i rami.\nPer smontarlo procedi in ordine inverso: separa i segmenti uno alla volta e richiudi i rami. Conservalo all'asciutto nella confezione originale o in una sacca per albero; le luci restano sull'albero.",
+     "translatableContentDigest": "c88af2981dc1c0c676a212bf279379a96d4104544877a68bc5aeff5167632a48"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

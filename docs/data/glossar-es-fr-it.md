@@ -471,3 +471,66 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
 - **Pflege `kat-kunstbaum`:** neu in ES, FR und IT. Die BAUM-Produkte tragen `kat-kunstbaum` und
   `kat-weihnachtsbaum`; das Theme nimmt alphabetisch `kat-kunstbaum`.
 - **Nur geprüft, nicht geschrieben:** Pflege `kat-motif` (11.12. 16:31 Uhr, unverändert).
+
+### Rest8: DLM, DNM, OLS-A60, OLS-S17 (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Halloween-Lichterkette | guirnalda de luces (LED) de Halloween | guirlande lumineuse (LED) d’Halloween | catena luminosa (LED) per Halloween |
+| Kürbis | calabaza | citrouille | zucca |
+| trockenes Laub | hojas secas | feuilles mortes | foglie secche |
+| (Kugel-)Konifere im Kübel | conífera (redonda) en maceta | conifère (arrondi) en pot | conifera (tonda) in vaso |
+| Dachterrasse | terraza en azotea, im Fließtext auch „terraza de la azotea“ | toit-terrasse | terrazza sul tetto |
+| Holzdeck | tarima de madera | terrasse en bois | pedana in legno |
+| Gartenlaube | glorieta | tonnelle | pergolato |
+| Gartenpavillon | cenador de jardín | pavillon de jardin | gazebo da giardino |
+| Bootssteg | embarcadero | ponton | pontile |
+
+- **IP67-Satz** nach dem Muster von IP44 und IP68: „Con protección IP67, … es estanca al polvo y está protegida contra
+  la inmersión temporal“, „Avec son indice IP67, … est étanche à la poussière et protégé contre l’immersion
+  temporaire“, „Con grado di protezione IP67, … è a tenuta di polvere e protetta dall'immersione temporanea“.
+- **Lichterkette in IT** immer „catena luminosa“, nie „Lucchetta“ oder „Catena di luci“ (Abschnitt 5). Die
+  abweichenden IT-Titel und Produkttypen dieser Familien stehen als Befund im Bericht.
+- **Begriffe aus den Alt-Texten der Asset-Instanz:** Halloween-Lichterkette, Kugelkonifere im Kübel, Dachterrasse,
+  Holzdeck, Gartenlaube, Gartenpavillon und Bootssteg folgen `alt_uebersetzung_rest8.csv` (abgestimmt 17:55 Uhr).
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-led` (Daniel, 11:22 Uhr), `kat-net` (15:51 Uhr), `kat-solar`.
+
+### Rest9: RCT, RFM, RIT, RNM (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Partytisch | mesa de fiesta | table de fête | tavolo da festa |
+| Jugendzimmer | habitación juvenil | chambre d’adolescent | camera di un ragazzo |
+| Balkonfenster | ventana del balcón | fenêtre du balcon | finestra del balcone |
+| Gartentor | puerta del jardín | portail du jardin | cancello del giardino |
+| Lichtband (viele dichte LEDs) | franja de luz | ruban de lumière | striscia di luce |
+
+- **Sonst keine neuen Fachbegriffe.** Lichtervorhang, Cluster, Eisregen, Lichternetz, Stränge, Dachkante, Regenrinne,
+  Gartenhaus, Geländer, Pergola-Dach, Hecke und Strauch stehen schon oben und sind gleich übernommen.
+- **Kicker „Gegen Spritzwasser“** ohne IP44 im Kicker; der IP44-Satz steht im Fließtext darunter. Die Prüfung zählt
+  solche Kicker nicht als fehlenden IP44-Satz.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-curtain` (15:49 Uhr), `kat-led`, `kat-icicle` (15:35 Uhr),
+  `kat-net` (15:51 Uhr).
+
+### Rest10: RSP, RTM, TPM (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Lichterkegel | cono de luz | cône lumineux | cono luminoso |
+| Lichterbaum (der Kegel) | árbol de luces | arbre lumineux | albero luminoso |
+| Erdspieß (am Kegel) | estaca | piquet | picchetto |
+| Erdanker | anclajes de suelo | ancrages au sol | ancoraggi a terra |
+| Holztreppe | escalera de madera | escalier en bois | scala di legno |
+| Innentreppe, Geländer (Alt-Texte) | barandilla | rambarde | ringhiera |
+| dicke Girlande (Alt-Texte) | festón grueso | gros feston | festone spesso |
+
+- **Flur und Eingang im selben Satz** (`rsp-r3`): ES „recibidor“ und „entrada“, FR „entrée“ und „hall“, IT „corridoio“
+  und „ingresso“, damit kein Wort doppelt steht. Allein bleibt Flur „recibidor“, „entrée“, „ingresso“ (Rest7).
+- **Ring, Wipfel, Veranda, Heiligabend, Kaminsims, Vorgarten und LED-Baummantel** wie in den Abschnitten oben.
+- **Pflege `kat-weihnachtsbaum`:** neu geschrieben. Die Übersetzung vom 27.11. war veraltet (der DE-Text beschreibt
+  seit 04.12. den Lichterkegel), in FR geduzt und mit Netzteil und Aufbau eines Kunstbaums. Die alten Werte stehen im
+  Rückweg `uebersetzung-rsp-rueckweg.json`. Den Eintrag nutzen nur Produkte mit `kat-weihnachtsbaum` ohne
+  `kat-kunstbaum` (RSP, später RMP).
+- **TPM:** Die Alts der Blöcke `tpm-b1` und `tpm-b2` sind eigene Übersetzungen nach diesem Glossar, sie stehen nicht in
+  der Asset-Liste. Der Alt von `tpm-b1` hat denselben DE-Text wie `ctl-b1` und lautet deshalb wörtlich wie dort.
+  Nur geprüft, nicht geschrieben: die CTL-Blöcke `ctl-r2` und `ctl-r3` (14:40 Uhr) und `kat-led`.

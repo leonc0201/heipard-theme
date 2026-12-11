@@ -1,12 +1,14 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 17:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 18:37 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
 überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
-BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB), Rest6 (CL, SCWL, U20, WWF) und Rest7
-(BAUM-PEC, BAUM-PVC, BSM, BSX, DGM) sind geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für
-den 11.12. liegt vor. Als Nächstes die Einzelfamilien (DLM, DNM, OLS-A60, OLS-S17, RCT und weitere). Offen für Leon:
-die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
+BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB), Rest6 (CL, SCWL, U20, WWF), Rest7
+(BAUM-PEC, BAUM-PVC, BSM, BSX, DGM), Rest8 (DLM, DNM, OLS-A60, OLS-S17), Rest9 (RCT, RFM, RIT, RNM) und Rest10 (RSP,
+RTM, TPM) sind geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als
+Nächstes die übrigen Familien (UCP, UCT, VAM, VLM, DPM, DPT, OLS-S11, OLS-ST38, RMP, RPM, FSF, FXF), sobald die
+Alt-Liste rest9 der Asset-Instanz da ist. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde
+(Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -478,6 +480,93 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   Metaobjekten, kein alter Wert überschrieben, nichts veraltet, keine DE- oder EN-Änderung, 81 Alts wörtlich aus ihrer
   Liste, Steuerwerte ohne Abweichung. Den leeren `feature_b2` nimmt sie als Hinweis in ihren Bericht auf.
 
+### 4 A, Rest8: DLM, DNM, OLS-A60 und OLS-S17 (4 Produkte)
+
+- **Umfang:** 40 Metaobjekte, 336 Werte. Je Familie ein Set, 5 Blöcke und 4 Fragen, also 10 Metaobjekte mit 84 Werten:
+  DLM (hp-dlm-100h), DNM (hp-dnm-208), OLS-A60 (hp-ols-a60-16-eu) und OLS-S17 (hp-ols-s17-16-eu). Jede Familie hat
+  genau ein aktives Produkt (am Set über `referencedBy` gelesen), an OLS-S17 hängt dazu der Entwurf hp-ols-s17-16.
+- **Alt-Felder:** 60 Werte wörtlich aus `alt_uebersetzung_rest8.csv` der Asset-Instanz (die Liste deckt Rest8 bis
+  Rest10 ab), keine eigenen.
+- **Glossar:** Abschnitt Rest8 ergänzt (Halloween-Lichterkette, Kürbis, Konifere im Kübel, Dachterrasse, Holzdeck,
+  Gartenlaube, Gartenpavillon, Bootssteg, IP67-Satz). Die Ortsbegriffe sind um 17:55 Uhr mit der Asset-Instanz
+  abgestimmt, damit Alt-Texte und Fließtexte gleich lauten.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-led` (Daniel, 11:22 Uhr), `kat-net` (15:51 Uhr), `kat-solar`.
+- **Vorher:** ES, FR und IT an allen 40 Metaobjekten leer. Gelesen um 17:39 Uhr und direkt vor dem Schreiben um
+  17:59 Uhr erneut (336 Werte, DE-Digests unverändert). Rückwege: `uebersetzung-dlm-rueckweg.json`, `-dnm-`, `-olsa60-`
+  und `-olss17-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien.
+- **Geschrieben** je Familie in zwei Teilen (51 und 33 Werte), keine `userErrors`: DLM 18:00:15 und 18:00:51 Uhr, DNM
+  18:01:45, 18:02:00 und 18:02:58 Uhr, OLS-A60 18:03:57 und 18:04:36 Uhr, OLS-S17 18:05:29 und 18:06:06 Uhr.
+  - **DNM Teil 1 kam unvollständig an.** Beim Übertragen der Werte in den Aufruf fehlten die drei Alt-Werte von
+    `dnm-w1`, Shopify hat 48 von 51 bestätigt. Um 18:02:00 Uhr habe ich die drei Werte nachgeschrieben. Seitdem
+    vergleicht ein Skript jeden gesendeten Aufruf aus dem Protokoll mit dem Plan, bevor der nächste rausgeht
+    (Rest8 ab DNM Teil 2, Rest9 und Rest10 vollständig: jeweils 0 Abweichungen).
+  - **Shop-Prüfung bei DLM Teil 1** lief im selben Schritt wie das Schreiben, nicht davor. Die Lesung um 17:59 Uhr hatte
+    „HeiPard“ ergeben. Ab DLM Teil 2 kommt die Abfrage immer einzeln vor jedem Schreibaufruf.
+- **Gegenlesung 18:06 Uhr:** 336 von 336 gleich Soll, keine veraltet, keine Digest-Abweichung.
+- **Storefront 18:07 bis 18:09 Uhr:** 32 von 32 Seiten bestanden: alle vier Produkte, je DE, ES, FR und IT bei 1440 und
+  390, je Seite 26 Texte und 5 Alt-Texte. `kat-solar` ist an der OLS-A60-Seite mitgeprüft, OLS-S17 zeigt denselben
+  Eintrag. Am Bild DLM FR mobil und OLS-S17 IT Desktop nachgesehen: Umbrüche sauber, Texte lesbar.
+- **Asset-Instanz:** Rest8 um 18:06 Uhr gemeldet. Ihre Wache w10 (18:15 bis 18:20 Uhr) deckt Rest8 und Rest9 ab und ist
+  ohne Befund, siehe Rest9.
+
+### 4 A, Rest9: RCT, RFM, RIT und RNM (4 Produkte)
+
+- **Umfang:** 40 Metaobjekte, 336 Werte, je Familie 10 Metaobjekte mit 84 Werten: RCT (hp-rct-400), RFM (hp-rfm-600),
+  RIT (hp-rit-280) und RNM (hp-rnm-200). Jede Familie hat genau ein aktives Produkt.
+- **Alt-Felder:** 60 Werte wörtlich aus `alt_uebersetzung_rest8.csv`, keine eigenen.
+- **Glossar:** Abschnitt Rest9 ergänzt (Partytisch, Jugendzimmer, Balkonfenster, Gartentor, Lichtband). Die übrigen
+  Begriffe standen schon im Glossar.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-curtain` (15:49 Uhr), `kat-led`, `kat-icicle` (15:35 Uhr), `kat-net`.
+- **Vorher:** ES, FR und IT an allen 40 Metaobjekten leer. Gelesen um 17:48 Uhr und direkt vor dem Schreiben um
+  18:09:52 Uhr erneut (336 Werte, DE-Digests unverändert). Rückwege: `uebersetzung-rct-rueckweg.json`, `-rfm-`, `-rit-`
+  und `-rnm-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien. Die Prüfung zählt seit heute Kicker wie „Gegen
+  Spritzwasser“ (`rfm-r1`) nicht mehr als fehlenden IP44-Satz; der Satz steht im Fließtext darunter.
+- **Geschrieben** je Familie in zwei Teilen (51 und 33 Werte), keine `userErrors`, gesendet jeweils gleich Plan: RCT
+  18:10:49 und 18:11:27 Uhr, RFM 18:12:23 und 18:13:02 Uhr, RIT 18:13:56 und 18:14:36 Uhr, RNM 18:15:31 und 18:16:10 Uhr.
+- **Gegenlesung 18:19 Uhr:** 336 von 336 gleich Soll, keine veraltet.
+- **Storefront 18:20 bis 18:22 Uhr:** 32 von 32 Seiten bestanden, je Seite 26 Texte und 5 Alt-Texte. Am Bild RNM IT mobil
+  und RCT ES Desktop nachgesehen: ohne Befund.
+- **Asset-Instanz:** Rest9 um 18:18 Uhr gemeldet. In der Meldung standen zunächst auch die Pflege-Einträge der vier
+  Familien als geschrieben; das war falsch und ist eine Minute später richtiggestellt. Ihre Wache w10 (18:15 bis
+  18:20 Uhr, Metaobjekte nach meinem letzten Wert gelesen) ist ohne Befund: 672 neue Werte auf 80 Metaobjekten (Rest8
+  und Rest9), kein alter Wert überschrieben, keiner veraltet, keiner gleich DE, keine DE- oder EN-Änderung, die 120
+  Block-Alts gleich ihrer Liste, Steuerwerte ohne Abweichung, Translate & Adapt hat nichts überschrieben.
+
+### 4 A, Rest10: RSP, RTM und TPM (3 Produkte)
+
+- **Umfang:** 27 Metaobjekte, 222 Werte. Jede Familie hat genau ein aktives Produkt:
+  - RSP (hp-rsp-180, Lichterkegel): Set `rsp`, 5 Blöcke, 4 Fragen, Pflege `kat-weihnachtsbaum`; 11 Metaobjekte, 87 Werte.
+  - RTM (hp-rtm-400): Set `rtm`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+  - TPM (hp-tpm-400-eu-1): Set `tpm`, Blöcke `tpm-b1`, `tpm-b2`, `tpm-r1`, 2 Fragen; 6 Metaobjekte, 51 Werte. Die Szenen
+    R2 und R3 nutzt TPM von CTL (`ctl-r2`, `ctl-r3`, 14:40 Uhr), sie sind nur geprüft.
+- **Alt-Felder:** 33 Werte wörtlich aus `alt_uebersetzung_rest8.csv`. Dazu 6 eigene für `tpm-b1` und `tpm-b2`, die nicht
+  auf ihrer Liste stehen. Die Datei-Alts der CTL-Bilder an TPM hat die Asset-Instanz um 14:28 Uhr übersetzt; die
+  Storefront zeigt an den Blöcken die Alts der Metaobjekte.
+- **Pflege `kat-weihnachtsbaum`:** neu geschrieben. Die Übersetzung vom 27.11. war veraltet: Der DE-Text beschreibt
+  seit 04.12. den Lichterkegel, die alte Übersetzung den Aufbau eines Kunstbaums mit Netzteil, in FR geduzt. Die alten
+  Werte stehen im Rückweg `uebersetzung-rsp-rueckweg.json`. PEC und PVC tragen dazu `kat-kunstbaum` und zeigen diesen.
+- **Glossar:** Abschnitt Rest10 ergänzt (Lichterkegel, Lichterbaum, Erdspieß, Erdanker, Holztreppe, Geländer, dicke
+  Girlande, Flur und Eingang im selben Satz).
+- **Nur geprüft, nicht geschrieben:** `kat-led` (an RTM und TPM), `ctl-r2`, `ctl-r3`.
+- **Vorher:** ES, FR und IT leer außer `kat-weihnachtsbaum`. Gelesen um 17:52 Uhr und direkt vor dem Schreiben um
+  18:23:51 Uhr erneut (222 Werte, DE-Digests unverändert). Rückwege: `uebersetzung-rsp-rueckweg.json`, `-rtm-` und
+  `-tpm-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen drei Familien.
+- **Geschrieben** in je zwei Teilen, keine `userErrors`, gesendet jeweils gleich Plan: RSP 18:25:20 und 18:25:55 Uhr
+  (60 und 27 Werte), RTM 18:26:49 und 18:27:29 Uhr (51 und 33), TPM 18:28:09 und 18:28:36 Uhr (30 und 21).
+- **Gegenlesung 18:29 Uhr:** 222 von 222 gleich Soll, keine veraltet.
+- **Storefront 18:29 bis 18:31 Uhr:** 24 von 24 Seiten bestanden, je Seite 18 bis 26 Texte und 5 Alt-Texte, an RSP
+  einschließlich der neuen Pflege. Am Bild RSP FR mobil und TPM IT Desktop nachgesehen: ohne Befund an den Texten.
+- **Asset-Instanz:** Rest10 um 18:31 Uhr gemeldet. Ihre Wache w11m (18:32 Uhr, alle 630 Metaobjekte) ist ohne Befund:
+  222 neue Werte auf 27 Metaobjekten, keiner veraltet, keiner gleich DE, keine DE- oder EN-Änderung, die alte Pflege
+  `kat-weihnachtsbaum` ersetzt, Steuerfelder ohne Abweichung, 37 Alts wörtlich wie ihre Listen.
+  - Ihr Hinweis: Der DE-Alt von `tpm-b1` ist wortgleich mit dem von `ctl-b1`, meine ES- und FR-Fassung wich leicht von
+    der an `ctl-b1` ab („con la guirnalda“, „dans le salon“). Beide passen zum Glossar. Weil gleicher DE-Text sonst
+    überall gleich übersetzt ist, habe ich um 18:33:55 Uhr ES und FR an `ctl-b1` angeglichen (2 Werte, Shop direkt
+    davor gelesen, keine `userErrors`). Die Liste `uebersetzung-tpm.csv` nennt es in der Spalte Quelle.
+
 ### 4 C, Stichprobe 11.12.
 
 - `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages (22 Familien),
@@ -567,6 +656,28 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - BSM und BSX, IT: Die Titel sagen „Decorazione appesa a LED“, die Produkttypen „Decorazione LED da appendere a
       forma di cervo“ bzw. „Decorazione a sospensione LED a forma di stella“.
     - BSM und BSX, ES: Der BSX-Titel schreibt „Estrella“ groß, der BSM-Titel „ciervo“ klein.
+  - **Rest8 bis Rest10** (eigene Lesung am 11.12. um 18:35 Uhr):
+    - RSP, IT: Der Titel lautet „HeiPard Faretto RGB intelligente 1,8 m o 2,5 m“ (Strahler, Marke vorn), der
+      Produkttyp „Faro RGB intelligente“ (Scheinwerfer). Nach Glossar „Cono luminoso“.
+    - RNM, FR: Der Titel sagt „Guirlande lumineuse intelligente RGB“, der Produkttyp „Réseau lumineux RVB intelligent“,
+      der Text „filet“. Nach Glossar „Filet lumineux“. Der FR-Meta-Titel stellt die Marke vorn („HeiPard Filet
+      lumineux …“).
+    - IT-Produkttypen: DLM „Lucchetta luminosa di Halloween“, RIT „Luce a catena RGB intelligente …“, RTM „Luce
+      natalizia intelligente …“, DNM „Rete di luci LED“ (Titel „Rete luminosa“), TPM „Catena di luci per albero“
+      (Titel „Catena luminosa da albero“).
+    - OLS-A60 und OLS-S17, IT: A60 sagt im Titel und Produkttyp „Catena di luci solari“, im Meta-Titel „Catena luminosa
+      solare“. S17 genau umgekehrt.
+    - ES-Titel mit „LEDs“: RFM („600 LEDs“, dazu „con App“ groß), RNM („200 LEDs“).
+    - FR-Titel von DLM mit geradem Apostroph („d'Halloween“).
+    - Produktbeschreibungen (Translate & Adapt, nicht neu geschrieben): DLM FR duzt („Tu peux choisir“, „Tu peux
+      raccorder“), RTM IT „la spegnimento automatico“ statt „lo spegnimento“, RIT und RNM ES „LEDs“.
+  - **Kommende Familien** (Hinweise der Asset-Instanz zu ihrer Liste rest9, gelesen 11.12.):
+    - hp-rmp-180: FR-Produkttyp „Phare à LED“ und IT „Faro a LED“, die Titel sagen „Colonne lumineuse LED“ und „Torre
+      luminosa a LED“. Der FR-Titel hat einen geraden Apostroph.
+    - hp-fxf-001, ES: „HeiPard reno LED con trineo y 180 LEDs“.
+    - hp-vam-400l-eu-1, hp-vlm-100l, hp-dpm-300 und hp-dpt-300: ES-Produkttyp „Cadena de luces“.
+    - hp-dpt-300, FR: „sur rouleau“ neben „bobine“.
+    - hp-ols-s11-16 und hp-ols-st38-16, IT: „Catena di luci solari“.
 - **BSM, Alt-Text am Block `bsm-r1` (DE):** „Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand …“.
   Das Produkt ist der Hirsch (LED-Hängedeko Hirsch), alle anderen Texte der Familie sagen Hirsch. Die Übersetzung folgt
   dem DE-Text der Asset-Liste (reno, renne, renna). Alt-Texte gehören der Asset-Instanz, an sie gemeldet.
@@ -605,6 +716,9 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     batterie / Scatola batterie“ statt „Caja de pilas / Boîtier à piles / Vano batterie“, FR „Matériel“ statt
     „Matériau“, `nachweise.voltage_low` ES „tensión de seguridad“ und FR „de basse tension“ statt „muy baja tensión“ und
     „très basse tension“, FR `nachweise.ce_text` „Par ce faisant“.
+  - FR `technik.title` „Toutes les données en un coup d'œil“ mit geradem Apostroph (ebenso „L'essentiel en un coup
+    d'œil“ in `locales/fr.json`, Zeile 774). FR `technik.rows.erdspiess` „Pieu de terre“, nach Glossar „Piquet“.
+    Gesehen am 11.12. auf der Storefront bei Rest10.
 
   Bitte Leon entscheiden, ob ich diese Schlüssel mit Abschnitt 4 B korrigieren darf.
 - **VIT 864L ist Entwurf** (hp-vit-864l-eu-1). Die Texte von `vit-864l` und `vit-schieber-864l` sind übersetzt, auf der
