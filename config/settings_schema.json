@@ -48,6 +48,12 @@
         "content": "Eine Quelle für den Fuß jeder Seite und die Seite Hilfe & Kontakt (heipard.com/help). Die Servicezeiten stehen in den Sprachdateien (heipard.kontakt.zeiten), damit sie übersetzt werden können."
       },
       {
+        "type": "page",
+        "id": "kontakt_seite",
+        "label": "Seite Hilfe & Kontakt",
+        "info": "Wird im Fuß über Mail und Telefon verlinkt. Leer = Seite mit dem Handle contact."
+      },
+      {
         "type": "text",
         "id": "kontakt_email_support",
         "label": "E-Mail Support",

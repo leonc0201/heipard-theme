@@ -37,6 +37,8 @@
       {%- if section.settings.categories_menu != blank -%}
         <ul class="heipard-footer__links">
           {%- for link in section.settings.categories_menu.links -%}
+            {%- comment -%} Seitenlinks (z. B. „Hilfe & Kontakt“ im Hauptmenü) sind keine Kategorien, sie stehen in der Spalte Kontakt. {%- endcomment -%}
+            {%- if link.type == 'page_link' -%}{%- continue -%}{%- endif -%}
             <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
           {%- endfor -%}
         </ul>
@@ -46,6 +48,25 @@
     <div class="heipard-footer__col">
       <h4 class="heipard-footer__heading">{{ section.settings.service_heading | escape }}</h4>
       <ul class="heipard-footer__links heipard-footer__contact">
+        {%- comment -%}
+          Link „Hilfe & Kontakt“ über Mail und Telefon (Teil W, 2.2). Quelle wie die übrigen Kontaktangaben:
+          Theme-Einstellungen „Kontakt“, Feld kontakt_seite; leer = Seite mit dem Handle contact.
+          page.url trägt den Sprachpfad (/es/pages/contact usw.).
+        {%- endcomment -%}
+        {%- liquid
+          assign hilfe_seite = settings.kontakt_seite
+          if hilfe_seite == blank
+            assign hilfe_seite = pages['contact']
+          endif
+        -%}
+        {%- if hilfe_seite.url != blank -%}
+          <li class="heipard-footer__contact-row heipard-footer__contact-row--hilfe">
+            <span class="heipard-footer__contact-icon" aria-hidden="true">
+              {{- 'icon-help.svg' | inline_asset_content -}}
+            </span>
+            <span><a href="{{ hilfe_seite.url }}">{{ 'heipard.footer.help_contact' | t }}</a></span>
+          </li>
+        {%- endif -%}
         {%- if section.settings.service_email_business != blank -%}
           <li class="heipard-footer__contact-row">
             <span class="heipard-footer__contact-icon" aria-hidden="true">
