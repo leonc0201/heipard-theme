@@ -1,0 +1,174 @@
+{
+ "familie": "BLT",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 15:22 Uhr, vor dem Schreiben erneut geprüft",
+ "vorher": "an allen Feldern ES, FR und IT ohne Übersetzung",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974756685",
+   "handle": "blt",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972266317",
+   "handle": "blt-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972299085",
+   "handle": "blt-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972364621",
+   "handle": "blt-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500364247373",
+   "handle": "blt-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500364280141",
+   "handle": "blt-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823189325",
+   "handle": "blt-schieber",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823353165",
+   "handle": "blt-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439947952461",
+   "handle": "blt-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439947985229",
+   "handle": "blt-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948017997",
+   "handle": "blt-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948050765",
+   "handle": "blt-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  }
+ ]
+}

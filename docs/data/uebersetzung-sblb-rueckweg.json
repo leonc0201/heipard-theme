@@ -1,0 +1,207 @@
+{
+ "familie": "SBLB",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 15:22 Uhr, vor dem Schreiben erneut geprüft",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974887757",
+   "handle": "sblb",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972626765",
+   "handle": "sblb-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972692301",
+   "handle": "sblb-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972725069",
+   "handle": "sblb-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439972757837",
+   "handle": "sblb-kennzahl",
+   "translationKeys": [
+    "body"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368507213",
+   "handle": "sblb-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368539981",
+   "handle": "sblb-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823123789",
+   "handle": "sblb-schieber",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823484237",
+   "handle": "sblb-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948869965",
+   "handle": "sblb-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948902733",
+   "handle": "sblb-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948935501",
+   "handle": "sblb-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948968269",
+   "handle": "sblb-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509366605",
+   "handle": "kat-solar",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Le panneau solaire a besoin de soleil : pose-le ou plante-le à un endroit qui reçoit la lumière directe le plus longtemps possible dans la journée, pas sous un avant-toit ou du feuillage. Le câble entre le panneau et la guirlande te laisse de la marge pour placer le panneau à l'endroit le plus lumineux, même si la guirlande est à l'ombre. Avant la première utilisation, laisse le panneau se charger une journée entière.\nLa durée d'éclairage dépend de la météo : après des journées grises, la guirlande brille moins longtemps. Essuie de temps en temps le panneau avec un chiffon humide, car la poussière et le pollen réduisent la charge. En hiver ou en cas de pause prolongée, décroche la guirlande, range-la au sec et éteins le panneau avec son interrupteur.",
+     "translatableContentDigest": "5ab7603894323c2057b0a6566ad4dd77c637c628ba4b427b67c8762f59449972"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

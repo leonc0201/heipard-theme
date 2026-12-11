@@ -1,0 +1,249 @@
+{
+ "familie": "VIT",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 15:22 Uhr, vor dem Schreiben erneut geprüft",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974625613",
+   "handle": "vit-864l",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439974658381",
+   "handle": "vit-586l",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969677645",
+   "handle": "vit-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969710413",
+   "handle": "vit-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969743181",
+   "handle": "vit-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368834893",
+   "handle": "vit-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500368867661",
+   "handle": "vit-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969808717",
+   "handle": "vit-schieber-864l",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969841485",
+   "handle": "vit-schieber-586l",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823713613",
+   "handle": "vit-sticky",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969874253",
+   "handle": "vit-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439949001037",
+   "handle": "vit-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439949033805",
+   "handle": "vit-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439949066573",
+   "handle": "vit-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439949099341",
+   "handle": "vit-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509333837",
+   "handle": "kat-icicle",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Fija el cable principal a lo largo del borde del tejado, el canalón, la barandilla del balcón o el marco de la ventana, con clips para canalón o ganchos a intervalos regulares para que no se combe. Las estalactitas quedan así colgando libremente. Enciende la guirnalda una vez antes de fijarla: así puedes comprobar el recorrido antes de dejarlo todo sujeto.\nLleva el cable de alimentación por la fachada hasta el enchufe o la fuente de alimentación y mantén la conexión seca. Al acabar la temporada, junta las estalactitas, enrolla el cable principal a su alrededor y guárdala en un lugar seco.\nSi la guirnalda es apta para exterior lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "8289d6185a7d23b307931e97d0db057c891569762832bbaf2dfeb71f891cf067"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Fixe le câble principal le long du bord du toit, de la gouttière, de la rambarde du balcon ou du cadre de fenêtre, avec des clips de gouttière ou des crochets à intervalles réguliers, pour qu'il ne s'affaisse pas. Les stalactites pendent alors librement. Allume la guirlande une fois avant de la fixer : tu pourras vérifier le tracé avant que tout soit en place.\nFais passer le câble d'alimentation le long du mur jusqu'à la prise ou au bloc d'alimentation, en gardant le raccord au sec. Après la saison, rassemble les stalactites, enroule le câble principal autour et range le tout au sec.\nPour savoir si la guirlande convient à l'extérieur, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "8289d6185a7d23b307931e97d0db057c891569762832bbaf2dfeb71f891cf067"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Fissa il cavo principale lungo il bordo del tetto, la grondaia, la ringhiera del balcone o il telaio della finestra, con clip per grondaia o ganci a intervalli regolari, così il cavo non si incurva. I ghiaccioli pendono poi liberamente verso il basso. Accendi la catena una volta prima di fissarla, così puoi controllarne il percorso prima che tutto sia fissato.\nPorta il cavo di alimentazione lungo la parete di casa fino alla presa o all'alimentatore, mantenendo il collegamento all'asciutto. A fine stagione raccogli i ghiaccioli, avvolgi il cavo principale intorno e conserva tutto all'asciutto.\nSe la catena è adatta all'esterno lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "8289d6185a7d23b307931e97d0db057c891569762832bbaf2dfeb71f891cf067"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

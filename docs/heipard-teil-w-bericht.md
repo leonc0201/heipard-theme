@@ -1,9 +1,10 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 15:17 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 15:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL, DFM und OLAS14 sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes die
-übrigen Hero-Familien (BLT, BLM, OL-G40, SBLB, VIT, DCT, NPT).
+überschrieben). CTL, DFM, OLAS14 und Hero7a (BLT, BLM, OL-G40, SBLB, VIT) sind geschrieben, gegengelesen und auf der
+Storefront geprüft. Als Nächstes Hero7b (DCT, NPT), danach OLT, OLH-G40, OL und BSL. Offen für Leon: die Theme-Texte
+der Feature-Blöcke (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -215,6 +216,54 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   IT mobil nachgesehen: Umbrüche und Apostrophe sind sauber.
 - **Asset-Instanz:** Zeiten gemeldet um 15:15 Uhr.
 
+### 4 A, Hero7a: BLT, BLM, OL-G40, SBLB, VIT (10 Produkte)
+
+- **Umfang:** 64 Metaobjekte, 493 neue Werte. Je Familie:
+
+  | Familie | Produkte | Metaobjekte | Werte |
+  |---|---|---|---|
+  | BLT | hp-blt-050, hp-blt-100-eu-1 | 12 (Set, 7 Blöcke, 4 Fragen) | 99 |
+  | BLM | hp-blm-100-eu | 10 (Set, 5 Blöcke, 4 Fragen) | 81 |
+  | OL-G40 | hp-ol-30, hp-ol-50 | 12 (8 Blöcke, 4 Fragen) | 81 |
+  | SBLB | hp-sblb-60l-ww-new, hp-sblb-100l-ww-new | 14 (Set, 8 Blöcke, 4 Fragen, Pflege) | 103 |
+  | VIT | hp-vit-586l-eu-1, hp-vit-864l-eu-1 (Entwurf) | 16 (2 Sets, 9 Blöcke, 4 Fragen, Pflege) | 129 |
+
+- **Geteilte Blöcke:** BLM nutzt `blt-r2` und `blt-r3`, OL-G40 nutzt `ola-g40-r2` und `ola-g40-r3`. Die `blt`-Blöcke
+  kommen mit BLT, die `ola-g40`-Blöcke mit OL-G40. Gleicher DE-Text hat in jeder Familie dieselbe Übersetzung. Das Set
+  `ol-g40` hat keine übersetzbare Überschrift.
+- **Alt-Felder:** wörtlich aus `Heipard Assets/reports/alt_uebersetzung_hero7.csv`, keine eigenen.
+- **Glossar:** Abschnitt 8 um Hero7a ergänzt (Batteriebox, Kristallkugeln, Eisregen, Eiszapfen, Dachkante, Regenrinne,
+  Transformator, Timer, Fernbedienung, Speicherfunktion u. a.).
+- **Pflege:**
+  - `kat-led` (BLT, BLM, OL-G40): seit 11:22 Uhr übersetzt, nicht angefasst, wie bei OLAS14.
+  - `kat-solar` (SBLB): ES und IT vom 27.10. sind aktuell und bleiben. FR stand in der Du-Form und mit geraden
+    Apostrophen; ersetzt.
+  - `kat-icicle` (VIT): vom 27.11., seit der DE-Änderung veraltet; in allen drei Sprachen ersetzt.
+  - Die alten Werte stehen als `vorherWerte` in den Rückwegen von SBLB und VIT.
+- **Vorher:** ES, FR und IT an allen anderen 62 Metaobjekten leer, gelesen um 15:22 Uhr und um 15:26 Uhr direkt vor
+  dem Schreiben erneut. Rückwege: `uebersetzung-{blt,blm,olg40,sblb,vit}-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen fünf Familien. Zwei Prüfregeln habe ich dabei angepasst, beide
+  stehen im Glossar:
+  - OL-G40 nennt im DE-Text einen Transformator. Die Netzteil-Regel lässt den Transformator in der Übersetzung jetzt zu,
+    wenn der DE-Text ihn nennt.
+  - „pluie de glace“ ist der Glossarbegriff für Eisregen. Die Suche nach maschinellen Resten („Glace“) übergeht ihn.
+- **Geschrieben** in zehn Teilen, zwei je Familie, keine `userErrors`:
+  - BLT 15:27:55 bis 15:27:58 und 15:28:33 bis 15:28:35 Uhr;
+  - BLM 15:29:23 bis 15:29:25 und 15:29:55 bis 15:29:56 Uhr;
+  - OL-G40 15:30:47 bis 15:30:49 und 15:31:21 bis 15:31:23 Uhr;
+  - SBLB 15:32:22 bis 15:32:25 und 15:33:03 bis 15:33:04 Uhr;
+  - VIT 15:34:13 bis 15:34:16 und 15:35:13 bis 15:35:15 Uhr.
+- **Gegenlesung 15:36 Uhr:** 495 Werte (493 neue und kat-solar ES/IT), alle gleich Soll, keine veraltet, DE-Digests
+  unverändert.
+- **Storefront 15:36 bis 15:40 Uhr:** 64 von 64 Seiten bestanden. Geprüft wurden alle 8 aktiven Produkte: hp-blt-050,
+  hp-blt-100-eu-1, hp-blm-100-eu, hp-ol-30, hp-ol-50, hp-sblb-60l-ww-new, hp-sblb-100l-ww-new und hp-vit-586l-eu-1, je
+  DE, ES, FR und IT bei 1440 und 390. Je Seite 26 bis 37 Texte und 5 bis 6 Alt-Texte, einschließlich Pflege-Text und
+  Sticky-Zeilen. Geprüft wurden dieselben Punkte wie bei CTL. Am Bild VIT FR mobil nachgesehen: Apostrophe,
+  Leerzeichen vor dem Fragezeichen und Umbrüche sind sauber. Dabei fiel die Beschriftung des Vergleichs-Schiebers auf
+  (siehe Befunde, „Theme-Texte der Feature-Blöcke“).
+- **Asset-Instanz:** Zeiten gemeldet um 15:40 Uhr. Sie schreibt danach die Alt-Texte für CSL, OL-S11, OL-ST38 und WBF
+  (Liste `alt_uebersetzung_rest4.csv`); kein Widerspruch von mir.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -260,5 +309,41 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - Im FR-Titel von hp-bsl-100-1p steht „100 LEDs“, an den anderen „100 LED“ und „50 LED“.
     - IT-Titel: an -100-1p, -100-2p und -50-2p „a batterie“, an -50-1p „a batteria“. Der IT-Produkttyp lautet „Catena
       di luci a batteria“.
+  - **WBF** (Hinweis der Asset-Instanz, 15:39 Uhr):
+    - FR: Titel und Produkttyp sagen „Sapin lumineux LED … Bouleau“. Eine Birke ist keine Tanne; die Alt-Texte sagen
+      „Arbre lumineux“. Im FR-Titel von hp-wbf-180 steht außerdem „128 LEDs“.
+    - IT: Der Produkttyp lautet „Albero di luci (a) LED Betulla“, der Titel „Albero luminoso a LED“.
+  - **OL-S11 und OL-ST38, IT:** In den Titeln stehen „Catena luminosa“ und „Catena di luci“ gemischt. Der Produkttyp ist
+    an hp-ol-s11-25, -30, -50 und hp-ol-st38-25 „Lucchetta da esterno“, an den anderen „Catena di luci da esterno“.
+  - **OL-ST38, ES:** Die Titel von hp-ol-st38-15 und -25 sagen „exterior“ ohne „de“, der Produkttyp „Guirnalda de luces
+    exterior“.
+- **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
+  und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
+  Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen
+  der geänderten Felder neu geschrieben werden (sie werden sonst veraltet).
+- **Theme-Texte der Feature-Blöcke (`heipard.blocks.*`) in ES, FR und IT.** Sie stehen nicht in Daniels Liste vom
+  6.12., deshalb habe ich sie nicht geändert (Abschnitt 4 B erlaubt nur die Schlüssel der Liste). Sichtbar auf der
+  Storefront, gesehen am 11.12. um 15:40 Uhr an hp-vit-586l-eu-1 FR:
+  - `schieber.off` / `schieber.on` (Aus/An am Vergleichs-Schieber): ES „De“/„A“, FR „De“/„Un“, IT „Da“/„An“. Richtig
+    wäre „Apagado“/„Encendido“, „Éteint“/„Allumé“, „Spento“/„Acceso“.
+  - `hotspot.labels.ein_aus` („Ein und Aus“): „Entrada y salida“, „Entrée et sortie“, „Dentro e fuori“.
+  - `hotspot.labels.birne` („Birne“ im Sinn von Glühbirne): „Pera“, „Poire“, „Pera“, also die Frucht.
+  - `hotspot.labels.controller`, IT: „Revisore dei conti“ (Wirtschaftsprüfer).
+  - `technik.rows.leistung_w` („Leistung“ in Watt): „Rendimiento“, „Performance“, „Prestazione“. Richtig wäre „Potencia“,
+    „Puissance“, „Potenza“.
+  - `lieferumfang.kicker` und `.title`: ES „Volumen de suministro“ und „Eso está en la caja“, FR „C'est dans le carton“,
+    IT „Questo è nel cartone“.
+  - `kelvin.title`, IT: „Così intensamente risplende“ (sagt „so stark“, nicht „so warm“).
+  - FR duzt noch in `schieber.title` („Tire le curseur“), `steuerung.title` („Essaie-le“), `farbwechsel.title`
+    („Change la couleur“) und `kettenplan.title_couple` („tu peux“). Den Kettenplan nennt der Auftrag unter den 5 Theme-Texten
+    für „vous“, die anderen drei nicht.
+  - Kleinere Abweichungen vom Glossar: „Control remoto“ statt „Mando a distancia“, „Caja de baterías / Boîte de
+    batterie / Scatola batterie“ statt „Caja de pilas / Boîtier à piles / Vano batterie“, FR „Matériel“ statt
+    „Matériau“, `nachweise.voltage_low` ES „tensión de seguridad“ und FR „de basse tension“ statt „muy baja tensión“ und
+    „très basse tension“, FR `nachweise.ce_text` „Par ce faisant“.
+
+  Bitte Leon entscheiden, ob ich diese Schlüssel mit Abschnitt 4 B korrigieren darf.
+- **VIT 864L ist Entwurf** (hp-vit-864l-eu-1). Die Texte von `vit-864l` und `vit-schieber-864l` sind übersetzt, auf der
+  Storefront aber erst prüfbar, wenn das Produkt aktiv ist.
 - **`dfm-schieber` ohne Bild:** Der Vergleichs-Schieber (Licht aus und an) steht im Set `dfm` und in den Sets für
   600 und 750, ist aber unsichtbar, solange das Bild fehlt. Das ist bekannt („Bilder folgen“), nur zur Erinnerung.

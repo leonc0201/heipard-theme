@@ -221,3 +221,34 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
 - **„drei Leuchtmodi“** ist ein Zahlwort und bleibt eines: „tres“, „trois“, „tre“ (Abschnitt 3).
 - **Pflege `kat-led`:** Die Produkte tragen `kat-led`, der Eintrag geht vor `kat-stringlights`. Er ist seit 11.12.,
   11:22 Uhr übersetzt und nicht veraltet, vermutlich von Daniel. Er bleibt, wie er ist.
+
+### Hero7a: BLT, BLM, OL-G40, SBLB, VIT (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Batterie-Lichterkette | guirnalda de luces a pilas | guirlande lumineuse à piles | catena luminosa a batteria |
+| Batteriebox | caja de pilas | boîtier à piles | vano batterie |
+| Solar-Lichterkette (Kugeln) | guirnalda de luces solar con bolas | guirlande lumineuse solaire à boules | catena luminosa solare a sfere |
+| Solarpanel | panel solar | panneau solaire | pannello solare |
+| Kristallkugeln | bolas de cristal | boules en cristal | sfere di cristallo |
+| Eisregen-Lichterkette | guirnalda de luces efecto lluvia de hielo | guirlande lumineuse effet pluie de glace | catena luminosa a pioggia di ghiaccio |
+| Eiszapfen (Lichtstränge) | carámbanos | stalactites | ghiaccioli |
+| Dachkante | alero | toit (le long du toit) | gronda |
+| Regenrinne | canalón | gouttière | grondaia |
+| Transformator | transformador | transformateur | trasformatore |
+| Zaun | valla | clôture | recinzione |
+| Timer | temporizador | minuteur | timer |
+| Fernbedienung | mando a distancia | télécommande | telecomando |
+| Speicherfunktion | función de memoria | fonction mémoire | funzione memoria |
+| Strahlwasser | chorros de agua | jets d’eau | getti d'acqua |
+
+- **Netzteil-Regel und Transformator:** OL-G40 nennt im DE-Text einen Transformator. Wo der DE-Text die
+  Stromversorgung nennt, nennt sie auch die Übersetzung. Das Prüfskript lässt deshalb „transformador“,
+  „transformateur“ und „trasformatore“ zu, wenn der DE-Text „Transformator“ oder „Trafo“ enthält (Abschnitt 4).
+- **„pluie de glace“** ist der Sammlungsbegriff für Eisregen, wie in der Meta-Description der Startseite (Bericht
+  Teil W, 3.3). Das Prüfskript sucht maschinelle Reste wie „Glace“ jetzt außerhalb dieses Begriffs.
+- **Pflege `kat-solar`:** ES und IT (27.10.) sind aktuell und bleiben. FR stand in der Du-Form und mit geraden
+  Apostrophen; ersetzt durch die Sie-Form mit ’.
+- **Pflege `kat-icicle`:** war seit der DE-Änderung veraltet, in allen drei Sprachen ersetzt.
+- **Blöcke aus anderen Familien:** BLM nutzt `blt-r2` und `blt-r3`, OL-G40 nutzt `ola-g40-r2` und `ola-g40-r3`. Gleicher
+  DE-Text bekommt in jeder Familie dieselbe Übersetzung.
