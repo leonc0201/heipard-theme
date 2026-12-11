@@ -1,10 +1,11 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 17:05 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 17:20 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
 überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
-BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF) und Rest5 (ISL, OLA-G40, OLS-G40, RGB) sind geschrieben, gegengelesen und auf
-der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als Nächstes CL, SCWL, U20 und WWF. Offen für Leon:
+BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB) und Rest6 (CL, SCWL, U20, WWF) sind
+geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als Nächstes
+Rest7 (BAUM-PEC, BAUM-PVC, BSM, BSX, DGM). Offen für Leon:
 die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
@@ -398,6 +399,45 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   gebliebenen IT-Wert von `kat-smart` genau die 315; 54 von 54 Alt-Texten wörtlich aus ihrer Liste, keine DE- oder
   EN-Änderung, nichts veraltet.
 
+### 4 A, Rest6: CL, SCWL, U20 und WWF (6 Produkte)
+
+- **Umfang:** 41 Metaobjekte, 339 Werte. Alle 6 Produkte sind aktiv:
+  - CL (hp-cl-1-eu, -2-eu): Set `cl`, 5 Blöcke, 4 Fragen, Pflege `kat-camping`; 11 Metaobjekte, 87 Werte.
+  - SCWL (hp-scwl-10m2p-mc, -15m2p-mc): Set `scwl`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+  - U20 (hp-u20-200): Set `u20`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+  - WWF (hp-wwf-180): Set `wwf`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte. hp-wwf-210 gibt es nicht.
+  - U20 und WWF haben nur ein Produkt, dort ist die Storefront an einem Produkt geprüft.
+- **Alt-Felder:** 60 Werte wörtlich aus `alt_uebersetzung_rest6.csv` der Asset-Instanz, keine eigenen.
+- **Glossar:** Abschnitt Rest6 ergänzt (Campinglaterne, Akku, USB-Ladekabel, Lichterschlauch, First, Birke,
+  Gartenteich, Doppelpack, IP68-Satz u. a.). 28 der 93 DE-Texte waren schon aus früheren Familien übersetzt und haben
+  denselben Wortlaut, einer kommt in dieser Runde zweimal vor.
+- **Eine Abweichung je Feld:** `cl-frage-2` Antwort ES männlich („está protegido“), weil die Campinglaterne „el farol“
+  ist; der gleiche DE-Satz steht im Pool weiblich. FR und IT wie im Pool. Die Liste nennt die Quelle.
+- **Pflege `kat-camping`:** neu in ES, FR und IT (vorher leer). Nur geprüft und unverändert: `kat-solar` (ES und IT
+  27.10., FR 15:33 Uhr), `kat-led` (Daniel, 11:22 Uhr), `kat-motif` (16:31 Uhr).
+- **Vorher:** ES, FR und IT an allen 41 Metaobjekten leer. Gelesen um 16:54 Uhr und direkt vor dem Schreiben um
+  17:01 Uhr erneut (DE-Digests unverändert). Rückwege: `uebersetzung-cl-rueckweg.json`, `-scwl-`, `-u20-` und
+  `-wwf-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien. Beim Gegenlesen vier Stellen geglättet (`cl-r3` FR
+  und IT, `kat-camping` ES und FR, `wwf-r3` ES).
+- **Geschrieben** je Familie in einem Teil, keine `userErrors`:
+  - CL 17:03:44 bis 17:03:47 Uhr (11 Metaobjekte, 87 Werte);
+  - SCWL 17:05:11 bis 17:05:15 Uhr (10, 84);
+  - U20 17:06:39 bis 17:06:42 Uhr (10, 84);
+  - WWF 17:08:10 bis 17:08:14 Uhr (10, 84).
+- **Gegenlesung 17:10 Uhr:** 44 Ressourcen einschließlich der drei nur geprüften. 339 von 339 gleich Soll, keine
+  veraltet. Die nur geprüften Ressourcen haben ihre alten Zeitstempel.
+- **Storefront 17:10 bis 17:17 Uhr:** 64 von 64 Seiten bestanden: hp-cl-1-eu, -2-eu, hp-scwl-10m2p-mc, -15m2p-mc,
+  hp-u20-200 und hp-wwf-180, je DE, ES, FR und IT bei 1440 und 390. Je Seite 25 bis 26 Texte und 5 Alt-Texte.
+  - SCWL ist im ersten Lauf an allen 16 Seiten aufgefallen, auch in DE: Die Seite öffnet mit der Variante Multicolor.
+    Diese trägt eigene Bilder (`feature_b1`, `_b2`, `_r1` an der Variante), das Theme zeigt dann deren Bilder mit
+    deren Alts und lässt die warmweißen Szenen R2 und R3 weg (so gebaut in Teil M, 24.11.). Mit der Variante Warmweiß
+    (`?variant=`) bestehen alle 16 Seiten. Auf den bunten Seiten keine deutschen Reste im Text.
+  - Am Bild CL FR mobil nachgesehen: Umbrüche sauber, Szenen, Kicker und Texte lesbar.
+- **Asset-Instanz:** Zeiten, Alt-Quelle, `kat-camping` und die Feldabweichung gemeldet um 17:11 Uhr. Ihre Lesung w8m
+  (17:10 bis 17:13 Uhr, nur Metaobjekte) ist ohne Befund: 339 neue Werte (je Sprache 113), 60 von 60 Alt-Texten
+  wörtlich aus ihrer Liste, keine DE- oder EN-Änderung, nichts veraltet, Steuerwerte ohne Abweichung.
+
 ### 4 C, Stichprobe 11.12.
 
 - `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages (22 Familien),
@@ -479,6 +519,14 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - U20: ES-Titel „Tubo de luz LED“ neben ES-Produkttyp „Tira de luces LED“; FR-Titel „Néon LED“ neben FR-Produkttyp
       „Tube lumineux LED“.
     - WWF, FR: „Sapin lumineux LED Bouleau“, dieselbe Lage wie bei WBF.
+  - **DGM, BSM und BSX** (Hinweis der Asset-Instanz zu ihrer Liste rest7, 17:09 Uhr):
+    - hp-dgm-002, IT: Der Titel sagt „Stacalozze da giardino a spirale“, das ist kein italienisches Wort. Der
+      Produkttyp lautet „Picchetto da giardino a LED a spirale“.
+    - hp-dgm-001, IT: Titel „Stellina da giardino a LED“, Produkttyp „Picchetto … a forma di stella“.
+    - DGM, FR: Die Titel beider Produkte sagen „Piquet de jardin“, die Produkttypen „Pic de jardin“.
+    - BSM und BSX, IT: Die Titel sagen „Decorazione appesa a LED“, die Produkttypen „Decorazione LED da appendere a
+      forma di cervo“ bzw. „Decorazione a sospensione LED a forma di stella“.
+    - BSM und BSX, ES: Der BSX-Titel schreibt „Estrella“ groß, der BSM-Titel „ciervo“ klein.
 - **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
   und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
   Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen

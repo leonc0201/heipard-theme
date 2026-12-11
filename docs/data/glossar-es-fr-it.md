@@ -383,3 +383,42 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   IT bleibt wörtlich. Die alten Werte stehen im Rückweg `uebersetzung-rgb-rueckweg.json`.
 - **Nur geprüft, nicht geschrieben:** Pflege `kat-icicle` (11.12. 15:35 Uhr), `kat-led` (Daniel, 11:22 Uhr),
   `kat-solar` (ES und IT 27.10., FR 11.12.) und die Blöcke `ola-g40-r2` und `ola-g40-r3` (Hero7a, 15:30 Uhr).
+
+### Rest6: CL, SCWL, U20, WWF (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Campinglaterne | farol de camping | lanterne de camping | lanterna da campeggio |
+| Zeltplatz | camping | camping | campeggio |
+| Zelt | tienda | tente | tenda |
+| Wohnmobil | autocaravana | camping-car | camper |
+| Akku | batería | batterie | batteria |
+| USB-Ladekabel | cable de carga USB | câble de charge USB | cavo di ricarica USB |
+| Kupferdraht | cable de cobre | fil de cuivre | filo di rame |
+| Lichterschlauch, Lichtschlauch | tubo de luz (LED) | tube lumineux (LED) | tubo luminoso (a LED) |
+| First (Dach) | cumbrera | faîte | colmo |
+| Holzcarport | cochera de madera | carport en bois | tettoia per auto in legno |
+| Kieseinfahrt | entrada de grava | allée de gravier | vialetto di ghiaia |
+| Gartenteich | estanque del jardín | bassin de jardin | laghetto da giardino |
+| Doppelpack, 2er-Set | pack de dos, pack de 2 | lot de deux, lot de 2 | confezione da due, confezione da 2 |
+| Lichterbaum Birke | árbol de luces (LED) abedul | arbre lumineux (LED) bouleau | albero luminoso (a LED) betulla |
+| Birke | abedul | bouleau | betulla |
+| Krone (Baum) | copa | couronne | chioma |
+| Gardine | visillo | voilage | tenda (wie Zelt, der Zusammenhang klärt es) |
+| Esszimmer | comedor | salle à manger | sala da pranzo |
+| Glastür | puerta de cristal | porte vitrée | porta a vetri |
+| Liegestuhl | tumbona | chaise longue | sdraio |
+
+- **IP68-Satz:** „Nach IP68 ist … gegen dauerhaftes Untertauchen geschützt“ wird wie der IP44-Satz gebaut:
+  ES „Con protección IP68, … está protegido contra la inmersión continua“, FR „Avec son indice IP68, … est protégé
+  contre l’immersion continue“, IT „Con grado di protezione IP68, … è protetto dall'immersione continua“.
+- **Begriffe aus den Alt-Texten der Asset-Instanz:** Campinglaterne, Lichterschlauch, Lichterbaum Birke, Kupferdraht,
+  Wohnmobil und Zelt folgen `alt_uebersetzung_rest6.csv`.
+- **Geschlecht je Feld:** Der Pool-Satz „Sie ist nach IP44 gegen Spritzwasser geschützt“ steht im Spanischen
+  weiblich. Bei der Campinglaterne (el farol) steht er männlich: „Con protección IP44, está protegido contra
+  salpicaduras de agua“ (`cl-frage-2`, Antwort). FR und IT bleiben wie im Pool. Die Abweichung steht in der Liste
+  `uebersetzung-cl.csv` mit der Quelle „Abweichung für dieses Feld“.
+- **Pflege `kat-camping`:** neu in ES, FR und IT. Die CL-Produkte tragen `kat-camping`, `kat-led` und
+  `kat-stringlights`; das Theme nimmt alphabetisch `kat-camping`.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-solar` (ES und IT 27.10., FR 11.12. 15:33 Uhr), `kat-led` (Daniel,
+  11:22 Uhr) und `kat-motif` (11.12. 16:31 Uhr).
