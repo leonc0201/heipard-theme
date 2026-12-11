@@ -422,3 +422,52 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   `kat-stringlights`; das Theme nimmt alphabetisch `kat-camping`.
 - **Nur geprüft, nicht geschrieben:** Pflege `kat-solar` (ES und IT 27.10., FR 11.12. 15:33 Uhr), `kat-led` (Daniel,
   11:22 Uhr) und `kat-motif` (11.12. 16:31 Uhr).
+
+### Rest7: BAUM-PEC, BAUM-PVC, BSM, BSX, DGM (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| künstlicher Weihnachtsbaum | árbol de Navidad artificial | sapin de Noël artificiel | albero di Natale artificiale |
+| Tanne (echter Baum) | abeto | vrai sapin | abete |
+| ungeschmückt | sin decorar | non décoré | non addobbato |
+| PE-Spitzen | puntas de PE | pointes en PE | punte in PE |
+| PVC-Nadeln | agujas de PVC | aiguilles en PVC | aghi in PVC |
+| Holzkreuzständer, Holzkreuzfuß | pie de cruz de madera | pied en croix en bois | base a croce in legno |
+| Baumtasche | bolsa para árboles | sac de rangement pour sapin | sacca per albero |
+| Veranda (überdacht) | porche (cubierto) | porche | portico |
+| Erker, Erkerfenster | mirador | bow-window | bovindo |
+| Flur | recibidor | entrée | ingresso |
+| Sideboard | aparador | buffet | credenza |
+| Kinderzimmer | habitación infantil | chambre d’enfant | cameretta |
+| Leseecke | rincón de lectura | coin lecture | angolo lettura |
+| Hängedeko | decoración colgante | décoration à suspendre | decorazione da appendere |
+| Hirsch | ciervo | cerf | cervo |
+| Rentier | reno | renne | renna |
+| Leuchtsilhouette | silueta luminosa | silhouette lumineuse | sagoma luminosa |
+| Stern | estrella | étoile | stella |
+| Dekobaum | árbol decorativo | arbre décoratif | alberello decorativo |
+| Gartenstecker | estaca de jardín | piquet de jardin | picchetto da giardino |
+| Beet | parterre | massif | aiuola |
+| Kiesweg | camino de grava | allée de gravier | vialetto di ghiaia |
+| Eingangstreppe | escalera de entrada | perron | scala d’ingresso |
+| Terrakottatopf | maceta de terracota | pot en terre cuite | vaso di terracotta |
+| Rasenkante | borde del césped | bordure de pelouse | bordo del prato |
+| Balkonkasten | jardinera (del balcón) | jardinière (du balcon) | fioriera (sul balcone) |
+| Spirale | espiral | spirale | spirale |
+| Feuerwerksspitze | punta de fuegos artificiales | pointe feu d’artifice | punta a fuochi d’artificio |
+| Timer | temporizador | minuteur | timer |
+| Adventszeit | Adviento | Avent | Avvento |
+
+- **Tanne gegen Kunstbaum im Französischen:** „sapin“ steht in FR auch für den künstlichen Baum. Wo der echte Baum
+  gemeint ist („Aufbauen statt Tanne kaufen“), heißt es deshalb „un vrai sapin“. ES und IT nehmen „abeto“ und „abete“.
+- **Begriffe aus den Alt-Texten der Asset-Instanz:** PE-Spitzen, PVC-Nadeln, Holzkreuzständer, Leuchtsilhouette,
+  Gartenstecker und Feuerwerksspitze folgen `alt_uebersetzung_rest7.csv`. Die Fließtexte nehmen dieselben Wörter.
+- **Hirsch und Rentier:** Der deutsche Alt-Text am Block `bsm-r1` sagt „Rentier-Silhouette“, das Produkt ist der
+  Hirsch. Die Übersetzung folgt dem DE-Text der Asset-Liste (reno, renne, renna). Befund im Bericht, geändert ist nichts.
+- **Kiesweg und Kieseinfahrt:** FR und IT nehmen für beide dasselbe Wort, „allée de gravier“ und „vialetto di
+  ghiaia“. ES unterscheidet: „camino de grava“ für den Weg, „entrada de grava“ für die Einfahrt (Rest6).
+- **Eigene Alt-Übersetzungen:** Die reinen Blockbilder B2 von `baum-pvc`, `bsm` und `bsx` stehen nicht in der
+  Asset-Liste (dort nur Produktbilder). Ihre Alts sind eigene Übersetzungen nach diesem Glossar.
+- **Pflege `kat-kunstbaum`:** neu in ES, FR und IT. Die BAUM-Produkte tragen `kat-kunstbaum` und
+  `kat-weihnachtsbaum`; das Theme nimmt alphabetisch `kat-kunstbaum`.
+- **Nur geprüft, nicht geschrieben:** Pflege `kat-motif` (11.12. 16:31 Uhr, unverändert).

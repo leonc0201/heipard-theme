@@ -1,11 +1,11 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 17:20 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 17:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
 überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
-BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB) und Rest6 (CL, SCWL, U20, WWF) sind
-geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für den 11.12. liegt vor. Als Nächstes
-Rest7 (BAUM-PEC, BAUM-PVC, BSM, BSX, DGM). Offen für Leon:
+BSL), Rest4 (CSL, OL-S11, OL-ST38, WBF), Rest5 (ISL, OLA-G40, OLS-G40, RGB), Rest6 (CL, SCWL, U20, WWF) und Rest7
+(BAUM-PEC, BAUM-PVC, BSM, BSX, DGM) sind geschrieben, gegengelesen und auf der Storefront geprüft. Stichprobe 4 C für
+den 11.12. liegt vor. Als Nächstes die Einzelfamilien (DLM, DNM, OLS-A60, OLS-S17, RCT und weitere). Offen für Leon:
 die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
@@ -438,6 +438,46 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   (17:10 bis 17:13 Uhr, nur Metaobjekte) ist ohne Befund: 339 neue Werte (je Sprache 113), 60 von 60 Alt-Texten
   wörtlich aus ihrer Liste, keine DE- oder EN-Änderung, nichts veraltet, Steuerwerte ohne Abweichung.
 
+### 4 A, Rest7: BAUM-PEC, BAUM-PVC, BSM, BSX und DGM (6 Produkte)
+
+- **Umfang:** 42 Metaobjekte, 369 Werte. Alle 6 Produkte sind aktiv:
+  - BAUM-PEC (pec-150g): Set `baum-pec`, 5 Blöcke, 1 Frage, Pflege `kat-kunstbaum`; 8 Metaobjekte, 63 Werte.
+  - BAUM-PVC (pvc-150g): Set `baum-pvc`, 5 Blöcke; 6 Metaobjekte, 54 Werte.
+  - BSM (hp-bsm-002): Set `bsm`, 5 Blöcke; 6 Metaobjekte, 57 Werte. Das Produkt hat kein `kat-*`-Tag, also keine Pflege.
+  - BSX (hp-bsx-002): Set `bsx`, 5 Blöcke; 6 Metaobjekte, 54 Werte.
+  - DGM (hp-dgm-001, hp-dgm-002): Sets `dgm` und `dgm-w1`, je 5 Blöcke und 2 Fragen; 16 Metaobjekte, 141 Werte.
+    Ausgelassen ist der Entwurf hp-dgm-048 (Set `dgm-w1-048`, `dgm-w1-frage-3`).
+  - BAUM-PEC, BAUM-PVC, BSM und BSX haben je nur ein Produkt, dort ist die Storefront an einem Produkt geprüft.
+- **Alt-Felder:** 81 Werte wörtlich aus `alt_uebersetzung_rest7.csv` der Asset-Instanz. Dazu 9 eigene für die reinen
+  Blockbilder B2 von `baum-pvc`, `bsm` und `bsx`, die nicht auf ihrer Liste stehen. Diese drei B2-Blöcke zeigt die
+  Storefront nicht, weil `feature_b2` an pvc-150g, hp-bsm-002 und hp-bsx-002 leer ist (Long-Tail).
+- **Glossar:** Abschnitt Rest7 ergänzt (künstlicher Weihnachtsbaum, Tanne, PE-Spitzen, PVC-Nadeln, Holzkreuzständer,
+  Hängedeko, Hirsch, Gartenstecker, Beet, Spirale, Feuerwerksspitze, Timer u. a.). Von 93 DE-Texten sind 85 neu
+  übersetzt. Die übrigen 8 stehen wortgleich schon in früheren Familien oder ein zweites Mal in dieser Runde und haben
+  dieselbe Übersetzung.
+- **Pflege `kat-kunstbaum`:** neu in ES, FR und IT (vorher leer). Nur geprüft und unverändert: `kat-motif` (16:31 Uhr).
+- **Vorher:** ES, FR und IT an allen 42 Metaobjekten leer. Gelesen um 17:12 Uhr und direkt vor dem Schreiben um
+  17:23 Uhr erneut (DE-Digests unverändert). Rückwege: `uebersetzung-pec-rueckweg.json`, `-pvc-`, `-bsm-`, `-bsx-`
+  und `-dgm-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen fünf Familien.
+- **Geschrieben**, keine `userErrors`:
+  - PEC 17:26:21 bis 17:26:23 Uhr (8 Metaobjekte, 63 Werte);
+  - PVC 17:27:15 bis 17:27:17 Uhr (6, 54);
+  - BSM 17:28:12 bis 17:28:14 Uhr (6, 57);
+  - BSX 17:29:08 bis 17:29:10 Uhr (6, 54);
+  - DGM wegen der Größe in zwei Teilen: Set `dgm` 17:30:24 bis 17:30:27 Uhr (8, 69), Set `dgm-w1` 17:31:38 bis
+    17:31:41 Uhr (8, 72).
+- **Gegenlesung 17:33 Uhr:** 43 Ressourcen einschließlich `kat-motif`. 369 von 369 gleich Soll, keine veraltet, keine
+  Digest-Abweichung. `kat-motif` hat seinen alten Zeitstempel.
+- **Storefront 17:33 bis 17:36 Uhr:** 48 von 48 Seiten bestanden: pec-150g, pvc-150g, hp-bsm-002, hp-bsx-002,
+  hp-dgm-001 und hp-dgm-002, je DE, ES, FR und IT bei 1440 und 390. Je Seite 12 bis 22 Texte und 4 bis 5 Alt-Texte.
+  Keine Variante trägt eigene Feature-Bilder, geprüft wurde jeweils die Standardseite.
+  - Am Bild PEC FR mobil nachgesehen: Umbrüche sauber, Kicker, Szenen und Texte lesbar.
+- **Asset-Instanz:** Zeiten, Alt-Quelle, die 9 eigenen Alts, `kat-kunstbaum` und den ausgelassenen Entwurf gemeldet um
+  17:34 Uhr. Ihre Lesung w9m (17:33 bis 17:34 Uhr, alle Metaobjekte) ist ohne Befund: 369 neue Werte auf 42
+  Metaobjekten, kein alter Wert überschrieben, nichts veraltet, keine DE- oder EN-Änderung, 81 Alts wörtlich aus ihrer
+  Liste, Steuerwerte ohne Abweichung. Den leeren `feature_b2` nimmt sie als Hinweis in ihren Bericht auf.
+
 ### 4 C, Stichprobe 11.12.
 
 - `docs/data/uebersetzung-stichprobe-2026-12-11.md`: je Sprache 10 Zeilen aus der Arbeit des Tages (22 Familien),
@@ -527,6 +567,9 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - BSM und BSX, IT: Die Titel sagen „Decorazione appesa a LED“, die Produkttypen „Decorazione LED da appendere a
       forma di cervo“ bzw. „Decorazione a sospensione LED a forma di stella“.
     - BSM und BSX, ES: Der BSX-Titel schreibt „Estrella“ groß, der BSM-Titel „ciervo“ klein.
+- **BSM, Alt-Text am Block `bsm-r1` (DE):** „Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand …“.
+  Das Produkt ist der Hirsch (LED-Hängedeko Hirsch), alle anderen Texte der Familie sagen Hirsch. Die Übersetzung folgt
+  dem DE-Text der Asset-Liste (reno, renne, renna). Alt-Texte gehören der Asset-Instanz, an sie gemeldet.
 - **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
   und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
   Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen
