@@ -581,55 +581,55 @@
       "zeiten": "Lun. a gio. dalle 8 alle 16:30, ven. dalle 8 alle 13:30"
     },
     "hilfe": {
-      "intro": "Find help with your HeiPard product here, or write to us directly.",
-      "sprachen": "Language",
-      "einstieg_produkt": "Help with my product",
-      "einstieg_nachricht": "Write a message",
-      "produkt_titel": "Your product",
-      "produkt_text": "Enter the name or item number to go to your product's page.",
-      "such_label": "Product name or item number",
-      "such_button": "Search",
-      "such_leer": "No product found. Check the spelling or write to us.",
-      "nachricht_titel": "Write to us",
-      "antwortzeit": "We usually reply within 48 hours. On weekends it may take a little longer.",
-      "thema": "Topic",
-      "thema_produkt": "Help with a product",
-      "thema_shop": "Question about products or the shop",
-      "thema_anderes": "Something else",
-      "name": "Name",
-      "email": "Email",
-      "produkt": "Product or item number",
-      "bestellung": "Order number and where you bought it",
-      "nachricht": "Message",
-      "pflicht": "Required",
-      "foto": "A photo often helps. You can attach it when you reply to our email.",
-      "senden": "Send message",
-      "erfolg": "Thank you, your message has reached us.",
-      "fehler": "Please check the highlighted fields.",
-      "direkt_titel": "Direct contact",
-      "telefon": "Phone",
-      "rueckgabe_titel": "Returns",
-      "rueckgabe_text": "Here you'll find the cancellation policy and the withdrawal form.",
-      "amazon": "Bought on Amazon? Returns go through your Amazon account. You can still write to us here with questions about the product.",
-      "widerrufsrecht": "Right of withdrawal"
+      "intro": "Qui trovi aiuto per il tuo prodotto HeiPard e puoi scriverci direttamente.",
+      "sprachen": "Lingua",
+      "einstieg_produkt": "Aiuto per il mio prodotto",
+      "einstieg_nachricht": "Scrivi un messaggio",
+      "produkt_titel": "Il tuo prodotto",
+      "produkt_text": "Inserisci il nome o il codice articolo e arrivi alla pagina del tuo prodotto.",
+      "such_label": "Nome del prodotto o codice articolo",
+      "such_button": "Cerca",
+      "such_leer": "Nessun prodotto trovato. Controlla come l'hai scritto o scrivici.",
+      "nachricht_titel": "Scrivici",
+      "antwortzeit": "Di norma ti rispondiamo entro 48 ore, nel fine settimana può volerci un po' di più.",
+      "thema": "Argomento",
+      "thema_produkt": "Aiuto per un prodotto",
+      "thema_shop": "Domanda sui prodotti o sul negozio",
+      "thema_anderes": "Altro",
+      "name": "Nome",
+      "email": "E-mail",
+      "produkt": "Prodotto o codice articolo",
+      "bestellung": "Numero d'ordine e dove hai acquistato",
+      "nachricht": "Messaggio",
+      "pflicht": "Campo obbligatorio",
+      "foto": "Una foto spesso ci aiuta. Puoi allegarla alla nostra e-mail di risposta.",
+      "senden": "Invia messaggio",
+      "erfolg": "Grazie, il tuo messaggio ci è arrivato.",
+      "fehler": "Per favore, controlla i campi evidenziati.",
+      "direkt_titel": "Contatto diretto",
+      "telefon": "Telefono",
+      "rueckgabe_titel": "Reso",
+      "rueckgabe_text": "Qui trovi l'informativa sul recesso e il modulo di recesso.",
+      "amazon": "Acquistato su Amazon? I resi passano dal tuo account Amazon. Puoi comunque scriverci qui le tue domande sul prodotto.",
+      "widerrufsrecht": "Diritto di recesso"
     },
     "mega_menu": {
-      "desc_led_string_lights": "The all-rounder for indoors & outdoors",
-      "desc_christmas_tree_lights": "Made for the tree",
-      "desc_curtain": "Curtain lights for windows & walls",
-      "desc_icicle": "Icicle effect for roof & facade",
-      "desc_cluster": "Dense points of light, full effect",
-      "desc_net": "Net lights for hedges & bushes",
+      "desc_led_string_lights": "Il tuttofare per interni ed esterni",
+      "desc_christmas_tree_lights": "Fatte per l'albero",
+      "desc_curtain": "Tende luminose per finestre e pareti",
+      "desc_icicle": "Effetto ghiaccioli per tetto e facciata",
+      "desc_cluster": "Punti luce fitti, effetto pieno",
+      "desc_net": "Reti luminose per siepi e cespugli",
       "product_count": {
-        "one": "{{ count }} product",
-        "other": "{{ count }} products"
+        "one": "{{ count }} prodotto",
+        "other": "{{ count }} prodotti"
       },
-      "highlight": "Discover bestsellers",
-      "view_all": "View all {{ title }}",
-      "moment_1": "Long tables, warm light",
-      "moment_2": "Festive from tree to window",
-      "moment_3": "Warm light for indoors",
-      "moment_4": "Light that comes along"
+      "highlight": "Scopri i più venduti",
+      "view_all": "Vedi tutto: {{ title }}",
+      "moment_1": "Lunghi tavoli, luce calda",
+      "moment_2": "Festivo dall'albero alla finestra",
+      "moment_3": "Luce calda per interni",
+      "moment_4": "Luce che ti accompagna"
     },
     "theme_toggle": {
       "label": "Passare dalla luce del giorno all'atmosfera serale",
@@ -640,7 +640,7 @@
       "discover": "Scopri"
     },
     "footer": {
-      "copyright": "© {{ year }} HeiPard, a brand of C&L Handels GmbH",
+      "copyright": "© {{ year }} HeiPard, un marchio di C&L Handels GmbH",
       "email_business": "Aziende",
       "email_support": "Supporto",
       "help_faq": "Aiuto e domande frequenti",
@@ -695,12 +695,12 @@
         "choose": "Durata del timer",
         "option": "{{ hours }} h",
         "on": {
-          "one": "{{ count }} ore di",
-          "other": "{{ count }} ore a"
+          "one": "{{ count }} ora acceso",
+          "other": "{{ count }} ore acceso"
         },
         "off": {
-          "one": "{{ count }} ore fuori",
-          "other": "{{ count }} ore dalla fine"
+          "one": "{{ count }} ora spento",
+          "other": "{{ count }} ore spento"
         },
         "tick": "{{ hours }} h",
         "day": "Giorno",
@@ -918,7 +918,9 @@
       },
       "fragen": {
         "kicker": "Domande",
-        "title": "Domande frequenti sul prodotto"
+        "title": "Domande frequenti sul prodotto",
+        "liste_mehr_html": "{{ anfang }} e {{ ende }}",
+        "liste_zwei_html": "{{ anfang }} e {{ ende }}"
       },
       "sequenz": {
         "kicker": "Passo dopo passo",
