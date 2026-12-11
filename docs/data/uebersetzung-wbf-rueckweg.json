@@ -1,0 +1,153 @@
+{
+ "familie": "WBF",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 16:17 Uhr (Shop HeiPard)",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481782661453",
+   "handle": "wbf",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481779614029",
+   "handle": "wbf-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/487032127821",
+   "handle": "wbf-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/496901947725",
+   "handle": "wbf-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/506587218253",
+   "handle": "wbf-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/506587251021",
+   "handle": "wbf-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481767719245",
+   "handle": "wbf-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481767752013",
+   "handle": "wbf-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509464909",
+   "handle": "kat-motif",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Clava las figuras luminosas con estaca en tierra suelta o en el césped; si el suelo está duro, haz antes un agujero con un palo para que la estaca no se rompa. Las figuras de pie necesitan una superficie plana y firme. Coloca el cable de alimentación de forma que nadie tropiece con él, mejor a lo largo del borde de un parterre.\nLímpialas con un paño húmedo, desenchufándolas o apagándolas antes. Al acabar la temporada, guarda las figuras en un lugar seco y protegido de las heladas, mejor en su embalaje original.\nSi la figura puede estar al aire libre lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "30e5c60fb09746951ad55288d6690ff79e7c6919e124698df9bd97a45b266f43"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Enfonce les figurines lumineuses à piquet dans une terre meuble ou dans la pelouse ; si le sol est dur, prépare d'abord un trou avec un bâton pour que le piquet ne casse pas. Les figurines à poser ont besoin d'un sol plat et stable. Dispose le câble d'alimentation de façon à ce que personne ne trébuche dessus, idéalement le long d'une bordure de massif.\nNettoyage avec un chiffon humide, après avoir débranché ou éteint. Après la saison, range les figurines au sec et à l'abri du gel, idéalement dans leur emballage d'origine.\nPour savoir si la figurine peut rester dehors, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "30e5c60fb09746951ad55288d6690ff79e7c6919e124698df9bd97a45b266f43"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Pianta le figure luminose con picchetto in terra morbida o nel prato; se il terreno è duro, prepara prima un foro con un bastone così il picchetto non si rompe. Le figure da appoggiare hanno bisogno di una superficie piana e stabile. Posiziona il cavo di alimentazione in modo che nessuno ci inciampi, meglio lungo il bordo di un'aiuola.\nPulizia con un panno umido, dopo averle scollegate o spente. A fine stagione conserva le figure all'asciutto e al riparo dal gelo, meglio nella confezione originale.\nSe la figura può stare all'aperto lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "30e5c60fb09746951ad55288d6690ff79e7c6919e124698df9bd97a45b266f43"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

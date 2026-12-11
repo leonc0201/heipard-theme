@@ -1,10 +1,10 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 16:20 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 16:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT) und Rest3 (OLT,
-OLH-G40, OL, BSL) sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes CSL, OL-S11, OL-ST38
-und WBF. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
+überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT), Hero7b (DCT, NPT), Rest3 (OLT, OLH-G40, OL,
+BSL) und Rest4 (CSL, OL-S11, OL-ST38, WBF) sind geschrieben, gegengelesen und auf der Storefront geprüft. Als Nächstes
+ISL, OLA-G40, OLS-G40 und RGB. Offen für Leon: die Theme-Texte der Feature-Blöcke und drei DE-Befunde (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -326,6 +326,39 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
 - **Asset-Instanz:** Zeiten gemeldet um 16:10 Uhr. Ihre Lesung w6m (16:10:35 bis 16:10:54 Uhr) ist ohne Befund:
   300 Werte, 54 von 54 Alt-Texten aus ihren Listen, keine DE- oder EN-Änderung.
 
+### 4 A, Rest4: CSL, OL-S11, OL-ST38 und WBF (14 Produkte)
+
+- **Umfang:** 46 Metaobjekte, 402 Werte. Alle 14 Produkte sind aktiv:
+  - CSL (hp-csl-200-c, -200-w, -300-c, -300-w): Sets `csl`, `csl-200-c` und `csl-300-c`, 11 Blöcke, 4 Fragen;
+    18 Metaobjekte, 168 Werte.
+  - OL-S11 (hp-ol-s11-15, -25, -30, -50): Set `ol-s11`, 5 Blöcke, 4 Fragen; 10 Metaobjekte, 84 Werte.
+  - OL-ST38 (hp-ol-st38-15, -25, -30, -50): Set `ol-st38`, 5 Blöcke, 3 Fragen; 9 Metaobjekte, 78 Werte.
+  - WBF (hp-wbf-180, -210): Set `wbf`, 5 Blöcke, 2 Fragen, Pflege `kat-motif`; 9 Metaobjekte, 72 Werte.
+- **Alt-Felder:** 78 Werte wörtlich aus `alt_uebersetzung_rest4.csv` der Asset-Instanz, keine eigenen.
+- **Glossar:** Abschnitt Rest4 ergänzt (Lichtervorhang, Gardine, Terrassentür, Flur, Konsole, Hollywoodschaukel,
+  Hochbeete, Birken-Lichterbaum u. a.). Die Begriffe folgen den Alt-Texten, damit Bild und Text gleich heißen.
+  Offen: „Veranda“ steht in IT einmal als „portico“ und einmal als „veranda“, siehe Glossar.
+- **Pflege `kat-motif`:** stand seit 27.10., FR in der Du-Form mit geraden Apostrophen, ES und IT mit Semikolons, die im
+  DE-Text nicht stehen. FR neu in der Sie-Form, in ES und IT nur „;“ durch Punkt ersetzt. Alte Werte im Rückweg.
+  `kat-curtain` (11.12. 15:49 Uhr) und `kat-led` (Daniel, 11:22 Uhr) sind aktuell und nicht angefasst.
+- **Vorher:** ES, FR und IT an 45 der 46 Metaobjekte leer (gelesen um 16:20 Uhr), nur `kat-motif` hatte Werte. Rückwege:
+  `uebersetzung-csl-rueckweg.json`, `-ols11-`, `-olst38-` und `-wbf-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** 0 Funde in allen vier Familien.
+- **Geschrieben** in fünf Teilen, keine `userErrors`:
+  - CSL 16:24:36 bis 16:24:40 und 16:25:54 bis 16:25:57 Uhr (18 Metaobjekte, 168 Werte);
+  - OL-S11 16:28:39 bis 16:28:43 Uhr (10, 84);
+  - OL-ST38 16:30:03 bis 16:30:06 Uhr (9, 78);
+  - WBF 16:31:20 bis 16:31:23 Uhr (9, 72).
+- **Gegenlesung 16:31 Uhr:** 48 Ressourcen einschließlich `kat-curtain` und `kat-led`. 402 von 402 gleich Soll, keine
+  veraltet. Die beiden nur geprüften Pflege-Einträge haben ihre alten Zeitstempel.
+- **Storefront 16:32 bis 16:37 Uhr:** 72 von 72 Seiten bestanden: hp-csl-300-w, -200-c, -300-c, hp-ol-s11-15, -50,
+  hp-ol-st38-15, -50, hp-wbf-180 und -210, je DE, ES, FR und IT bei 1440 und 390. Je Seite 19 bis 26 Texte und 3 bis
+  5 Alt-Texte. Am Bild OL-ST38 IT mobil nachgesehen: Umbrüche sauber, Kacheln und Technik-Tabelle lesbar.
+- **Asset-Instanz:** Zeiten, Alt-Quelle und `kat-motif` gemeldet um 16:32 Uhr. Sie prüft Rest4 und ihre eigenen
+  Rest6-Alts (16:34 Uhr geschrieben) in der Lesung w6. Ergebnis folgt.
+- **Tag `todo-text`:** steht noch an hp-ol-st38-50, hp-wbf-180 und hp-wbf-210 (und an elf weiteren Produkten). Nicht
+  angefasst, Tags sind nicht Teil des Auftrags.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -394,6 +427,14 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
     - Der FR-Produkttyp von rgb-300 sagt „RVB“.
     - Der IT-Produkttyp von rgb-200 lautet „Luccicante RGB smart“.
     - Der IT-Titel von rgb-500 sagt „intelligente“, die anderen „smart“.
+  - **CL, SCWL, U20 und WWF** (Hinweis der Asset-Instanz zu ihrer Liste rest6, 16:27 Uhr):
+    - CL, IT: Der Titel sagt „Catena di luci da campeggio“, der Produkttyp „Lucchetta da campeggio“. Nach Glossar:
+      „Catena luminosa“, für eine Laterne „lanterna“.
+    - SCWL: Der IT-Titel sagt „Catena di luci solari“, nach Glossar „Catena luminosa“. Der ES-Produkttyp sagt „solares“,
+      der Titel „solar“.
+    - U20: ES-Titel „Tubo de luz LED“ neben ES-Produkttyp „Tira de luces LED“; FR-Titel „Néon LED“ neben FR-Produkttyp
+      „Tube lumineux LED“.
+    - WWF, FR: „Sapin lumineux LED Bouleau“, dieselbe Lage wie bei WBF.
 - **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
   und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
   Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen

@@ -313,3 +313,46 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
   hat in ES, FR und IT ein Semikolon, das im DE-Text nicht steht. Der Stand kommt vermutlich von Daniel, deshalb nur
   im Bericht vermerkt.
 - **Blöcke aus anderen Familien:** OL nutzt `ola-g40-r2` und `ola-g40-r3` (Hero7a), dort nicht neu geschrieben.
+
+### Rest4: CSL, OL-S11, OL-ST38, WBF (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Lichtervorhang | cortina de luces | rideau lumineux | tenda luminosa |
+| Lichtstränge | hilos de luz | brins lumineux | fili luminosi |
+| Gardine | visillo | voilage | tenda |
+| Terrassentür | puerta de la terraza | porte-fenêtre | portafinestra |
+| Flur | recibidor | entrée | ingresso |
+| Konsole | consola | console | consolle |
+| Timer | temporizador | minuteur | timer |
+| Fernbedienung | mando a distancia | télécommande | telecomando |
+| Ziegelwand | pared de ladrillo | mur de briques | muro di mattoni |
+| Bistrotisch | mesa de bistró | table de bistrot | tavolino da bistrot |
+| bernsteinfarben | color ámbar | ambrée | color ambra |
+| Sitzecke aus Kies | zona de estar de grava | coin salon en gravier | angolo relax in ghiaia |
+| Liegestühle | tumbonas | chaises longues | sdraio |
+| überdachte Veranda | porche (cubierto) | porche (couvert) | portico (coperto) |
+| Hollywoodschaukel | balancín | balancelle | dondolo |
+| Stadtgarten | jardín urbano | jardin de ville | giardino di città |
+| Hochbeete | bancales elevados | bacs surélevés | aiuole rialzate |
+| Strahlwasser (IP45) | chorros de agua | jets d’eau | getti d'acqua |
+| Birken-Lichterbaum | árbol de luces (LED) abedul | arbre lumineux (LED) bouleau | albero luminoso (a LED) betulla |
+| Krone (Baum) | copa | couronne | chioma |
+| Arbeitszimmer | despacho | bureau | studio |
+| Bücherregal | estantería | bibliothèque | libreria |
+| Lichtfiguren mit Erdspieß | figuras luminosas con estaca | figurines lumineuses à piquet | figure luminose con picchetto |
+
+- **Begriffe aus den Alt-Texten der Asset-Instanz:** Lichterbaum Birke, Krone, Gardine, Flur, Terrassentür, Veranda,
+  Hollywoodschaukel, Hochbeete, Stadtgarten, Kies-Sitzecke und bernsteinfarben folgen `alt_uebersetzung_rest4.csv`,
+  damit Bild und Text auf derselben Seite gleich heißen.
+- **Veranda in IT, offen:** Hier steht „portico“ wie in den Alt-Texten, denn die Bilder zeigen einen offenen,
+  überdachten Vorbau am Haus. Das italienische „veranda“ meint meist einen verglasten Anbau. Das Glossar ist dabei
+  nicht einheitlich: oben steht „Veranda“ schon als „portico“, die Zeile „Veranda (Gartenhaus)“ dagegen als „veranda“
+  (DCT und NPT, Vorbau am Gartenhaus). Beide Fassungen bleiben vorerst stehen, die Wahl liegt bei Daniel oder Leon.
+  ES und FR sagen in allen Fällen „porche“.
+- **Gardine neben Lichtervorhang in IT:** beide heißen „tenda“, der Vorhang immer mit Zusatz („tenda luminosa“).
+- **Pflege `kat-motif` (11.12.):** ES, FR und IT ersetzt. FR stand in der Du-Form mit geraden Apostrophen, jetzt Sie-Form
+  („vous“) mit ’. ES und IT hatten Semikolons, die im DE-Text nicht stehen. Dort ist nur „;“ durch einen Punkt ersetzt,
+  der Wortlaut vom 27.10. bleibt. Die alten Werte stehen im Rückweg `uebersetzung-wbf-rueckweg.json`.
+- **Pflege `kat-curtain` (11.12. 15:49 Uhr) und `kat-led` (Daniel, 11:22 Uhr):** aktuell, nicht angefasst.
+- **Platzhalter:** `wbf-frage-1` behält `{lieferumfang}` unverändert („El paquete incluye {lieferumfang}.“).
