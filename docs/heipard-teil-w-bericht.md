@@ -1,9 +1,9 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 15:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
+**Stand:** Freitag, 11.12.2026, 16:00 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
 Abschnitt 4 läuft: Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3, Translate & Adapt hat nichts
-überschrieben). CTL, DFM, OLAS14 und Hero7a (BLT, BLM, OL-G40, SBLB, VIT) sind geschrieben, gegengelesen und auf der
-Storefront geprüft. Als Nächstes Hero7b (DCT, NPT), danach OLT, OLH-G40, OL und BSL. Offen für Leon: die Theme-Texte
+überschrieben). CTL, DFM, OLAS14, Hero7a (BLT, BLM, OL-G40, SBLB, VIT) und Hero7b (DCT, NPT) sind geschrieben,
+gegengelesen und auf der Storefront geprüft. Als Nächstes OLT, OLH-G40, OL und BSL. Offen für Leon: die Theme-Texte
 der Feature-Blöcke (Befunde).
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
@@ -262,7 +262,35 @@ Blockfelder `alt` übernehmen den Wortlaut der Alt-Liste der Asset-Instanz, wenn
   Leerzeichen vor dem Fragezeichen und Umbrüche sind sauber. Dabei fiel die Beschriftung des Vergleichs-Schiebers auf
   (siehe Befunde, „Theme-Texte der Feature-Blöcke“).
 - **Asset-Instanz:** Zeiten gemeldet um 15:40 Uhr. Sie schreibt danach die Alt-Texte für CSL, OL-S11, OL-ST38 und WBF
-  (Liste `alt_uebersetzung_rest4.csv`); kein Widerspruch von mir.
+  (Liste `alt_uebersetzung_rest4.csv`); kein Widerspruch von mir. Sie meldet 258 Werte, geschrieben 15:41 Uhr.
+
+### 4 A, Hero7b: DCT und NPT (2 Produkte)
+
+- **Umfang:** 29 Metaobjekte, 237 Werte:
+  - DCT (hp-dct-200): Set `dct`, 8 Blöcke (b1, b2, r1, r2, r3, Schieber, Sticky, Hotspot), 4 Fragen und der
+    Pflege-Eintrag `kat-curtain`; 14 Metaobjekte, 114 Werte.
+  - NPT (hp-npt-210): Set `npt`, 9 Blöcke (zusätzlich `npt-b2-zusatz`), 4 Fragen und `kat-net`; 15 Metaobjekte,
+    123 Werte.
+- **Alt-Felder:** 39 Werte wörtlich aus `alt_uebersetzung_hero7.csv`, keine eigenen.
+- **Glossar:** Abschnitt 8 um Hero7b ergänzt (Lichtervorhang, Lichternetz, Stränge, Hauptleitung, Maschen u. a.).
+  Bereits übersetzte gleiche DE-Texte („Mit und ohne“, „Die Fernbedienung“, „8 Leuchtmodi.“ usw.) haben denselben
+  Wortlaut wie in den anderen Familien.
+- **Pflege:** `kat-curtain` und `kat-net` waren vom 27.11. und seit der DE-Änderung veraltet. FR stand in der Du-Form,
+  `kat-net` nannte in allen drei Sprachen ein Netzteil statt der Steckdose. Beide ersetzt, die alten Werte stehen als
+  `vorherWerte` im Rückweg.
+- **Vorher:** sonst ES, FR und IT an allen 27 Metaobjekten leer, gelesen um 15:22 Uhr und um 15:47 Uhr direkt vor dem
+  Schreiben erneut. Rückwege: `uebersetzung-dct-rueckweg.json`, `uebersetzung-npt-rueckweg.json`.
+- **Prüfung vor dem Schreiben:** im ersten Lauf 6 Funde, alle Semikolon (DE hat an diesen Stellen keines). Durch Komma
+  oder Punkt ersetzt, danach 0 Funde.
+- **Geschrieben** in vier Teilen, keine `userErrors`:
+  - DCT 15:48:15 bis 15:48:17 Uhr (7 Metaobjekte, 69 Werte) und 15:49:11 bis 15:49:13 Uhr (7, 45);
+  - NPT 15:50:32 bis 15:50:34 Uhr (8, 78) und 15:51:23 bis 15:51:25 Uhr (7, 45).
+- **Gegenlesung 15:52 Uhr:** 237 von 237 gleich Soll, keine veraltet, DE-Digests unverändert.
+- **Storefront 15:52 bis 15:53 Uhr:** 16 von 16 Seiten bestanden: hp-dct-200 und hp-npt-210, je DE, ES, FR und IT
+  bei 1440 und 390. Je Seite 41 Texte und 6 bzw. 7 Alt-Texte, einschließlich Pflege-Text, Sticky-Zeilen und
+  Zusatzzeile. Am Bild NPT IT mobil nachgesehen: Umbrüche und Apostrophe sauber; der Schieber zeigt „DA“ und „AN“
+  (Theme-Text, siehe Befunde).
+- **Asset-Instanz:** Zeiten gemeldet um 15:53 Uhr.
 
 ## Befunde, nicht geändert
 

@@ -1,0 +1,222 @@
+{
+ "familie": "DCT",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 15:22 Uhr, vor dem Schreiben um 15:46 Uhr erneut geprüft",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974560077",
+   "handle": "dct",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969284429",
+   "handle": "dct-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969317197",
+   "handle": "dct-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969382733",
+   "handle": "dct-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365066573",
+   "handle": "dct-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500365099341",
+   "handle": "dct-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969415501",
+   "handle": "dct-schieber",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823549773",
+   "handle": "dct-sticky",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969448269",
+   "handle": "dct-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948247373",
+   "handle": "dct-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948280141",
+   "handle": "dct-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948312909",
+   "handle": "dct-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948345677",
+   "handle": "dct-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509202765",
+   "handle": "kat-curtain",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Tensa primero el cable principal horizontal, por ejemplo sobre ganchos en el marco de la ventana, en una barra de cortina o con ganchos adhesivos en la pared. Los hilos colgantes se desenredan mejor cuando la cortina ya está colgada, hilo a hilo y de arriba abajo.\nLleva el cable de alimentación por un lateral hasta el enchufe. Para limpiarla, pasa un paño seco por los hilos, desenchufándola antes. Para guardarla, junta los hilos en paralelo, enrolla el cable principal a su alrededor y colócala plana en una caja: así la cortina no se enredará.\nSi la cortina puede colgarse al aire libre lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "2cfa7378660833a540e29530a3d40ecc91ff7e81609223ec1a0d846391dd2d15"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Commence par tendre le câble principal horizontal, par exemple sur des crochets au cadre de la fenêtre, sur une tringle à rideau ou avec des crochets adhésifs au mur. Les brins suspendus se démêlent plus facilement une fois le rideau en place, brin par brin, de haut en bas.\nFais passer le câble d'alimentation sur le côté jusqu'à la prise. Pour le nettoyage, passe un chiffon sec sur les brins, après avoir débranché. Pour le rangement, pose les brins parallèlement, enroule le câble principal autour et range le tout à plat dans une boîte : le rideau restera sans nœuds.\nPour savoir si le rideau peut être installé dehors, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "2cfa7378660833a540e29530a3d40ecc91ff7e81609223ec1a0d846391dd2d15"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Tendi prima il cavo principale orizzontale, ad esempio su ganci al telaio della finestra, su un bastone per tende o con ganci adesivi alla parete. I fili pendenti si districano meglio quando la tenda è già appesa, uno alla volta dall'alto verso il basso.\nPorta il cavo di alimentazione lateralmente fino alla presa. Per pulirla passa un panno asciutto sui fili, dopo averla scollegata. Per conservarla, affianca i fili, avvolgi il cavo principale intorno e riponi tutto in piano in una scatola: così la tenda resta senza nodi.\nSe la tenda può essere appesa all'aperto lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "2cfa7378660833a540e29530a3d40ecc91ff7e81609223ec1a0d846391dd2d15"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

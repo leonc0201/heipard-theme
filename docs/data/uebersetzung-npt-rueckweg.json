@@ -1,0 +1,236 @@
+{
+ "familie": "NPT",
+ "zweck": "Rückweg für Teil W 4 A: Übersetzungen ES/FR/IT der Metaobjekte dieser Familie",
+ "gelesen_vorher": "11.12.2026 15:22 Uhr, vor dem Schreiben um 15:46 Uhr erneut geprüft",
+ "vorher": "ohne Übersetzung, außer 3 Werten mit vorherWerte unten",
+ "rueckweg": "translationsRemove je Ressource mit den Schlüsseln unten und locales es, fr, it; wo vorherWerte steht, diese danach wieder registrieren",
+ "ressourcen": [
+  {
+   "resourceId": "gid://shopify/Metaobject/439974592845",
+   "handle": "npt",
+   "translationKeys": [
+    "heading",
+    "heading_kicker"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969481037",
+   "handle": "npt-b1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969513805",
+   "handle": "npt-b2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/501001322829",
+   "handle": "npt-b2-zusatz",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969546573",
+   "handle": "npt-r1",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500366278989",
+   "handle": "npt-r2",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/500366311757",
+   "handle": "npt-r3",
+   "translationKeys": [
+    "alt",
+    "body",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969579341",
+   "handle": "npt-schieber",
+   "translationKeys": [
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/445823582541",
+   "handle": "npt-sticky",
+   "translationKeys": [
+    "alt",
+    "body",
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439969644877",
+   "handle": "npt-hotspot",
+   "translationKeys": [
+    "kicker",
+    "title"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948575053",
+   "handle": "npt-frage-1",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948607821",
+   "handle": "npt-frage-2",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948640589",
+   "handle": "npt-frage-3",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/439948673357",
+   "handle": "npt-frage-4",
+   "translationKeys": [
+    "antwort",
+    "frage"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/440509301069",
+   "handle": "kat-net",
+   "translationKeys": [
+    "text"
+   ],
+   "locales": [
+    "es",
+    "fr",
+    "it"
+   ],
+   "vorherWerte": [
+    {
+     "key": "text",
+     "locale": "es",
+     "value": "Extiende primero la red en plano y enciéndela una vez. Después colócala sobre un seto, arbusto, valla o barandilla y fíjala por las esquinas con ganchos o bridas; no la tenses, debe quedar apoyada sin tirantez. El cable de alimentación va desde una esquina hasta la fuente de alimentación.\nLímpiala con un paño seco, desenchufándola antes. Para guardarla, dóblala en plano, sin enrollarla: así la malla conserva su forma.\nSi la red es apta para exterior lo encontrarás en los Detalles técnicos, en Grado de protección.",
+     "translatableContentDigest": "30a0831770a98cf476f09b2b3e4f5888f379ad68108f9c071dcfd3529cec8bb9"
+    },
+    {
+     "key": "text",
+     "locale": "fr",
+     "value": "Étale d'abord le filet à plat et allume-le une fois. Pose-le ensuite sur une haie, un buisson, une clôture ou une rambarde et fixe-le aux coins avec des crochets ou des serre-câbles ; ne tends pas le filet, il doit reposer librement. Le câble d'alimentation part d'un coin jusqu'au bloc d'alimentation.\nNettoyage avec un chiffon sec, après avoir débranché. Pour le rangement, plie le filet à plat au lieu de l'enrouler : les mailles garderont leur forme.\nPour savoir si le filet convient à l'extérieur, consulte l'Indice de protection dans les Détails techniques.",
+     "translatableContentDigest": "30a0831770a98cf476f09b2b3e4f5888f379ad68108f9c071dcfd3529cec8bb9"
+    },
+    {
+     "key": "text",
+     "locale": "it",
+     "value": "Stendi prima la rete in piano e accendila una volta. Poi appoggiala su una siepe, un cespuglio, una recinzione o una ringhiera e fissala agli angoli con ganci o fascette; non tenderla, deve appoggiarsi morbidamente. Il cavo di alimentazione parte da un angolo e arriva all'alimentatore.\nPulizia con un panno asciutto, dopo averla scollegata. Per conservarla, piega la rete in piano invece di arrotolarla: così le maglie mantengono la forma.\nSe la rete è adatta all'esterno lo trovi nei Dettagli tecnici, alla voce Grado di protezione.",
+     "translatableContentDigest": "30a0831770a98cf476f09b2b3e4f5888f379ad68108f9c071dcfd3529cec8bb9"
+    }
+   ],
+   "hinweis": "Diese Werte standen vorher da, als veraltet markiert. Rückweg: translationsRemove, dann translationsRegister mit vorherWerte (sie gelten danach als aktuell, nicht mehr als veraltet)."
+  }
+ ]
+}

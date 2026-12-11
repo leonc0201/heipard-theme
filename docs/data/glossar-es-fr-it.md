@@ -252,3 +252,32 @@ stimmt die Asset-Instanz vorher mit mir ab, damit Galerie, Block und Text gleich
 - **Pflege `kat-icicle`:** war seit der DE-Änderung veraltet, in allen drei Sprachen ersetzt.
 - **Blöcke aus anderen Familien:** BLM nutzt `blt-r2` und `blt-r3`, OL-G40 nutzt `ola-g40-r2` und `ola-g40-r3`. Gleicher
   DE-Text bekommt in jeder Familie dieselbe Übersetzung.
+
+### Hero7b: DCT, NPT (11.12.)
+
+| DE | ES | FR | IT |
+|---|---|---|---|
+| Lichtervorhang | cortina de luces | rideau lumineux | tenda luminosa |
+| Lichternetz | red de luces | filet lumineux | rete luminosa |
+| Stränge (Vorhang) | hilos | brins | fili |
+| Hauptleitung | cable principal | câble principal | cavo principale |
+| Zuleitung | cable de alimentación | câble d’alimentation | cavo di alimentazione |
+| Lichtpunkte | puntos de luz | points lumineux | punti luce |
+| Masche, Maschen | malla | mailles | maglie |
+| Gardinenstange | barra de cortina | tringle à rideau | bastone per tende |
+| Klebehaken | ganchos adhesivos | crochets adhésifs | ganci adesivi |
+| Kabelbinder | bridas | serre-câbles | fascette |
+| Hecke, Busch, Strauch | seto, arbusto | haie, buisson, arbuste | siepe, cespuglio, arbusto |
+| Ziegelwand | pared de ladrillo | mur de briques | muro di mattoni |
+| Veranda (Gartenhaus) | porche | porche | veranda |
+| Treppenhaus | escalera | cage d’escalier | scale |
+
+- **Genus:** cortina, red, tenda und rete sind weiblich, rideau und filet männlich. Der IP44-Satz folgt dem Genus:
+  „il est protégé“ für rideau, „è protetta“ für tenda. Das Prüfskript lässt beide Formen zu.
+- **Sticky-Zeilen:** „3 m Zuleitung“ wird kurz „3 m de cable / 3 m de câble / 3 m di cavo“, „Timer“ wie im Glossar
+  „Temporizador / Minuteur / Timer“.
+- **Pflege `kat-curtain` und `kat-net`:** beide vom 27.11., seit der DE-Änderung veraltet, FR in der Du-Form. `kat-net`
+  nannte außerdem ein Netzteil („fuente de alimentación“, „bloc d’alimentation“, „alimentatore“), der DE-Text nennt
+  die Steckdose. Beide in allen drei Sprachen ersetzt.
+- **Semikolon:** Die Prüfung lässt kein Semikolon zu, wenn der DE-Text keines hat. Wo die erste Fassung eines hatte,
+  steht jetzt Komma oder Punkt.
