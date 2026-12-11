@@ -1,0 +1,22 @@
+nr;schluessel;de;sprache;vorher;vorher_veraltet;nachher;grund
+1;section.index.json.heipard_hero.badge_text:1mqj6i0h5cmzf;Weihnachten 2026;es;Temporada 2026 — recién llegado;ja;Navidad 2026;Badge wie DE, ohne Gedankenstrich (W 3.2)
+2;section.index.json.heipard_hero.badge_text:1mqj6i0h5cmzf;Weihnachten 2026;fr;Saison 2026 — fraîchement arrivée;ja;Noël 2026;Badge wie DE, ohne Gedankenstrich (W 3.2)
+3;section.index.json.heipard_hero.badge_text:1mqj6i0h5cmzf;Weihnachten 2026;it;Stagione 2026 — appena arrivato;ja;Natale 2026;Badge wie DE, ohne Gedankenstrich (W 3.2)
+4;section.index.json.heipard_hero.heading:3hzob2gnak5pw;Lasse deine Welt;fr;Lâche ton monde;nein;Laissez votre monde;Rang 3 Daniel: Satz ergibt keinen Sinn; vous (W 4 B.2, B.3)
+5;section.index.json.heipard_hero.accent_word:2we4eg780kqoj;erleuchten.;fr;éclairer.;nein;s’illuminer.;zu Nr. 4, ergibt „Laissez votre monde s’illuminer.“
+6;section.index.json.heipard_bento.heading:2jcrhg8ck8sk6;Finde dein Licht;fr;Trouve ta lumière;nein;Trouvez votre lumière;vous (W 4 B.3)
+7;section.index.json.heipard_season.kicker:1u98q522asdn8;Advent & Weihnachten;es;Temporada;ja;Adviento y Navidad;Rang 3 Daniel: Kicker der Saison-Sektion, veraltet
+8;section.index.json.heipard_season.kicker:1u98q522asdn8;Advent & Weihnachten;it;Stagione;ja;Avvento e Natale;Rang 3 Daniel: Kicker der Saison-Sektion, veraltet
+9;section.index.json.heipard_season.heading:2c85mmepa4wrl;Dein Zuhause im Weihnachtslicht;fr;Ton foyer dans la lumière de Noël;nein;Votre foyer dans la lumière de Noël;vous (W 4 B.3)
+10;section.index.json.heipard_season.description:298bia1hzxt8v;Eisregen für die Dachkante, eine Baum-Lichterkette für den Weihnachtsbaum und ein Lichtervorhang fürs Fenster. Such dir aus, wo es bei dir zuerst leuchten soll.;fr;Pluie de glace pour la bordure du toit, une guirlande lumineuse pour le sapin de Noël et un rideau lumineux pour la fenêtre. Choisis où ça doit briller en premier chez toi.;nein;Pluie de glace pour la bordure du toit, une guirlande lumineuse pour le sapin de Noël et un rideau lumineux pour la fenêtre. Choisissez où la lumière doit briller en premier chez vous.;vous, nur der zweite Satz (W 4 B.3)
+11;section.index.json.heipard_occasions.o1.name:1k2nk7c5j2aa0;Gartenparty;es;Navidad;ja;Fiesta en el jardín;Kachel 1 wie DE, Name wie Menüpunkt Momente > Gartenparty (W 3.2)
+12;section.index.json.heipard_occasions.o1.name:1k2nk7c5j2aa0;Gartenparty;fr;Noël;ja;Fête de jardin;Kachel 1 wie DE, Name wie Menüpunkt (W 3.2)
+13;section.index.json.heipard_occasions.o1.name:1k2nk7c5j2aa0;Gartenparty;it;Natale;ja;Festa in giardino;Kachel 1 wie DE, Name wie Menüpunkt (W 3.2)
+14;section.index.json.heipard_occasions.o2.name:1cls4qpcfvi8b;Weihnachten;es;Jardín y balcón;ja;Navidad;Kachel 2 wie DE, Name wie Menüpunkt (W 3.2)
+15;section.index.json.heipard_occasions.o2.name:1cls4qpcfvi8b;Weihnachten;fr;Jardin & Balcon;ja;Noël;Kachel 2 wie DE, Name wie Menüpunkt (W 3.2)
+16;section.index.json.heipard_occasions.o2.name:1cls4qpcfvi8b;Weihnachten;it;Giardino e balcone;ja;Natale;Kachel 2 wie DE, Name wie Menüpunkt (W 3.2)
+17;section.index.json.heipard_occasions.o3.name:34k78owojv8ju;Gemütlicher Abend;es;Camping;ja;Noche acogedora;Kachel 3 wie DE, Name wie Menüpunkt (W 3.2); FR „Soirée douillette“ ist richtig und bleibt
+18;section.index.json.heipard_occasions.o3.name:34k78owojv8ju;Gemütlicher Abend;it;Campeggio;ja;Serata accogliente;Kachel 3 wie DE, Name wie Menüpunkt (W 3.2)
+19;section.index.json.heipard_occasions.o4.name:13mdisupjk9l9;Camping & Unterwegs;es;Boda y fiesta;ja;Camping y viajes;Kachel 4 wie DE, Name wie Menüpunkt (W 3.2)
+20;section.index.json.heipard_occasions.o4.name:13mdisupjk9l9;Camping & Unterwegs;fr;Mariage & Fête;ja;Camping & Plein air;Kachel 4 wie DE, Name wie Menüpunkt (W 3.2)
+21;section.index.json.heipard_occasions.o4.name:13mdisupjk9l9;Camping & Unterwegs;it;Matrimonio e festa;ja;Campeggio & Viaggi;Kachel 4 wie DE, Name wie Menüpunkt (W 3.2)

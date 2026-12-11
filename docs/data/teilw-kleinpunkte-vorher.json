@@ -1,0 +1,53 @@
+{
+  "zweck": "Teil W 3: Stand vor den Schreibvorgängen am 11.12.2026. Rückweg: DE-Felder per metaobjectUpdate auf den alten Wert, Übersetzungen per translationsRegister mit dem alten Wert und dem dann gültigen DE-Digest (bei vorher leeren Übersetzungen translationsRemove).",
+  "dpm_frage_1": {
+    "gelesen": "11.12.2026, 14:19 Uhr",
+    "geschrieben": "DE antwort 14:19:40 Uhr (metaobjectUpdate), EN antwort 14:19:47 Uhr (translationsRegister, Digest 39396e7fe5df30238562405b4afde3b69333dba1bfd4026743907a40642e8309); frage unverändert",
+    "nachher": {
+      "de_antwort": "30 m mit 300 LEDs, 40 m mit 400 LEDs, 60 m mit 600 LEDs und 80 m mit 800 LEDs.",
+      "en_antwort": "30 m with 300 LEDs, 40 m with 400 LEDs, 60 m with 600 LEDs and 80 m with 800 LEDs."
+    },
+    "id": "gid://shopify/Metaobject/481768079693",
+    "handle": "dpm-frage-1",
+    "type": "product_question",
+    "updatedAt_vorher": "2026-11-03T11:11:19Z",
+    "de": {
+      "frage": "Welche Längen gibt es?",
+      "antwort": "30 m mit 300 LEDs und 60 m mit 600 LEDs."
+    },
+    "digest_vorher": {
+      "frage": "374aeb98cd28bc8cd6621f44fb48b900077018ff7f775d688dc72365d9af01ad",
+      "antwort": "6112d4deb20d135c95207af8217f84e1b907639e00a28122543f764ba4a4cf9b"
+    },
+    "en": {
+      "frage": "What lengths are available?",
+      "antwort": "30 m with 300 LEDs and 60 m with 600 LEDs.",
+      "updatedAt": "2026-11-25T14:46:14Z"
+    },
+    "es_fr_it": "keine Übersetzungen",
+    "pruefung_led_anzahl": "8 Varianten an hp-dpm-300 (einziges Produkt mit dieser Frage): HP-DPM-300/400/600/800 Warmweiß und HP-DPM-300M/400M/600M/800M Multicolor; led_anzahl 300/400/600/800, beleuchtete_laenge 30/40/60/80 m, gesamtlaenge 33/43/63/83 m"
+  },
+  "startseite": {
+    "ressource": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=192437387597",
+    "gelesen": "11.12.2026, 14:08 Uhr",
+    "liste": "docs/data/teilw-startseite.csv (Spalte vorher = Rückweg-Wert, 21 Zeilen)",
+    "geschrieben": "14:22:53 bis 14:22:54 Uhr, ein translationsRegister mit 21 Werten"
+  },
+  "meta_description": {
+    "ressource": "gid://shopify/Shop/97774272845",
+    "schluessel": "meta_description",
+    "gelesen": "11.12.2026, 14:25 Uhr",
+    "de": "Lichterketten, Eisregen, Lichtervorhänge, Solarleuchten und Camping-Lichter von HeiPard. Licht für Weihnachten, Garten, Terrasse und unterwegs.",
+    "de_digest": "1ccfae447a6622fda5edcc0ca08e763116476ca0d3fc73c210f84266b0c32948",
+    "vorher": {"en": null, "es": null, "fr": null, "it": null},
+    "geschrieben": "14:25:38 Uhr, translationsRegister en/es/fr/it; Storefront 14:25 Uhr: description, og:description und twitter:description in allen 5 Sprachen wie gesetzt",
+    "nachher": {
+      "en": "String lights, icicle lights, curtain lights, solar lights and camping lights from HeiPard. Light for Christmas, the garden, the patio and on the go.",
+      "es": "Guirnaldas de luces, lluvia de hielo, cortinas de luces, lámparas solares y luces de camping de HeiPard. Luz para Navidad, jardín, terraza y viajes.",
+      "fr": "Guirlandes lumineuses, pluie de glace, rideaux lumineux, lampes solaires et de camping HeiPard. Lumière pour Noël, le jardin, la terrasse et vos sorties.",
+      "it": "Catene luminose, pioggia di ghiaccio, tende luminose, lampade solari e luci da campeggio di HeiPard. Luce per Natale, il giardino, la terrazza e i viaggi."
+    },
+    "laengen": {"de": 143, "en": 149, "es": 148, "fr": 153, "it": 154},
+    "rueckweg": "translationsRemove auf gid://shopify/Shop/97774272845, Schlüssel meta_description, Sprachen en, es, fr, it"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "zweck": "Teil W 2: main-menu vor dem neuen Hauptpunkt „Hilfe & Kontakt“, gelesen 11.12.2026, 14:08 Uhr. Rückweg: menuUpdate mit genau diesen Punkten (der neue Punkt fällt dabei weg).",
+  "menu": {
+    "id": "gid://shopify/Menu/310521692493",
+    "handle": "main-menu",
+    "title": "Main menu",
+    "items": [
+      {"id": "gid://shopify/MenuItem/774011683149", "title": "Lichterketten", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015577933", "items": [
+        {"id": "gid://shopify/MenuItem/774011715917", "title": "LED-Lichterketten", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015610701"},
+        {"id": "gid://shopify/MenuItem/774011748685", "title": "Für den Weihnachtsbaum", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015643469"},
+        {"id": "gid://shopify/MenuItem/774011781453", "title": "Lichtervorhänge", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015676237"},
+        {"id": "gid://shopify/MenuItem/774011814221", "title": "Eisregen", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015709005"},
+        {"id": "gid://shopify/MenuItem/774011846989", "title": "Cluster-Lichterketten", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015741773"},
+        {"id": "gid://shopify/MenuItem/774011879757", "title": "Lichternetze", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015774541"}
+      ]},
+      {"id": "gid://shopify/MenuItem/774011912525", "title": "Solar & Garten", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015807309", "items": []},
+      {"id": "gid://shopify/MenuItem/774011945293", "title": "Momente", "type": "HTTP", "url": "/#anlaesse", "items": [
+        {"id": "gid://shopify/MenuItem/774011978061", "title": "Gartenparty", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015610701"},
+        {"id": "gid://shopify/MenuItem/774012010829", "title": "Weihnachten", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015643469"},
+        {"id": "gid://shopify/MenuItem/774012043597", "title": "Gemütlicher Abend", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015577933"},
+        {"id": "gid://shopify/MenuItem/774012076365", "title": "Camping & Unterwegs", "type": "COLLECTION", "resourceId": "gid://shopify/Collection/667015610701"}
+      ]}
+    ]
+  },
+  "neu": {"id": "gid://shopify/MenuItem/967465206093", "geschrieben": "11.12.2026, 14:11 Uhr (menuUpdate), Übersetzungen 14:12 Uhr auf gid://shopify/Link/967465206093, Schlüssel title", "title": "Hilfe & Kontakt", "type": "PAGE", "resourceId": "gid://shopify/Page/161497710925", "seite": "contact", "uebersetzungen": {"en": "Help & Contact", "es": "Ayuda y contacto", "fr": "Aide et contact", "it": "Assistenza e contatti"}}
+}
