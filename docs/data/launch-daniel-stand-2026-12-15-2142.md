@@ -134,8 +134,9 @@ Rechtstexte und des alten Trust-Felds keine mehr.
   Meta-Beschreibung. Der IT-Lauf von heute hat es nicht angefasst, die Entscheidung liegt bei Leon.
 
 **Rang 4** (alle unverändert seit 06.12.):
-- 52 Alt-Texte der Kollektionsbilder. Der deutsche Text ist dort Englisch (zum Beispiel „LED String Lights“). An der
-  Storefront nicht gesehen.
+- 52 Alt-Texte der Kollektionsbilder. ES, FR und IT fehlen an allen 52. Der deutsche Text ist bei 6 davon Englisch
+  („LED String Lights“, „Christmas Tree Lights“, „Curtain“, „Icicle“, „Cluster“, „Net“), bei den übrigen 46 ein
+  deutscher Satz (gegengelesen von der Asset-Instanz, 22:00 Uhr). An der Storefront nicht gesehen.
 - 3 Alt-Texte von Bildern in Files, die an keinem Produkt hängen, aber auf der Startseite stehen (Hero und Story):
   Dateien 64418342306125, 66045477519693, 66895960408397. Auf ES, FR und IT steht der deutsche Alt-Text im HTML.
   Inhalt DE und EN kommt von der Asset-Instanz (Auftrag 41).

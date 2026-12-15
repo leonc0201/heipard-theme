@@ -866,7 +866,8 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   - Rang 1: das alte Vorlagenfeld der Trust-Kachel 4. Es ist veraltet und hat Gedankenstriche, die Kachel zeigt aber
     inzwischen einen anderen, richtigen Text.
   - Rang 4:
-    - 52 Alt-Texte der Kollektionsbilder (DE-Text auf Englisch, seit 06.12. unverändert)
+    - 52 Alt-Texte der Kollektionsbilder ohne ES, FR und IT. Der DE-Text ist bei 6 Englisch, bei 46 ein deutscher
+      Satz. Das liegt außerhalb von Abschnitt 3 der Asset-Instanz; sie hat es notiert und fragt Leon.
     - die 3 Alt-Texte der Startseite
     - die 7 Blockfelder
 - **In der Liste, aber nicht gezählt:**
