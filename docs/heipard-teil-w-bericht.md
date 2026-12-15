@@ -1,14 +1,11 @@
 # Teil W: Bericht
 
-**Stand:** Freitag, 11.12.2026, 19:50 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt und auf der Storefront geprüft.
-Abschnitt 4 A: Alle geplanten Familien sind durch. Die Asset-Instanz hat gegen 14:18 Uhr freigegeben (Lauf w3,
-Translate & Adapt hat nichts überschrieben). Alle Familien sind geschrieben, gegengelesen und auf der Storefront
-geprüft, zuletzt Rest11 (DPM, DPT, OLS-S11, OLS-ST38, UCP, UCT, VAM, VLM, FSF, FXF, RMP und die Alt-Felder von RPM).
-Bewusst offen sind die Sets der Entwürfe SOLM, STT und DGM-048. Ob sonst kein Feld fehlt, zeigt die Schlussmessung
-4 D. Abschnitt 4 B ist erledigt (19:35 bis 19:46 Uhr, Sprachdateien Commit `d31d1dc`, 32 Übersetzungswerte im Admin).
-Die Stichprobe 4 C für den 11.12. ist mit allen 53 Familien neu gezogen. Als Nächstes kommt 4 D.
-Offen für Leon: die Theme-Texte der Feature-Blöcke, drei DE-Befunde und IT „Lucchetta“ und „catena di luci“ an
-weiteren Titeln und Typen (4 B). Offen für Daniel: FR „rouleau“ oder „bobine“ für die Kabelrolle.
+**Stand:** Dienstag, 15.12.2026, 21:35 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A und 4 B erledigt und
+abgenommen. Am 15.12. Leons Antworten zu 4 B umgesetzt (siehe „4 B Nachtrag“): IT „catena luminosa“ an 124 Werten
+(21:20 bis 21:24 Uhr), FR-Überschriften auf „vous“ und die Schilder am Licht-Regler in ES, FR und IT (Commit `ea23bf0`).
+Die Schlussmessung 4 D läuft, danach die Stichprobe 4 C für den 15.12. Offen für Leon: Shop-Meta-Beschreibung (am 11.12.
+um 20:42 Uhr fremd geändert), 7 weitere IT-Produkttypen („Luccicante“, „ad albero“), Alt-Feld des Blocks bsm-r1. Offen
+für Daniel: FR „rouleau“ oder „bobine“. Teil U 6 startet, sobald heipard.com Hauptdomain und das Passwort weg ist.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -721,6 +718,136 @@ Lieferumfang steht jetzt auch IT „catena luminosa“.
   DE daneben. Daniels Anmerkungen dazu kommen ins Glossar.
 - Die erste Fassung um 16:55 Uhr umfasste 22 Familien. Um 19:26 Uhr habe ich sie mit allen 53 Familien des Tages neu
   gezogen, also mit Rest6 bis Rest11. Startwert und Verfahren sind gleich geblieben, RPM fehlt (nur Alt-Felder).
+
+### 4 B Nachtrag, Leons Antworten (15.12.)
+
+Leon hat am 15.12. 4 B abgenommen und die zwei offenen Fragen beantwortet. FR „rouleau“ oder „bobine“ bleibt, bis
+Daniel entscheidet; er ist diese Woche krank.
+
+**1. IT „catena di luci“ und „Lucchetta“ werden „catena luminosa“** (Titel, Produkttypen und Beschreibungen der
+aktiven Produkte, Entwürfe bleiben).
+
+- **Liste vorher:** am 15.12. ab 20:52 Uhr aus dem Storefront-JSON (DE und IT, 110 aktive Produkte) und aus den
+  IT-Produktseiten (SEO-Titel und SEO-Beschreibung) gezogen. Die Entwürfe sind im Storefront-JSON nicht enthalten.
+- **Umfang:** 124 Werte an 68 Produkten:
+  - 50 Produkttypen
+  - 21 Titel
+  - 16 Beschreibungen
+  - 26 SEO-Beschreibungen
+  - 11 SEO-Titel
+
+  Die SEO-Felder habe ich mitgenommen, weil Leon „überall“ geschrieben hat und sie in den Suchergebnissen stehen.
+  Wo ein Produkt keinen eigenen SEO-Titel hat, setzt Shopify den Produkttitel ein (auf 70 Zeichen gekürzt). Diese
+  Fälle hat der neue Titel mit erledigt.
+- **Regeln** (in dieser Reihenfolge, damit Adjektiv und Mehrzahl stimmen):
+  - „Catena di luci solari“ → „Catena luminosa solare“
+  - „catene di luci“ → „catene luminose“
+  - „Catena di luci“ → „Catena luminosa“
+  - „Lucchetta“ → „Catena luminosa“
+
+  Die Wörter nach dem neuen Begriff habe ich alle geprüft (da, a, per, ad, di, RGB, solare, Verben). Keine weitere
+  Angleichung nötig.
+- **Neue Produkttypen:**
+
+  | Produkttyp | Anzahl |
+  |---|---|
+  | Catena luminosa da esterno | 20 |
+  | Catena luminosa solare | 11 |
+  | Catena luminosa a batteria | 7 |
+  | Catena luminosa per albero | 3 |
+  | Catena luminosa a grappolo | 3 |
+  | Catena luminosa da campeggio | 2 |
+  | Catena luminosa ad albero | 2 |
+  | Catena luminosa RGB smart | 2 |
+- **Sonderfall hp-ola-s14-50-eu, SEO-Titel:**
+  - DE: leer, Shopify zeigt dort den Produkttitel.
+  - IT, vorher: eine veraltete Übersetzung mit „30 m“, die auf der Storefront zu sehen war.
+  - IT, jetzt: der neue IT-Produkttitel („… S14, 27 m, bianco caldo, dimmerabile“), gebunden an den Digest des leeren
+    DE-Werts. Im Admin ist der Wert seitdem nicht mehr veraltet.
+- **Digest:** Für Titel, Typ und Beschreibung ist es der SHA-256 des DE-Werts aus dem Storefront-JSON. Die SEO-Digests
+  kommen aus dem Admin; dazu habe ich SHA-256 der DE-Seite gegengerechnet, gleich an allen 50 Feldern mit DE-Wert.
+
+**Geschrieben** (15.12., nur `locale` it, Shop vor jedem Teil geprüft, jedes Mal „HeiPard“, 0 userErrors):
+
+| Zeit | Teil | Werte |
+|---|---|---|
+| 21:20:37 | b5p1 | 16 |
+| 21:21:22 | b5p2 | 19 |
+| 21:22:27 | b5p3 | 36 |
+| 21:23:08 | b5p4 | 18 |
+| 21:23:48 | b5p5 | 19 |
+| 21:24:26 | b5p6 | 16 |
+
+**Prüfungen:**
+- **Mutationen:** Gesendet ist gleich der Liste, in allen 6 Teilen; nichts fehlt, nichts ist anders, nichts kam dazu.
+- **Zurückgelesen** um 21:25 Uhr:
+  - Storefront-JSON und 33 IT-Produktseiten: 124 von 124 wie geschrieben.
+  - In Titel, Typ, Beschreibung, SEO-Titel und SEO-Beschreibung der 110 aktiven Produkte: kein „catena di luci“ und
+    kein „Lucchetta“ mehr.
+  - Im Admin, Stichprobe an zwei Produkten: neue Zeitstempel, kein Schlüssel veraltet.
+- **Storefront IT** 21:26 bis 21:27 Uhr, 1440 und 390 px, kein Überlauf:
+  - Produktseiten: hp-ol-30, hp-cl-1-eu, hp-ctl-300-eu, hp-ols-a60-16-eu, hp-ola-s14-50-eu, pvc-150g.
+  - Dazu `/it/collections/all` und die Suche nach „catena“.
+  - Ergebnis: Titel, Produkttyp über dem Titel und Beschreibung mit „catena luminosa“. Im sichtbaren Text steht nirgends
+    der alte Begriff.
+  - Einziger Rest: „Catene di luci“ in `og:description` an Seiten ohne eigene SEO-Beschreibung und in der
+    Meta-Beschreibung der Suche. Das kommt aus der Shop-Meta-Beschreibung, siehe unten.
+- **Listen und Rückweg:** `docs/data/teilw-4b-it-catena-luminosa.csv` (124 Zeilen, vorher und nachher) und
+  `teilw-4b-it-catena-luminosa-rueckweg.json`.
+- **Asset-Instanz:** Vorher um 21:00 Uhr angekündigt (ihre Wache w14 lief 21:05 bis 21:09 Uhr, ohne Befund). Um
+  21:28 Uhr habe ich ihr Uhrzeiten und Liste für w15 geschickt.
+
+Damit sind die Punkte „Offen für Leon“ aus 4 B (12 × „Lucchetta“, „catena di luci“ in Titeln, Typen und Beschreibungen)
+und die passenden Zeilen in den Befunden unten (OLAS14, OL-G40, BLT, BLM, DFM, SBLB, OLH-G40, OL-S11, OL-ST38,
+OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucchetta“) erledigt.
+
+**2. FR-Überschriften der Feature-Blöcke auf „vous“** und dabei gefunden: **Schilder am Licht-Regler**.
+
+- **Sprachdateien,** Commit `ea23bf0` (21:02:02 Uhr, live 21:02:15 bis 21:02:16 Uhr, MD5 gleich dem Git-Stand):
+  - FR `heipard.blocks.steuerung.title` „Essaie-le“ → „Essayez-le“
+  - FR `heipard.blocks.schieber.title` „Tire le curseur“ → „Tirez le curseur“
+  - FR `heipard.blocks.farbwechsel.title` „Change la couleur“ → „Changez la couleur“
+  - `heipard.blocks.schieber.off` und `.on`, die zwei Schilder links und rechts am Licht-Regler, waren maschinell
+    falsch übersetzt: ES „De“ und „A“, FR „De“ und „Un“, IT „Da“ und „An“ (aus „Aus“ und „An“). Neu: ES „Apagado“ und
+    „Encendido“, FR „Éteint“ und „Allumé“, IT „Spento“ und „Acceso“. Das gehört nicht zu Leons Antwort; es ist ein
+    Fehler, den meine Prüfung gefunden hat, und meine Sprachdatei. Platz ist genug, die Schilder sind frei stehende
+    Pillen.
+- **Vor dem Commit:** Theme Check unverändert (tc17 = tc2), JSON gültig, `git pull` ohne Änderung.
+- **Storefront** an hp-blm-100-eu: Die Schilder zeigen in ES, FR und IT die neuen Wörter.
+- **Die drei FR-Überschriften** sind Ersatztexte. Sie erscheinen nur, wenn ein Feature-Block keine eigene Überschrift
+  hat; außerdem dienen sie als Ersatz-Alt-Text. An den geprüften Seiten (hp-blm-100-eu, hp-ctl-180m, hp-ctl-210-eu-1)
+  stehen die Überschriften der Metaobjekte, die schon „vous“ verwenden.
+- **Rückweg:** `git revert ea23bf0`.
+
+**Offen für Leon:**
+- **Shop-Meta-Beschreibung** (`gid://shopify/Shop/97774272845`, `meta_description`):
+  - Um 20:42 Uhr am 11.12. hat jemand außerhalb dieser Sitzung EN, ES, FR und IT neu geschrieben. Meine Werte waren
+    von 14:25 Uhr (3.3).
+  - Das hat die Wache w14 der Asset-Instanz gefunden. Laut meinem Protokoll habe ich zwischen 20 und 22 Uhr an dem
+    Tag nichts geschrieben.
+  - Neu ist unter anderem IT „Catene di luci …“, ES „para llevar“ für „unterwegs“ und EN „light curtains“.
+  - IT taucht als `og:description` und in der Suche auf.
+  - Mein Vorschlag: meine Werte von 14:25 Uhr wiederherstellen (IT „Catene luminose …“). Ich schreibe erst auf dein
+    Wort.
+- **Weitere IT-Produkttypen mit derselben Lage,** nicht angefasst, weil die Antwort nur „catena di luci“ und
+  „Lucchetta“ nennt:
+  - „Luccicante per alberi“ an hp-ctl-180m, -240, -240m und -300-eu
+  - „Luccicante RGB smart“ an hp-rgb-200a (rgb-300a und -500a heißen jetzt „Catena luminosa RGB smart“)
+  - „Catena luminosa ad albero“ an hp-ctl-210-eu-1 und -360-eu. Hier ist nur der Begriff jetzt richtig; die anderen
+    Produkte mit demselben DE-Typ „Baum-Lichterkette“ heißen „Catena luminosa per albero“.
+
+  Mit „per albero“ und „RGB smart“ wären es 7 Werte. Ich mache sie auf dein Wort.
+- **Feature-Block bsm-r1** (Metaobjekt 481776861517), Feld alt:
+  - Die Asset-Instanz hat an den Bildern von hp-bsm-002 auf dein Wort „Rentier“ durch „Hirsch“ ersetzt.
+  - Der Block hat im Feld alt noch DE „Eine Rentier-Silhouette …“, dazu ES reno, FR renne, IT renna. EN ist schon „deer“.
+  - Soll ich ihn mit den Texten der Asset-Instanz angleichen?
+
+### 4 C, Stichprobe 15.12.
+
+- `docs/data/uebersetzung-stichprobe-2026-12-15.md`, gezogen nach der Schlussmessung 4 D:
+  - IT: 10 Zeilen aus dem Lauf „catena luminosa“, nach Feldart gestreut, fester Startwert 1512.
+  - ES (2 Zeilen) und FR (5 Zeilen): alle Zeilen des Tages, weil es weniger als 10 sind.
+  - DE steht jeweils daneben.
 
 ## Befunde, nicht geändert
 

@@ -1,0 +1,1157 @@
+{
+ "zweck": "Teil W 4 B Nachtrag 15.12.: IT catena luminosa, alte Werte wieder registrieren (translationsRegister, locale it)",
+ "aufrufe": [
+  {
+   "resourceId": "gid://shopify/Product/10812082028877",
+   "handle": "hp-blm-100-eu",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929056678221",
+   "handle": "hp-blt-050",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085502285",
+   "handle": "hp-blt-100-eu-1",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085535053",
+   "handle": "hp-bsl-100-1p",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085567821",
+   "handle": "hp-bsl-100-2p",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058087245",
+   "handle": "hp-bsl-50-1p",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085600589",
+   "handle": "hp-bsl-50-2p",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a batteria",
+     "translatableContentDigest": "8014a4b7eb6412c2cba43fda0581aa0efa63d6207e83186856557fc5643f52da"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085633357",
+   "handle": "hp-cl-1-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da campeggio HeiPard, arrotolabile, 10 m, luce bianca calda, per interni ed esterni, 3 in 1",
+     "translatableContentDigest": "244d0b5e930dc27bcd7d91591b2eba3c12d96e81a42cdaaebf8e103e14d7e3aa"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da campeggio",
+     "translatableContentDigest": "4c260106eecdc46b94caa35cae8ec60ba34fabeb585495d0aa732d47e2d5af39"
+    },
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Quando sei in campeggio, puoi srotolare la catena di luci dalla lanterna e appenderla tra la tenda e un albero; sul balcone in città può essere fissata lungo la ringhiera, e la sua luce bianco caldo da 3000 Kelvin non abbaglia la sera. Questo modello 3 in 1 unisce una catena di luci, una lampada da campeggio e un power bank: la catena retrattile è lunga 10 m e ha 100 LED, mentre la lampada ne ha 24, a cui si aggiungono 8 LED rossi lampeggianti.</p>\n<p>Puoi scegliere tra 8 modalità di illuminazione e impostare tramite il timer una durata di 4, 6 o 8 ore; la catena di luci può illuminare fino a 30 ore. La batteria si ricarica con il cavo USB incluso in 6-8 ore e, tramite USB, la lanterna può ricaricare anche il tuo cellulare. Con grado di protezione IP44 è resistente agli schizzi d'acqua ed è adatta per interni ed esterni; misura 112 x 34 mm.</p>",
+     "translatableContentDigest": "1cf14bcc0560824390fd0284e06b629c680301790cb15f235e66e2a1ef4c616e"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da campeggio di HeiPard, 3 in 1 con lanterna e power bank, 10 m con 100 LED bianco caldo. Con 8 modalità di illuminazione, timer e protezione IP44.",
+     "translatableContentDigest": "30a0127ba078e849bc0b27a206bbdcf222b767346b78d8096e31c2f662d7ffb2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085666125",
+   "handle": "hp-cl-2-eu",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da campeggio",
+     "translatableContentDigest": "4c260106eecdc46b94caa35cae8ec60ba34fabeb585495d0aa732d47e2d5af39"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085764429",
+   "handle": "hp-ctl-180",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci per albero",
+     "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+    },
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Nel soggiorno al buio, la sera, l’albero addobbato diventa il centro dell’attenzione: come mantello luminoso, le catene di luci scendono dalla cima fino al ramo più basso. 180 LED sono posizionati a intervalli di 10 cm su catene lunghe 1,5 m, emettono una luce bianca calda a 2700 Kelvin e creano un’atmosfera festosa senza abbagliare.</p>\n<p>Puoi scegliere tra 8 modalità di illuminazione e regolare l’intensità su quattro livelli, dal 25 al 100 percento; il telecomando è incluso. La catena è adatta sia per interni che per esterni ed è protetta dagli schizzi d’acqua secondo la classe IP44, quindi può illuminare anche l’abete nel giardino di casa. Si collega alla presa di corrente tramite un cavo di alimentazione lungo 3 m, mentre i LED sono montati su filo di rame.</p>",
+     "translatableContentDigest": "b2fd7ebe34e5bcf1380609460965660389f0860c9a5befc86721330e4a90d7c2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058218317",
+   "handle": "hp-ctl-180m",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Appoggiata sull'albero partendo dalla cima, la catena di luci scende uniformemente sui rami, senza doverla avvolgere giro dopo giro. 180 LED colorati sono distribuiti a intervalli di 10 cm su una lunghezza di 1,5 m.</p><p>Con il telecomando incluso puoi scegliere tra 8 modalità di illuminazione e regolare la luminosità su quattro livelli. La catena si collega a una presa di corrente, il cavo di alimentazione è lungo 3 m ed è protetta contro gli schizzi d'acqua in conformità con la classe IP44, quindi può essere utilizzata sia all'interno che all'esterno.</p>",
+     "translatableContentDigest": "70ace5de0f599b5b9920dc2c80d2e35bb59c608c6ff20a890081bfb9a39f2f2d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812085797197",
+   "handle": "hp-ctl-210-eu-1",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci ad albero",
+     "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058316621",
+   "handle": "hp-ctl-240m",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Appoggiata sopra l'albero partendo dalla cima, la catena di luci scende uniformemente sui rami, senza doverla avvolgere giro dopo giro. 240 LED colorati sono distribuiti a intervalli di 10 cm su una lunghezza di 2 m.</p><p>Con il telecomando incluso puoi scegliere tra 8 modalità di illuminazione e regolare l'intensità su quattro livelli. La catena si collega a una presa di corrente, il cavo di alimentazione è lungo 3 m ed è protetta dagli schizzi d'acqua in conformità con la classe IP44, quindi può essere utilizzata sia all'interno che all'esterno.</p>",
+     "translatableContentDigest": "a1fb9663b500bddfb5f4bfe9dacb456d2cbfb44cf160f4bef0bac820bd40c3cb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086190413",
+   "handle": "hp-ctl-300-eu",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Nel soggiorno al buio, l'albero addobbato diventa la protagonista della serata: come una mantellina luminosa, le catene di luci scendono dalla cima fino al ramo più basso. 300 LED sono disposti a intervalli di 10 cm su catene lunghe 2,5 m, emettono una luce bianca calda a 2700 Kelvin e creano un'atmosfera festosa senza abbagliare.</p>\n<p>Puoi scegliere tra 8 modalità di illuminazione e regolare l'intensità su quattro livelli, dal 25 al 100 percento; il telecomando è incluso. La catena è adatta per interni ed esterni ed è protetta dagli schizzi d'acqua secondo la classe IP44, quindi può illuminare anche l'abete nel giardino di casa. Si collega alla presa di corrente tramite un cavo di alimentazione lungo 3 m e i LED sono montati su filo di rame.</p>",
+     "translatableContentDigest": "ff76c3ab3878de8eeb9eac9a1f6a4e7df4d452860a3eba87d9ba515b7b735bdb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086223181",
+   "handle": "hp-ctl-360-eu",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci ad albero",
+     "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086255949",
+   "handle": "hp-ctl-400-eu-1",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci per albero",
+     "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086321485",
+   "handle": "hp-dfm-400-eu-2",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a grappolo",
+     "translatableContentDigest": "22f6851fe09f5bd05872c474a0de5f9c1b658deda3492a4f5f66fecccef623aa"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086354253",
+   "handle": "hp-dfm-600",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a grappolo",
+     "translatableContentDigest": "22f6851fe09f5bd05872c474a0de5f9c1b658deda3492a4f5f66fecccef623aa"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086387021",
+   "handle": "hp-dfm-750-eu",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci a grappolo",
+     "translatableContentDigest": "22f6851fe09f5bd05872c474a0de5f9c1b658deda3492a4f5f66fecccef623aa"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086780237",
+   "handle": "hp-isl-264",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Appesa alla grondaia, al bordo del tetto della casetta in legno o al bordo anteriore della pergola, la catena di luci pende verticalmente e, la sera, crea un effetto ghiacciolo luminoso. La catena è disponibile con 108 LED su una lunghezza illuminata di 3,38 m oppure con 264 LED su 8,25 m, ciascuna in bianco caldo, bianco freddo o multicolore.</p>\n<p>Puoi scegliere tra 8 modalità di illuminazione e regolare l'intensità su quattro livelli; il telecomando è incluso. Con grado di protezione IP44, la catena è protetta dagli schizzi d'acqua, può essere collegata ad altre catene, si alimenta tramite presa di corrente e, grazie al cavo di alimentazione lungo 3 m, raggiunge una lunghezza complessiva di 6,38 m oppure 11,25 m.</p>",
+     "translatableContentDigest": "9b46fc4c14fab1806f29f8b20b6fe4fa6a40c632b6b3f6028c3fa40918503e87"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059004749",
+   "handle": "hp-npt-210",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Adagiata su una siepe o un cespuglio, oppure fissata alla parete, la rete distribuisce i suoi punti luce su tutta la superficie, senza che tu debba posizionare una catena di luci ramo dopo ramo. Misura 3 x 2 m e illumina in bianco caldo, bianco o multicolore.</p><p>Puoi scegliere tra 8 modalità di illuminazione, regolare l'intensità su quattro livelli e impostare il timer per spegnersi dopo 6 o 8 ore. Per superfici più ampie, colleghi altre reti. La rete si collega a una presa di corrente.</p>",
+     "translatableContentDigest": "b87788237e0f72ab64f940cbf836b596907a12a04fe4d1c00adf383e5fa6d21a"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086976845",
+   "handle": "hp-ol-30",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 16,8 m con 30 lampadine, bianco caldo, con telecomando",
+     "translatableContentDigest": "0b1fb6c324e33e03434f40fb4fcd7ebe96a45f5db5f5f38b8e4cc932eedaa0d5"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 16,8 m con 30 lampadine, bianco caldo",
+     "translatableContentDigest": "f9097bd6cde23054731debe2f9a6ce92d52536e484d391bf9d5802f882987775"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812087009613",
+   "handle": "hp-ol-50",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 27 m con 50 lampadine, bianco caldo, con telecomando",
+     "translatableContentDigest": "4c618d3bd848245b310a1fcad8d9238aaf652d5cb0d7217e33441647ae78bfc9"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 27 m, con telecomando",
+     "translatableContentDigest": "8df92698d2d9d26dc520c7650aace49a68d3bd4693ab757c8c3e8f9effd054cb"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 27 m con 50 lampadine G40 bianco caldo. Con 3 modalità di illuminazione, quattro livelli di luminosità, timer, telecomando e protezione IP45.",
+     "translatableContentDigest": "518c04ae8f195912841468f67c8c1a197f953b3014e224fa9a13a68cefd2d42b"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812087238989",
+   "handle": "hp-ol-s11-15",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Dalla parete in mattoni al tavolino da bistrot sul balcone, oppure ad arco sopra l'angolo relax in ghiaia, si distende la catena di luci, con le sue lampadine S11 color ambra che brillano di un bianco caldo da 2200 Kelvin sul cavo nero. Su 7 m sono appese 15 lampadine a intervalli di 50 cm e, con il cavo di alimentazione lungo 3 m, la catena misura 10 m.</p>\n<p>Con il telecomando incluso, puoi controllare la catena dal tavolo senza doverti alzare: puoi regolare l'intensità in quattro livelli e scegliere tra 3 modalità di illuminazione. La catena è adatta per interni ed esterni ed è protetta contro i getti d'acqua secondo la classe IP45. Si collega a una presa di corrente, puoi accoppiare fino a 5 catene e sono incluse 3 lampadine di ricambio.</p>",
+     "translatableContentDigest": "6afc6ee562b3764200faf088c3e3247531192820feb6e427fd907910669affe2"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 7 m con 15 lampadine S11 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45.",
+     "translatableContentDigest": "b0b2265dd9035fb7a6ef72e26297ffdeb0bfc8151818ebf59b4cf919b6b39237"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088353101",
+   "handle": "hp-ol-s11-25",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Dalla parete in mattoni al tavolino da bistrot sul balcone, oppure in linea retta lungo la pergola sopra il lungo tavolo da giardino, si estende la catena di luci, le cui lampadine S11 color ambra sul cavo nero emettono una luce bianco caldo a 2200 Kelvin. Sulla catena sono appese 25 lampadine, distanziate di 50 cm.</p>\n<p>Con il telecomando incluso puoi controllare la catena direttamente dal tavolo, senza doverti alzare: puoi regolare l'intensità in quattro livelli e scegliere tra 3 modalità di illuminazione. La catena è adatta per interni ed esterni ed è protetta contro i getti d'acqua secondo il grado IP45; si collega a una presa di corrente, puoi accoppiare fino a 5 catene e sono incluse 3 lampadine di ricambio.</p>",
+     "translatableContentDigest": "806582db1ba9c116312d7ee3a24ea2e5d09c724e2b736a0ce57c8d15fa7e578a"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con 25 lampadine S11 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45.",
+     "translatableContentDigest": "a61a497137b95482a5041b30b9d1740af2b3c0a93378337c7228c4983bee89d2"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088385869",
+   "handle": "hp-ol-s11-30",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S11, 16,8 m con 30 lampadine, bianco caldo",
+     "translatableContentDigest": "1bc73162bb76babf74f2414d8998c718e7ff407d337ac4b99519940e145ce951"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Dalla parete in mattoni al tavolino da bistrot, davanti alla pergola o ad arco sopra l'area relax in ghiaia, si distende la catena di luci, con le sue lampadine S11 color ambra sul cavo nero che emettono una luce bianco caldo a 2200 Kelvin. Su 16,8 m sono appese 30 lampadine e, con il cavo di alimentazione lungo 3 m, la catena misura 20 m.</p>\n<p>Con il telecomando incluso puoi controllare la catena dal tavolo senza doverti alzare: puoi regolare l'intensità in quattro livelli e scegliere tra 3 modalità di illuminazione. La catena è adatta per interni ed esterni ed è protetta contro gli spruzzi d'acqua con grado IP45; si collega a una presa di corrente, il cavo di alimentazione è lungo 3 m, puoi collegare fino a 3 catene e sono incluse 3 lampadine di ricambio.</p>",
+     "translatableContentDigest": "b03e867280ff2c087936ec0cb5b56fd13ed7327a7523943601db31c63d35c0a7"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 16,8 m con 30 lampadine S11 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45.",
+     "translatableContentDigest": "563f514cdbb40f76788533caa71f2b168ffec255acc970aedebe7083afaf50fa"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929062183245",
+   "handle": "hp-ol-s11-50",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Dalla parete di casa al tavolino da bistrot sul balcone, oppure ad arco sopra l'angolo relax in giardino, si distende la catena di luci, con le sue lampadine S11 color ambra che brillano di una luce bianco caldo da 2200 Kelvin sul cavo nero. La catena è composta da 50 lampadine.</p>\n<p>Con il telecomando incluso puoi controllare la catena direttamente dal tavolo: puoi regolare l'intensità luminosa su quattro livelli e scegliere tra 3 modalità di illuminazione. Grazie al grado di protezione IP45, la catena è protetta dagli schizzi d'acqua. Si collega a una presa di corrente tramite un cavo di alimentazione lungo 3 m e puoi collegare fino a 5 catene.</p>",
+     "translatableContentDigest": "8fe040443dd86339a6f742b7dc6708f1d714eb9d9d6d1f79ec20314dffa998fc"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con 50 lampadine S11, bianco caldo a 2200 Kelvin. Con telecomando, quattro livelli di luminosità, 3 modalità di illuminazione e IP45.",
+     "translatableContentDigest": "510e36cb3502822536751c15fc2c3d90f54b20b8abfba1420d78764326bdeacc"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088418637",
+   "handle": "hp-ol-st38-15",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard ST38, 7,35 m con 15 lampadine, bianco caldo",
+     "translatableContentDigest": "b8158c79a0df1eb7a92b2c7ffa97c3ce0872a509ad3749361cb5641ae940d570"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 7,35 m con 15 lampadine ST38 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45.",
+     "translatableContentDigest": "5191d9fb7ffac349484be27a86aa5be7f50c3953cbd1a9c7ea5f7b2915282cea"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088451405",
+   "handle": "hp-ol-st38-25",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard ST38, 12 m con 25 lampadine, bianco caldo",
+     "translatableContentDigest": "c9e1496b79f6e247d8d3d4e9606ee10a6219618e0f2ae263e847acf5bbc61e5e"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 12 m con 25 lampadine ST38 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45.",
+     "translatableContentDigest": "8dc7e92d004ce8a40ec10b2ac0d1210c39b84a10c64bc8dc930a679b839a4414"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088484173",
+   "handle": "hp-ol-st38-30",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard ST38, 16,8 m con 30 lampadine, bianco caldo",
+     "translatableContentDigest": "5a6888b03fcc3e57471ab13895d45172e1262839184f9e4ac8de5765d15daaab"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 16,8 m con 30 lampadine ST38 bianco caldo, per esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e protezione IP45.",
+     "translatableContentDigest": "b16a541cb10e6ba7233f4e80f4c5dd5dba8d527ae4a1c06829855420dedef5eb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929062347085",
+   "handle": "hp-ol-st38-50",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088516941",
+   "handle": "hp-ola-g40-15-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 7 m con 15 lampadine, bianco caldo, con app",
+     "translatableContentDigest": "197f5444202944128dddd8361cb6d61278491f4cc98e491d36d0a3fe2d1404db"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088549709",
+   "handle": "hp-ola-g40-27-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 16,9 m con 27 lampadine, bianco caldo, con app",
+     "translatableContentDigest": "da0eb3005ba5dfd509a53886fb173baf792455dbf85c43aaf9cc1cbe06994305"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 16,9 m con 27 lampadine, bianco caldo",
+     "translatableContentDigest": "984bee64f7982e97e4bcf130e5489dc37c62225151253d6bb80ce091294837bc"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con app, 16,9 m con 27 lampadine G40 bianco caldo. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e protezione IP44.",
+     "translatableContentDigest": "f42b9fafc8124f3fb03e276df59420d608db26956c62ee14bb069c0e02e8d5c8"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088582477",
+   "handle": "hp-ola-g40-42-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 27 m con 42 lampadine, bianco caldo, con app",
+     "translatableContentDigest": "048ca67b04c3e13777119e746edf05e08ce4a8135a8acb16f69864a761364a3a"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 27 m con 42 lampadine, bianco caldo",
+     "translatableContentDigest": "88d8a510e84f2ff03cfb67d35257153079c95be1bddd9d578111143dde61be63"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con app, 27 m con 42 lampadine G40 bianco caldo. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e protezione IP44.",
+     "translatableContentDigest": "3f53e7fa3ec84595cf81d1c79aca9b6ebbd5f22c5fbcfd4a8a35c2327544abcb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088615245",
+   "handle": "hp-ola-s14-15-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S14, 7 m con 15 lampadine, bianco caldo, dimmerabile",
+     "translatableContentDigest": "86ac1a34f4cee899e0703adc9f3b4812c1cb1cbe2d8109df4f7a079b17d0b079"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con 15 lampadine S14, 7 m di lunghezza illuminata, luce bianca calda da 2700 K. Per esterni, dimmerabile in quattro livelli, con telecomando, app e grado di protezione IP44.",
+     "translatableContentDigest": "61a4422be02462cbae434f60eb698f3a55139a5b70d4d9fb6e98665b39d2de5d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812088648013",
+   "handle": "hp-ola-s14-30-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S14, 16,8 m con 30 lampadine, bianco caldo, dimmerabile",
+     "translatableContentDigest": "cbca016ce706e30e09b6f516939ac7ae7e55ca360bcc8f1fea11cee4f12db61f"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S14, 16,8 m con 30 lampadine",
+     "translatableContentDigest": "8ce179842f83e0f33d060207c03ac45c249715c80029b2c80cd8b6af3c35af7c"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard, 30 lampadine S14 su 16,8 m, 2700 K bianco caldo. Per l'esterno, fino a quattro catene collegabili, dimmerabile, con telecomando e app.",
+     "translatableContentDigest": "3733fffe0dd3646c982cd0641ee41ee1bbb0fddd1ddd0fb4eddf27a7c761c3d8"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089008461",
+   "handle": "hp-ola-s14-50-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S14, 27 m, bianco caldo, dimmerabile",
+     "translatableContentDigest": "b84897a0a080a28bb6f53f8e06fec4853523c8faac54db06f0f224c4debf596d"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard S14, 30 m, bianco caldo, dimmerabile",
+     "translatableContentDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci da esterno di HeiPard con lampadine S14 su 27 m, bianco caldo a 2700 K. Per l'esterno, quattro livelli di luminosità, tre modalità di accensione, con telecomando e app.",
+     "translatableContentDigest": "8b3da941e1596c2af5ceb09a41f66232d910a528aeb6b5820354187469d0d474"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059070285",
+   "handle": "hp-olg-100",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Che sia avvolta attorno all'albero di Natale in soggiorno o disposta ad arco sulla recinzione davanti casa, la catena di luci illumina dove ne hai bisogno. 100 LED sono distribuiti su 10 m di filo di rame e emettono una luce bianca calda.</p>\n<p>La catena è fornita con un telecomando. Puoi scegliere tra 8 modalità di illuminazione e regolare l'intensità su quattro livelli; la catena si collega a una presa di corrente e, grazie al cavo di alimentazione lungo 3 m, raggiunge una lunghezza totale di 13 m. È possibile collegare fino a 4 catene. Con grado di protezione IP44, la catena è resistente agli schizzi d'acqua ed è adatta per interni ed esterni.</p>",
+     "translatableContentDigest": "a802e64ed7e8618b306da33e06dbe8177cfdaf894d184a21bc4373823f3e9b16"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089041229",
+   "handle": "hp-olg-200",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Sull'albero di Natale in soggiorno, avvolta in morbide spirali attorno all'abete nel giardino anteriore o lungo la recinzione davanti a casa, la catena di luci illumina dove ne hai bisogno. 200 LED sono distribuiti su 20 m e, con il cavo di alimentazione lungo 3 m, la catena misura 23 m. I LED emettono una luce bianco caldo a 2800 Kelvin e il cavo verde scuro si mimetizza tra i rami.</p>\n<p>La catena è fornita con un telecomando. Puoi scegliere tra 8 modalità di illuminazione e regolare l'intensità su quattro livelli; la catena si collega a una presa di corrente. È possibile collegare fino a 2 catene. Con la protezione IP44, la catena è resistente agli schizzi d'acqua ed è adatta per interni ed esterni.</p>",
+     "translatableContentDigest": "783f5649f56d962b909c626b92800f1385ae2bdf8282814990978e8375350d63"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 20 m con 200 LED bianco caldo su cavo verde, per interni ed esterni. Con 8 modalità di illuminazione, telecomando e protezione IP44.",
+     "translatableContentDigest": "33c0810bd24d75c3eb8a323c264045933e2bad9ab1633ddfc0ebc21d90499db0"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059103053",
+   "handle": "hp-olg-200m",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 20 m con 200 LED, multicolore, cavo verde, per interni ed esterni. Con 8 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP44.",
+     "translatableContentDigest": "de3660b8d4971e295c0de0efe41f4c9156edd53582f39445dbf7e24635f306fc"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059201357",
+   "handle": "hp-olg-200w",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 20 m con 200 LED, bianco freddo, cavo verde, per interni ed esterni. Con 8 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP44.",
+     "translatableContentDigest": "10626084576e337da11e5bec324bd05bee78ffc831d450098f5b301becfa7d10"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089073997",
+   "handle": "hp-olg-400",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 40 m con 400 LED bianco caldo su cavo verde, per interni ed esterni. Con 8 modalità di illuminazione, quattro livelli di luminosità e telecomando.",
+     "translatableContentDigest": "ccda1ae0f6fe234ba0d044cb63f05baf7b210e0b7c31904eeb353b2c3c4de339"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059332429",
+   "handle": "hp-olg-800",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 80 m con 800 LED, luce bianca calda, cavo verde, per interni ed esterni. Con 8 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP44.",
+     "translatableContentDigest": "c1945095f4754071403552a79f44ad4064058f1ef60f2a9fc0227e253f930665"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089139533",
+   "handle": "hp-olh-g40-15",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089172301",
+   "handle": "hp-olh-g40-20",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 9,9 m con 20 lampadine, bianco caldo",
+     "translatableContentDigest": "c7fb517ee1bcaacbcdedba39dd942781857af3846ae8c394c9719b5c681eee1f"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089205069",
+   "handle": "hp-olh-g40-25",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Lucchetta da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089237837",
+   "handle": "hp-olh-g40-35",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci da esterno HeiPard G40, 17 m con 35 lampadine, bianco caldo",
+     "translatableContentDigest": "4420250205ba6764567682928089d86cb835bd2c5a12d6d2e7f647a799a27f5b"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089303373",
+   "handle": "hp-olh-g40-50",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci da esterno",
+     "translatableContentDigest": "f62807580b46df77fb3781c3246a48313ce434343757f751aaab26341f071430"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089336141",
+   "handle": "hp-ols-a60-16-eu",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard A60, 6,5 m con 16 lampadine, luce bianca calda, per interni ed esterni",
+     "translatableContentDigest": "aa5cffb80e331b27cf818700a2aee08254aa68671ccf97c94a7bbc38a13a4b23"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089663821",
+   "handle": "hp-ols-g40-16",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089696589",
+   "handle": "hp-ols-g40-25",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard G40, 15 m con 25 lampadine, bianco caldo",
+     "translatableContentDigest": "d6aea234e0a97e438564605d7228f0c498aebfa7cebbb0cf7f8298b92d136044"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089729357",
+   "handle": "hp-ols-g40-35",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059430733",
+   "handle": "hp-ols-s11-16",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard S11, 7,5 m o 12,5 m, bianco caldo, per esterni",
+     "translatableContentDigest": "7eac556e43cd346a6733500a39299cd5040597b3628b89debe4465c6d98f0a29"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci solari S11 di HeiPard, da 7,5 o 12,5 m con 16 o 25 lampadine bianco caldo, per esterni. Con telecomando, quattro livelli di luminosità e 3 modalità di accensione.",
+     "translatableContentDigest": "cfedbf4da8e193742d7fe5399608670cdc2a0e50d2b7c25a99abf2ab5aa079d5"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089794893",
+   "handle": "hp-ols-s17-16-eu",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard S17, 8,5 m con 16 lampadine",
+     "translatableContentDigest": "719bb550a8366725b159ad71824929582a9931bfab5900a9f9dbf39146cd513d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059496269",
+   "handle": "hp-ols-st38-16",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard ST38, 7,5 m o 12,5 m, bianco caldo, per esterni",
+     "translatableContentDigest": "1a6d616240773741cf9335b4195a7777ed3b689bf8148808d4881cab26881f33"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089827661",
+   "handle": "hp-olt-100",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 10 m con 100 LED bianco caldo su cavo trasparente, per interni ed esterni. Con 8 modalità di illuminazione, telecomando e protezione IP44.",
+     "translatableContentDigest": "27a32d2ef3a059b095102aa2eee69ee8bff09d7479d3614c161a359978982690"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089860429",
+   "handle": "hp-olt-150",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 15 m con 150 LED bianco caldo sul cavo trasparente, per interni ed esterni. Con 8 modalità di illuminazione, telecomando e protezione IP44.",
+     "translatableContentDigest": "af1dc1655b249c47d8326d8f672d4fc8305f8b9c94de56d24551de24d8dd84bc"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089893197",
+   "handle": "hp-olt-200",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Avvolta attorno al tronco e ai rami, lungo la scalinata del giardino o sull’alloro accanto alla porta d’ingresso, la catena di luci risplende all’aperto proprio come al chiuso. Lungo i 20 m, 200 LED a luce bianca calda sono posizionati ogni 10 cm sul cavo trasparente.</p>\n<p>La catena è fornita con un telecomando. Puoi scegliere tra 8 modalità di illuminazione e regolare l’intensità su quattro livelli. La catena si collega a una presa e, grazie al cavo di alimentazione lungo 3 m, raggiunge una lunghezza totale di 23 m. È possibile collegare fino a 2 catene. Con grado di protezione IP44, la catena è resistente agli schizzi d’acqua ed è adatta sia per interni che per esterni.</p>",
+     "translatableContentDigest": "15039cbe2fe73d79163d5995b2e861a5600b26a58d34ebc623e41e177870f7ef"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 20 m con 200 LED bianco caldo sul cavo trasparente, per interni ed esterni. Con 8 modalità di illuminazione, telecomando e protezione IP44.",
+     "translatableContentDigest": "284f7e24f5c5b460e0b803c6ae14a067d03e1e32924404bda86ecf24be458ecb"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090220877",
+   "handle": "hp-olt-300-eu",
+   "translations": [
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, 30, 50 o 100 m con 300 fino a 1000 LED bianco caldo su cavo trasparente. Con telecomando, timer e IP44.",
+     "translatableContentDigest": "66d8582d15bc4eb106fa24c6b8413e2051fedef0ac26c8aaadee772f0bdede88"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090351949",
+   "handle": "hp-rgb-300a",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci RGB smart",
+     "translatableContentDigest": "14ce517f87caed7203830d623502e3e4c59b0544aa2a3f45c193e87ace6a80b0"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059561805",
+   "handle": "hp-rgb-500a",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci RGB smart",
+     "translatableContentDigest": "14ce517f87caed7203830d623502e3e4c59b0544aa2a3f45c193e87ace6a80b0"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091367757",
+   "handle": "hp-sblb-100l-ww-new",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard da 15 m con 100 sfere di cristallo, luce bianca calda, per esterni",
+     "translatableContentDigest": "a1d05c5cde9edbfdb72e57ac6272cd6c383e4d9672678e1b1a06bf46562d1a20"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard da 15 m con 100 sfere di cristallo",
+     "translatableContentDigest": "4f28d05d0d4788a5079d261bdd0e1e718bdaf5ec2b4f7129023208ae390fcaf2"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci solari di HeiPard con 100 sfere di cristallo su 15 m, luce bianca calda, per esterni. Illumina fino a 12 ore, 8 modalità di illuminazione, senza bisogno di una presa.",
+     "translatableContentDigest": "6c6381f81b5225b79c1cce9965556377465eaeb93b8140c2c93aad27287794c5"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091466061",
+   "handle": "hp-sblb-60l-ww-new",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard da 9 m con 60 sfere di cristallo",
+     "translatableContentDigest": "52f30a74b0456a9973fa8973b91545b4797210d2986c2be45e9debb4eb595afd"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091531597",
+   "handle": "hp-scwl-10m2p-mc",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard da 10 m con 100 LED, set da 2, luce bianca calda o multicolore",
+     "translatableContentDigest": "0901d958449297d064a8b848c05b9dfaec3cbcdf4437210e5564529170bfa76a"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091564365",
+   "handle": "hp-scwl-15m2p-mc",
+   "translations": [
+    {
+     "key": "title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard 15 m con 150 LED, set da 2, bianco caldo o multicolore",
+     "translatableContentDigest": "68054fc5f9b4973bc549df30422635c1217ff812833e23bce1ee6bcdfdf1bee6"
+    },
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci solari",
+     "translatableContentDigest": "7ef1b0404a231ed6743c92432a65d4d54af69a36b0ff1a2e7eb4ae6e92d8f611"
+    },
+    {
+     "key": "meta_title",
+     "locale": "it",
+     "value": "Catena di luci solari HeiPard da 15 m con 150 LED, set da 2",
+     "translatableContentDigest": "19bc66f8d66be23d52654900af030db8c1c02d7cc5b5d46121912fdcb62f442d"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812091695437",
+   "handle": "hp-tpm-400-eu-1",
+   "translations": [
+    {
+     "key": "product_type",
+     "locale": "it",
+     "value": "Catena di luci per albero",
+     "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812092842317",
+   "handle": "hp-vlm-100l",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>Sulla siepe, sul cancello del giardino, sulla cassettiera o sull'albero di Natale in soggiorno, la catena di luci risplende in bianco caldo o a colori, con i LED posizionati su filo di rame a una distanza di 10 cm. Puoi scegliere tra 100 LED su 10 m, 200 LED su 20 m o 300 LED su 30 m.</p>\n<p>Puoi scegliere tra 11 modalità di illuminazione e regolare l'intensità su quattro livelli; il telecomando è incluso. La catena è adatta per interni ed esterni ed è protetta dagli schizzi d'acqua secondo la classe IP44. Si collega a una presa di corrente e, con il cavo di collegamento lungo 3 m, misura 13 m, 23 m o 33 m. Puoi collegare fino a 4 catene da 10 m o fino a 2 catene da 20 m.</p>",
+     "translatableContentDigest": "4f6ecf0e2f13d70e3c9993c2a842a7b44ba0d4715dd96562b3e65a8dcb9c3276"
+    },
+    {
+     "key": "meta_description",
+     "locale": "it",
+     "value": "Catena di luci di HeiPard, da 10 a 30 m, bianco caldo e multicolore, per interni ed esterni. Con 11 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP44.",
+     "translatableContentDigest": "c81e143dd2222b8cae1fdbcb0ad1e56f4008fd63860d51af99ef5fbef64c0493"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060446541",
+   "handle": "pvc-150g",
+   "translations": [
+    {
+     "key": "body_html",
+     "locale": "it",
+     "value": "<p>In soggiorno, nel corridoio ai piedi delle scale o davanti all'ingresso di casa, l'albero di Natale artificiale attira subito lo sguardo non appena si entra. È disponibile in altezze di 1,5 m, 1,8 m o 2,1 m ed è pensato anche per l'esterno.</p>\n<p>Gli aghi sono in PVC; sono inclusi un supporto in legno e un manuale di montaggio. L'albero non è dotato di illuminazione, quindi puoi decorarlo con palline, ciondoli e la tua catena di luci.</p>",
+     "translatableContentDigest": "185c82777f6a8d65546cc6dccceb50ed0c2edcffc11318275f936794fdecbc9b"
+    }
+   ]
+  }
+ ]
+}
