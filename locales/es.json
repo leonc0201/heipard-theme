@@ -842,8 +842,8 @@
         "kicker": "Apagar y encender",
         "title": "Tira del regulador",
         "label": "Comparar con la luz apagada y encendida",
-        "off": "De",
-        "on": "A"
+        "off": "Apagado",
+        "on": "Encendido"
       },
       "kelvin": {
         "kicker": "Color de la luz",

@@ -842,8 +842,8 @@
         "kicker": "Spegni e riaccendi",
         "title": "Tira il cursore",
         "label": "Confrontare luce spenta e accesa",
-        "off": "Da",
-        "on": "An"
+        "off": "Spento",
+        "on": "Acceso"
       },
       "kelvin": {
         "kicker": "Colore della luce",
