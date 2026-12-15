@@ -1,9 +1,9 @@
 # Teil W: Bericht
 
-**Stand:** Dienstag, 15.12.2026, 21:35 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A und 4 B erledigt und
+**Stand:** Dienstag, 15.12.2026, 22:00 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A und 4 B erledigt und
 abgenommen. Am 15.12. Leons Antworten zu 4 B umgesetzt (siehe „4 B Nachtrag“): IT „catena luminosa“ an 124 Werten
 (21:20 bis 21:24 Uhr), FR-Überschriften auf „vous“ und die Schilder am Licht-Regler in ES, FR und IT (Commit `ea23bf0`).
-Die Schlussmessung 4 D läuft, danach die Stichprobe 4 C für den 15.12. Offen für Leon: Shop-Meta-Beschreibung (am 11.12.
+Schlussmessung 4 D fertig (21:42 Uhr, keine neuen Fehler), Stichprobe 4 C für den 15.12. liegt. Offen für Leon: Shop-Meta-Beschreibung (am 11.12.
 um 20:42 Uhr fremd geändert), 7 weitere IT-Produkttypen („Luccicante“, „ad albero“), Alt-Feld des Blocks bsm-r1. Offen
 für Daniel: FR „rouleau“ oder „bobine“. Teil U 6 startet, sobald heipard.com Hauptdomain und das Passwort weg ist.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
@@ -795,7 +795,8 @@ aktiven Produkte, Entwürfe bleiben).
 - **Listen und Rückweg:** `docs/data/teilw-4b-it-catena-luminosa.csv` (124 Zeilen, vorher und nachher) und
   `teilw-4b-it-catena-luminosa-rueckweg.json`.
 - **Asset-Instanz:** Vorher um 21:00 Uhr angekündigt (ihre Wache w14 lief 21:05 bis 21:09 Uhr, ohne Befund). Um
-  21:28 Uhr habe ich ihr Uhrzeiten und Liste für w15 geschickt.
+  21:28 Uhr habe ich ihr Uhrzeiten und Liste geschickt. Ihre Wache w15p (21:28 bis 21:29 Uhr) fand 124 Unterschiede,
+  alle IT, alle aus der Liste und Wert für Wert gleich; keine Änderung außerhalb der Liste.
 
 Damit sind die Punkte „Offen für Leon“ aus 4 B (12 × „Lucchetta“, „catena di luci“ in Titeln, Typen und Beschreibungen)
 und die passenden Zeilen in den Befunden unten (OLAS14, OL-G40, BLT, BLM, DFM, SBLB, OLH-G40, OL-S11, OL-ST38,
@@ -841,6 +842,39 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   - Die Asset-Instanz hat an den Bildern von hp-bsm-002 auf dein Wort „Rentier“ durch „Hirsch“ ersetzt.
   - Der Block hat im Feld alt noch DE „Eine Rentier-Silhouette …“, dazu ES reno, FR renne, IT renna. EN ist schon „deer“.
   - Soll ich ihn mit den Texten der Asset-Instanz angleichen?
+
+### 4 D, Schlussmessung 15.12.
+
+- **Ergebnis:** `docs/data/launch-daniel-stand-2026-12-15-2142.md` und `.csv` (69 Zeilen, Spalte `vergleich_06_12`).
+- **Gemessen** wie am 06.12., mit denselben 58 Admin-Abfragen (alle Ketten vollständig) und auf der Storefront in
+  DE, ES, FR und IT sowie EN:
+  - Admin 21:32 bis 21:42 Uhr, Storefront 21:31 bis 21:46 Uhr.
+  - Je Sprache 199 Adressen, 995 Seitenaufrufe, keine Bot-Seiten.
+  - 199 statt 205 Adressen, weil nur noch 110 Produkte aktiv sind.
+  - Den Lauf hat eine Fork dieser Sitzung gemacht, nur lesend. Ich habe das Ergebnis gelesen.
+- **ES, FR und IT sind an allen aktiven Produkten und auf allen gemessenen Seiten übersetzt.**
+  - Theme-Sprachtexte: 5.033 von 5.033 (06.12.: 46 englische Platzhalter).
+  - Metaobjekte: 1.612 von 1.687 Textfeldern (06.12.: 11). Offen sind 68 Felder an Entwürfen und 7 an zwei Blöcken
+    ohne Produkt (ctl-sticky, ols-s11-b1).
+  - Alt-Texte der Bilder: 889 von 1.099 (06.12.: 0). Offen sind 200 an Bildern ohne Produkt und 10 an Entwürfen.
+  - Seiten: 4 von 4. Vorlagen: je 1 veraltet (06.12.: 16 / 13 / 16).
+- **Storefront:**
+  - Deutsch sind auf ES, FR und IT nur noch 3 Alt-Texte von Bildern auf der Startseite. Am 06.12. waren es rund 2.000
+    Textstellen je Sprache.
+  - Englische Platzhalter: keine.
+- **Offen und gezählt: 63 Zeilen** (06.12.: 2.881). Fast alles davon sieht man an der Storefront nicht.
+  - Rang 1: das alte Vorlagenfeld der Trust-Kachel 4. Es ist veraltet und hat Gedankenstriche, die Kachel zeigt aber
+    inzwischen einen anderen, richtigen Text.
+  - Rang 4:
+    - 52 Alt-Texte der Kollektionsbilder (DE-Text auf Englisch, seit 06.12. unverändert)
+    - die 3 Alt-Texte der Startseite
+    - die 7 Blockfelder
+- **In der Liste, aber nicht gezählt:**
+  - die 5 Rechtstexte (nur geprüft, Befunde wie am 06.12.: AGB und Widerruf ES/IT veraltet, Impressum FR)
+  - die Shop-Meta-Beschreibung (bei Leon)
+- **Neue Fehler seit 06.12.:** keine.
+- **Hinweis zur Asset-Instanz:** Sie hatte 15 neue Checkout-Schlüssel ohne Übersetzung gemeldet. Die Messung findet 47
+  neue Checkout-Schlüssel, alle übersetzt.
 
 ### 4 C, Stichprobe 15.12.
 
