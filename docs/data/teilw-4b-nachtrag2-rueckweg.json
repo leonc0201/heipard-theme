@@ -1,0 +1,156 @@
+{
+  "hinweis": "Rückweg zu den Werten vom 15.12. vor 23:40 Uhr. Reihenfolge bei bsm-r1: erst DE per metaobjectUpdate auf den alten Text, dann die Übersetzungen gegen den alten DE-Digest.",
+  "1_shop_meta": {
+    "resourceId": "gid://shopify/Shop/97774272845",
+    "translations": [
+      {
+        "key": "meta_description",
+        "locale": "en",
+        "value": "String lights, icicle lights, light curtains, solar lights and camping lights from HeiPard. Light for Christmas, the garden, the patio and on the go.",
+        "translatableContentDigest": "1ccfae447a6622fda5edcc0ca08e763116476ca0d3fc73c210f84266b0c32948"
+      },
+      {
+        "key": "meta_description",
+        "locale": "es",
+        "value": "Guirnaldas de luces, lluvia de hielo, cortinas de luces, lámparas solares y luces de camping de HeiPard. Luz para Navidad, el jardín, la terraza y para llevar.",
+        "translatableContentDigest": "1ccfae447a6622fda5edcc0ca08e763116476ca0d3fc73c210f84266b0c32948"
+      },
+      {
+        "key": "meta_description",
+        "locale": "fr",
+        "value": "Guirlandes lumineuses, pluie de glace, rideaux lumineux, lampes solaires et éclairages de camping de HeiPard. De la lumière pour Noël, le jardin, la terrasse et en déplacement.",
+        "translatableContentDigest": "1ccfae447a6622fda5edcc0ca08e763116476ca0d3fc73c210f84266b0c32948"
+      },
+      {
+        "key": "meta_description",
+        "locale": "it",
+        "value": "Catene di luci, pioggia di ghiaccio, tende luminose, lampade solari e luci da campeggio di HeiPard. Luce per Natale, giardino, terrazza e in viaggio.",
+        "translatableContentDigest": "1ccfae447a6622fda5edcc0ca08e763116476ca0d3fc73c210f84266b0c32948"
+      }
+    ]
+  },
+  "2_it_typen": [
+    {
+      "resourceId": "gid://shopify/Product/10929058218317",
+      "handle": "hp-ctl-180m",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Luccicante per alberi",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812086157645",
+      "handle": "hp-ctl-240",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Luccicante per alberi",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929058316621",
+      "handle": "hp-ctl-240m",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Luccicante per alberi",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812086190413",
+      "handle": "hp-ctl-300-eu",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Luccicante per alberi",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812085797197",
+      "handle": "hp-ctl-210-eu-1",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Catena luminosa ad albero",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812086223181",
+      "handle": "hp-ctl-360-eu",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Catena luminosa ad albero",
+          "translatableContentDigest": "f882b441fb582dcca8469f376e0b6ab3b00cf82affc72228c33e131ea8e61867"
+        }
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090319181",
+      "handle": "hp-rgb-200a",
+      "translations": [
+        {
+          "key": "product_type",
+          "locale": "it",
+          "value": "Luccicante RGB smart",
+          "translatableContentDigest": "14ce517f87caed7203830d623502e3e4c59b0544aa2a3f45c193e87ace6a80b0"
+        }
+      ]
+    }
+  ],
+  "3a_bsm_de": {
+    "id": "gid://shopify/Metaobject/481776861517",
+    "fields": [
+      {
+        "key": "alt",
+        "value": "Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand über einem Sideboard im Flur."
+      }
+    ]
+  },
+  "3b_bsm_translations": {
+    "resourceId": "gid://shopify/Metaobject/481776861517",
+    "translations": [
+      {
+        "key": "alt",
+        "locale": "en",
+        "value": "A deer silhouette with warm white micro LEDs hangs on a wall above a sideboard in a hallway.",
+        "translatableContentDigest": "959221f0d852f80e95e429dbc71e79a72fac710f48d8dfd64aaf49dc27fb70c3"
+      },
+      {
+        "key": "alt",
+        "locale": "es",
+        "value": "Una silueta de reno con micro LED blanco cálido cuelga de una pared sobre un aparador del recibidor.",
+        "translatableContentDigest": "959221f0d852f80e95e429dbc71e79a72fac710f48d8dfd64aaf49dc27fb70c3"
+      },
+      {
+        "key": "alt",
+        "locale": "fr",
+        "value": "Une silhouette de renne à micro LED blanc chaud est suspendue à un mur au-dessus d’un buffet dans l’entrée.",
+        "translatableContentDigest": "959221f0d852f80e95e429dbc71e79a72fac710f48d8dfd64aaf49dc27fb70c3"
+      },
+      {
+        "key": "alt",
+        "locale": "it",
+        "value": "Una sagoma di renna con micro LED bianco caldo è appesa a una parete sopra una credenza nell'ingresso.",
+        "translatableContentDigest": "959221f0d852f80e95e429dbc71e79a72fac710f48d8dfd64aaf49dc27fb70c3"
+      }
+    ]
+  }
+}

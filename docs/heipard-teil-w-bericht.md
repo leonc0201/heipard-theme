@@ -1,11 +1,11 @@
 # Teil W: Bericht
 
-**Stand:** Dienstag, 15.12.2026, 22:00 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A und 4 B erledigt und
-abgenommen. Am 15.12. Leons Antworten zu 4 B umgesetzt (siehe „4 B Nachtrag“): IT „catena luminosa“ an 124 Werten
+**Stand:** Dienstag, 15.12.2026, 23:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A, 4 B, 4 B Nachtrag, 4 C und
+4 D erledigt und abgenommen. Am 15.12. Leons Antworten zu 4 B umgesetzt (siehe „4 B Nachtrag“): IT „catena luminosa“ an 124 Werten
 (21:20 bis 21:24 Uhr), FR-Überschriften auf „vous“ und die Schilder am Licht-Regler in ES, FR und IT (Commit `ea23bf0`).
-Schlussmessung 4 D fertig (21:42 Uhr, keine neuen Fehler), Stichprobe 4 C für den 15.12. liegt. Offen für Leon: Shop-Meta-Beschreibung (am 11.12.
-um 20:42 Uhr fremd geändert), 7 weitere IT-Produkttypen („Luccicante“, „ad albero“), Alt-Feld des Blocks bsm-r1. Offen
-für Daniel: FR „rouleau“ oder „bobine“. Teil U 6 startet, sobald heipard.com Hauptdomain und das Passwort weg ist.
+Schlussmessung 4 D fertig (21:42 Uhr, keine neuen Fehler), Stichprobe 4 C für den 15.12. liegt. Um 23:40 Uhr auf Leons
+Wort Shop-Meta-Beschreibung zurückgesetzt, 7 IT-Produkttypen vereinheitlicht und das Alt-Feld von bsm-r1 auf „Hirsch“
+gestellt (siehe „4 B Nachtrag 2“). Offen für Daniel: FR „rouleau“ oder „bobine“. Teil U 6 startet, sobald heipard.com Hauptdomain und das Passwort weg ist.
 **Auftrag:** `heipard-theme-auftrag-teil-w.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. `git pull` vor der ersten Änderung (Stand `165afbd`
 mit Daniels drei Sprachdatei-Commits), vor jedem Commit erneut, dazu Theme Check.
@@ -820,7 +820,7 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   stehen die Überschriften der Metaobjekte, die schon „vous“ verwenden.
 - **Rückweg:** `git revert ea23bf0`.
 
-**Offen für Leon:**
+**Offen für Leon** (alle drei Punkte am 15.12. um 23:40 Uhr auf Leons Wort erledigt, siehe „4 B Nachtrag 2“):
 - **Shop-Meta-Beschreibung** (`gid://shopify/Shop/97774272845`, `meta_description`):
   - Um 20:42 Uhr am 11.12. hat jemand außerhalb dieser Sitzung EN, ES, FR und IT neu geschrieben. Meine Werte waren
     von 14:25 Uhr (3.3).
@@ -884,6 +884,75 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   - ES (2 Zeilen) und FR (5 Zeilen): alle Zeilen des Tages, weil es weniger als 10 sind.
   - DE steht jeweils daneben.
 
+### 4 B Nachtrag 2, Leons Entscheidungen (15.12., zweite Runde)
+
+**Leons Wort:**
+1. Shop-Meta-Beschreibung auf meine Texte vom 11.12. 14:25 Uhr zurücksetzen, IT mit „Catene luminose“. Den Lauf von
+   20:42 Uhr klärt Leon mit Daniel.
+2. Die 7 IT-Produkttypen: die vier CTL und die zwei „ad albero“ auf „Catena luminosa per albero“, hp-rgb-200a auf
+   „Catena luminosa RGB smart“.
+3. bsm-r1: Alt-Feld in allen Sprachen auf „Hirsch“, mit den Texten der Asset-Instanz.
+4. Schreibzeit vorher mit der Asset-Instanz abstimmen, danach Bescheid an sie für die Wache.
+5. Stichprobe 4 C nur noch an Tagen mit Schreibläufen.
+
+**Liste und Rückweg:** `docs/data/teilw-4b-nachtrag2-liste.csv` (16 Zeilen, vorher und nachher, mit DE-Digest) und
+`docs/data/teilw-4b-nachtrag2-rueckweg.json` (alte Werte; bei bsm-r1 erst DE zurück, dann die Übersetzungen gegen den
+alten DE-Digest).
+
+**Abstimmung mit der Asset-Instanz:** Fenster 23:40 bis 23:55 Uhr, von ihr bestätigt. Sie hat vorher um 23:21 Uhr die
+3 Startseiten-Alts in ES, FR und IT geschrieben. Die Storefront-Prüfung dazu habe ich auf ihre Bitte gemacht (23:24 Uhr):
+- Alle drei Bilder zeigen auf /es/, /fr/ und /it/ ihren Text, bei 1440 und 390 px.
+- Keiner der drei deutschen Texte ist dort übrig.
+- HOME-03 ist ein zweites Mal eingebunden, mit eigenem, schon übersetztem Alt aus der Sektion.
+
+Ihre 52 Kollektionsbilder schreibt sie nach meiner Fertigmeldung (ab 23:43 Uhr).
+
+**Geschrieben** (vor jedem Teil Shop-Name „HeiPard“ geprüft):
+
+| Teil | Ressource | Werte | Uhrzeit |
+|---|---|---|---|
+| 1 | Shop 97774272845, `meta_description` EN/ES/FR/IT | 4 | 23:40:18 |
+| 2 | 7 Produkte, `product_type` IT | 7 | 23:40:30 bis 23:40:31 |
+| 3a | Metaobjekt 481776861517 (bsm-r1), Feld `alt` DE per `metaobjectUpdate` | 1 | 23:40:36 |
+| 3b | dasselbe, `alt` EN/ES/FR/IT gegen den neuen DE-Digest `d05d096d…` | 4 | 23:40:52 |
+
+- **Shop-Meta:** EN „light curtains“ wird „curtain lights“. ES endet wieder auf „jardín, terraza y viajes“, FR auf
+  „vos sorties“. IT beginnt mit „Catene luminose“.
+- **Produkttypen:**
+  - hp-ctl-180m, -240, -240m und -300-eu: „Luccicante per alberi“ → „Catena luminosa per albero“
+  - hp-ctl-210-eu-1 und -360-eu: „Catena luminosa ad albero“ → „Catena luminosa per albero“
+  - hp-rgb-200a: „Luccicante RGB smart“ → „Catena luminosa RGB smart“
+  - Damit tragen alle Produkte mit DE „Baum-Lichterkette“ in IT denselben Typ.
+- **bsm-r1:**
+  - DE „Rentier-Silhouette“ wird „Hirsch-Silhouette“.
+  - EN war schon „deer“ und ist nur neu an den DE-Text gebunden.
+  - ES reno → ciervo, FR renne → cerf, IT renna → cervo.
+  - kicker, title, body und label sind nicht angefasst.
+  - Der Block-Alt erscheint am R1-Bild von hp-bsm-002: Das Bild kommt aus dem Produkt-Metafeld `heipard.feature_r1`,
+    und die Variante hat keinen eigenen Alt.
+
+**Geprüft:**
+- **Gesendete Mutationen:** Alle 4 sind gleich den Plan-Dateien, verglichen aus dem Protokoll. userErrors: keine.
+- **Gegenlesung im Admin:** 16 von 16 gleich, keiner veraltet. Der neue DE-Digest von bsm-r1 ist vor Teil 3b gegen
+  Shopify geprüft. DE-Typen und die übrigen Felder sind unverändert.
+- **Storefront:** gleiche Prüfung vorher (23:22 Uhr, erkennt alle alten Werte) und nachher (23:41 bis 23:42 Uhr, 30 von
+  30 in Ordnung).
+  - Startseite /, /en, /es, /fr und /it: meta description und og:description zeigen den neuen Text.
+  - hp-bsm-002 in allen fünf Sprachen, bei 1440 und 390 px: Das R1-Bild trägt den neuen Alt. Rentier, reno, renne
+    und renna kommen im HTML nicht mehr vor.
+  - /it/products.json: alle 7 neuen Typen. Unter den 110 Produkten gibt es kein „Luccicante“ und kein „ad albero“
+    mehr.
+  - Die 7 IT-Produktseiten sind sauber.
+- **Wiederholung der IT-Prüfung von 21:26 Uhr** (23:42 bis 23:43 Uhr, 16 Aufrufe): kein „catena di luci“ und kein
+  „Lucchetta“ mehr. Der letzte Rest in og:description und in der Suche ist mit der Shop-Meta weg.
+
+**An die Asset-Instanz:** Fertigmeldung mit Ressourcen-IDs, Schlüsseln, Uhrzeiten und Liste um 23:41 Uhr, das
+Storefront-Ergebnis danach. Ihre Wache über alle geänderten Ressourcen folgt nach ihren Kollektionsbildern.
+
+**Stichprobe 4 C:** Der Lauf steht als Nachtrag in `docs/data/uebersetzung-stichprobe-2026-12-15.md`, alle 12 Zeilen,
+weil je Sprache weniger als 10. Künftig gibt es die Stichprobe nur an Tagen mit Schreibläufen. Sie sammelt sich bis zu
+Daniels Rückkehr.
+
 ## Befunde, nicht geändert
 
 - **Menü „Momente > Camping & Unterwegs“** führt auf die Sammlung LED-Lichterketten (`led-string-lights`), nicht auf
@@ -908,6 +977,8 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   oder Daniel entscheiden:
   - **CTL, IT-Produkttyp:** dreierlei Wortlaut, „Catena di luci per albero“, „Catena di luci ad albero“ und
     „Luccicante per alberi“, an hp-ctl-240, -300-eu, -180m und -240m. Nach Glossar: „Catena luminosa per albero“.
+    Erledigt am 15.12. (21:20 Uhr „catena di luci“, 23:40 Uhr „Luccicante“ und „ad albero“): alle CTL-Typen in IT
+    „Catena luminosa per albero“.
   - **DFM, FR-Titel:** hp-dfm-400-eu-2 und hp-dfm-750-eu schreiben „à grappes“, hp-dfm-600 „en grappes“; der FR-Produkttyp
     lautet „Guirlande lumineuse en grappe“. Die Asset-Instanz nimmt „à grappes“.
   - **DFM, IT:** Der Produkttyp aller drei Produkte ist „Catena di luci a grappolo“. Nach Glossar: „Catena luminosa a
@@ -958,7 +1029,8 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   - **RGB:**
     - Die ES-Titel von rgb-200 und rgb-300 schreiben „LEDs“.
     - Der FR-Produkttyp von rgb-300 sagt „RVB“.
-    - Der IT-Produkttyp von rgb-200 lautet „Luccicante RGB smart“.
+    - Der IT-Produkttyp von rgb-200 lautet „Luccicante RGB smart“. Erledigt am 15.12. um 23:40 Uhr: „Catena luminosa
+      RGB smart“.
     - Der IT-Titel von rgb-500 sagt „intelligente“, die anderen „smart“.
   - **CL, SCWL, U20 und WWF** (Hinweis der Asset-Instanz zu ihrer Liste rest6, 16:27 Uhr):
     - CL, IT: Der Titel sagt „Catena di luci da campeggio“, der Produkttyp „Lucchetta da campeggio“. Nach Glossar:
@@ -1015,7 +1087,8 @@ OLA-G40, OLS-G40, BSL, jeweils der IT-Teil mit „catena di luci“ oder „Lucc
   Sie kommen dran, sobald die Produkte aktiv werden sollen.
 - **BSM, Alt-Text am Block `bsm-r1` (DE):** „Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand …“.
   Das Produkt ist der Hirsch (LED-Hängedeko Hirsch), alle anderen Texte der Familie sagen Hirsch. Die Übersetzung folgt
-  dem DE-Text der Asset-Liste (reno, renne, renna). Alt-Texte gehören der Asset-Instanz, an sie gemeldet.
+  dem DE-Text der Asset-Liste (reno, renne, renna). Alt-Texte gehören der Asset-Instanz, an sie gemeldet. Erledigt am
+  15.12. um 23:40 Uhr auf Leons Wort, mit den Texten der Asset-Instanz (siehe „4 B Nachtrag 2“).
 - **SBLB, Längen im DE-Text:** `sblb-b2` sagt „60 Kugeln auf 11 m oder 100 auf 17 m“, `sblb-frage-2` „9 m mit 60 LEDs
   und 15 m mit 100 LEDs“. Vermutlich ist einmal die Gesamtlänge und einmal die beleuchtete Länge gemeint (2 m
   Zuleitung). Übersetzt habe ich wörtlich; bitte Leon oder Daniel den DE-Text prüfen. Danach müssen die Übersetzungen

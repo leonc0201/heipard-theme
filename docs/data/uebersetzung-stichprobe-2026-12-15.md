@@ -1,6 +1,6 @@
 # Übersetzung ES, FR, IT: Stichprobe vom 15.12.2026
 
-**Stand:** Dienstag, 15.12.2026, 21:58 Uhr (deutsche Zeit). Für Daniel (Teil W, Abschnitt 4 C).
+**Stand:** Dienstag, 15.12.2026, 23:45 Uhr (deutsche Zeit), Nachtrag zum Lauf von 23:40 Uhr am Ende. Für Daniel (Teil W, Abschnitt 4 C).
 
 Tageswerk am 15.12.: IT „catena di luci“ und „Lucchetta“ werden „catena luminosa“ (Leons Wort, 124 Werte an 68 aktiven
 Produkten, Liste `teilw-4b-it-catena-luminosa.csv`). Dazu in den Sprachdateien die drei FR-Überschriften auf „vous“ und
@@ -43,3 +43,29 @@ Die drei Überschriften sind Ersatztexte: Sie erscheinen nur, wenn ein Feature-B
 | 8 | hp-ol-s11-15 | SEO-Beschreibung | Außenlichterkette von HeiPard, 7 m mit 15 warmweißen S11-Birnen, für innen und außen. Mit 3 Leuchtmodi, vier Dimmstufen, Fernbedienung und IP45. | Catena di luci da esterno di HeiPard, 7 m con 15 lampadine S11 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45. | Catena luminosa da esterno di HeiPard, 7 m con 15 lampadine S11 bianco caldo, per interni ed esterni. Con 3 modalità di illuminazione, quattro livelli di luminosità, telecomando e IP45. |
 | 9 | hp-sblb-100l-ww-new | SEO-Beschreibung | Solar-Lichterkette von HeiPard mit 100 Kristallkugeln auf 15 m, warmweiß, für außen. Leuchtet bis zu 12 Stunden, 8 Leuchtmodi, ganz ohne Steckdose. | Catena di luci solari di HeiPard con 100 sfere di cristallo su 15 m, luce bianca calda, per esterni. Illumina fino a 12 ore, 8 modalità di illuminazione, senza bisogno di una presa. | Catena luminosa solare di HeiPard con 100 sfere di cristallo su 15 m, luce bianca calda, per esterni. Illumina fino a 12 ore, 8 modalità di illuminazione, senza bisogno di una presa. |
 | 10 | hp-sblb-60l-ww-new | SEO-Titel | HeiPard Solar-Lichterkette 9 m mit 60 Kristallkugeln | Catena di luci solari HeiPard da 9 m con 60 sfere di cristallo | Catena luminosa solare HeiPard da 9 m con 60 sfere di cristallo |
+
+## Nachtrag: Lauf von 23:40 Uhr (Leons Entscheidungen, zweite Runde)
+
+Drei kleine Schreibläufe auf Leons Wort (Liste `teilw-4b-nachtrag2-liste.csv`, 16 Werte). Je Sprache sind es weniger als
+10 Zeilen, deshalb stehen hier alle. Alle Zeilen sind live.
+
+- Shop-Meta-Beschreibung: zurück auf die Texte vom 11.12. 14:25 Uhr. Am 11.12. um 20:42 Uhr hatte ein Lauf außerhalb
+  dieser Sitzung sie überschrieben; das klärt Leon mit Daniel.
+- 7 IT-Produkttypen: einheitlich „Catena luminosa per albero“ bzw. „Catena luminosa RGB smart“.
+- Feature-Block bsm-r1 (hp-bsm-002), Alt-Text des Bildes: „Rentier“ wird „Hirsch“, wie an den Produktbildern. Texte von
+  der Asset-Instanz.
+
+| Nr. | Stelle | Sprache | DE | vorher | jetzt |
+|---|---|---|---|---|---|
+| 1 | Shop-Meta-Beschreibung | EN | Lichterketten, Eisregen, Lichtervorhänge, Solarleuchten und Camping-Lichter von HeiPard. Licht für Weihnachten, Garten, Terrasse und unterwegs. | String lights, icicle lights, light curtains, solar lights and camping lights from HeiPard. Light for Christmas, the garden, the patio and on the go. | String lights, icicle lights, curtain lights, solar lights and camping lights from HeiPard. Light for Christmas, the garden, the patio and on the go. |
+| 2 | Shop-Meta-Beschreibung | ES | (wie 1) | Guirnaldas de luces, lluvia de hielo, cortinas de luces, lámparas solares y luces de camping de HeiPard. Luz para Navidad, el jardín, la terraza y para llevar. | Guirnaldas de luces, lluvia de hielo, cortinas de luces, lámparas solares y luces de camping de HeiPard. Luz para Navidad, jardín, terraza y viajes. |
+| 3 | Shop-Meta-Beschreibung | FR | (wie 1) | Guirlandes lumineuses, pluie de glace, rideaux lumineux, lampes solaires et éclairages de camping de HeiPard. De la lumière pour Noël, le jardin, la terrasse et en déplacement. | Guirlandes lumineuses, pluie de glace, rideaux lumineux, lampes solaires et de camping HeiPard. Lumière pour Noël, le jardin, la terrasse et vos sorties. |
+| 4 | Shop-Meta-Beschreibung | IT | (wie 1) | Catene di luci, pioggia di ghiaccio, tende luminose, lampade solari e luci da campeggio di HeiPard. Luce per Natale, giardino, terrazza e in viaggio. | Catene luminose, pioggia di ghiaccio, tende luminose, lampade solari e luci da campeggio di HeiPard. Luce per Natale, il giardino, la terrazza e i viaggi. |
+| 5 | Produkttyp hp-ctl-180m, -240, -240m, -300-eu (4 Werte) | IT | Baum-Lichterkette | Luccicante per alberi | Catena luminosa per albero |
+| 6 | Produkttyp hp-ctl-210-eu-1, -360-eu (2 Werte) | IT | Baum-Lichterkette | Catena luminosa ad albero | Catena luminosa per albero |
+| 7 | Produkttyp hp-rgb-200a | IT | Smarte RGB-Lichterkette | Luccicante RGB smart | Catena luminosa RGB smart |
+| 8 | bsm-r1, Alt-Text (Ausgangstext) | DE | | Eine Rentier-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand über einem Sideboard im Flur. | Eine Hirsch-Silhouette mit warmweißen Mikro-LEDs hängt an einer Wand über einem Sideboard im Flur. |
+| 9 | bsm-r1, Alt-Text | EN | (wie 8, jetzt) | A deer silhouette with warm white micro LEDs hangs on a wall above a sideboard in a hallway. | unverändert, nur neu an den DE-Text gebunden |
+| 10 | bsm-r1, Alt-Text | ES | (wie 8, jetzt) | Una silueta de reno con micro LED blanco cálido cuelga de una pared sobre un aparador del recibidor. | Una silueta de ciervo con micro LED blanco cálido cuelga de una pared sobre un aparador del recibidor. |
+| 11 | bsm-r1, Alt-Text | FR | (wie 8, jetzt) | Une silhouette de renne à micro LED blanc chaud est suspendue à un mur au-dessus d’un buffet dans l’entrée. | Une silhouette de cerf à micro LED blanc chaud est suspendue à un mur au-dessus d’un buffet dans l’entrée. |
+| 12 | bsm-r1, Alt-Text | IT | (wie 8, jetzt) | Una sagoma di renna con micro LED bianco caldo è appesa a una parete sopra una credenza nell'ingresso. | Una sagoma di cervo con micro LED bianco caldo è appesa a una parete sopra una credenza nell'ingresso. |
