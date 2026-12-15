@@ -1,6 +1,6 @@
 # Teil W: Bericht
 
-**Stand:** Dienstag, 15.12.2026, 23:45 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A, 4 B, 4 B Nachtrag, 4 C und
+**Stand:** Dienstag, 15.12.2026, 23:55 Uhr (deutsche Zeit). Abschnitt 2 und 3 erledigt, 4 A, 4 B, 4 B Nachtrag, 4 C und
 4 D erledigt und abgenommen. Am 15.12. Leons Antworten zu 4 B umgesetzt (siehe „4 B Nachtrag“): IT „catena luminosa“ an 124 Werten
 (21:20 bis 21:24 Uhr), FR-Überschriften auf „vous“ und die Schilder am Licht-Regler in ES, FR und IT (Commit `ea23bf0`).
 Schlussmessung 4 D fertig (21:42 Uhr, keine neuen Fehler), Stichprobe 4 C für den 15.12. liegt. Um 23:40 Uhr auf Leons
@@ -947,7 +947,18 @@ Ihre 52 Kollektionsbilder schreibt sie nach meiner Fertigmeldung (ab 23:43 Uhr).
   „Lucchetta“ mehr. Der letzte Rest in og:description und in der Suche ist mit der Shop-Meta weg.
 
 **An die Asset-Instanz:** Fertigmeldung mit Ressourcen-IDs, Schlüsseln, Uhrzeiten und Liste um 23:41 Uhr, das
-Storefront-Ergebnis danach. Ihre Wache über alle geänderten Ressourcen folgt nach ihren Kollektionsbildern.
+Storefront-Ergebnis danach.
+
+**Danach die Asset-Instanz:**
+- Kollektionsbilder: DE-Alt an 6 Kollektionen um 23:41:52 und 23:42:05 Uhr, also nach meinem Laufende. EN, ES, FR und IT
+  an 52 Kollektionsbildern von 23:44:55 bis 23:47:43 Uhr.
+- Ihre Wache w16 (23:50 Uhr) über 70 Ressourcen, meine 16 Werte eingeschlossen: ohne Befund.
+- Meine Storefront-Prüfung dazu (23:52 bis 23:54 Uhr):
+  - Auf /collections tragen die 6 Hauptkollektionen in allen fünf Sprachen den neuen Alt. Auf Deutsch sind das jetzt
+    die deutschen Namen statt „LED String Lights“ usw.
+  - Die 46 Familien-Kollektionen stehen nicht auf der Übersicht. Ihr Bild erscheint nur als og:image, ohne
+    sichtbares Bild (Stichprobe familie-ctl und familie-bsm in ES und IT).
+- Damit ist der Rang-4-Punkt aus 4 D erledigt: 52 Kollektionsbilder und 3 Startseiten-Alts.
 
 **Stichprobe 4 C:** Der Lauf steht als Nachtrag in `docs/data/uebersetzung-stichprobe-2026-12-15.md`, alle 12 Zeilen,
 weil je Sprache weniger als 10. Künftig gibt es die Stichprobe nur an Tagen mit Schreibläufen. Sie sammelt sich bis zu
