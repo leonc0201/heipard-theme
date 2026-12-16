@@ -1,14 +1,15 @@
 # Teil X: Bericht
 
-**Stand:** Mittwoch, 16.12.2026, 16:50 Uhr (deutsche Zeit). Abschnitt 2 erledigt und an der Storefront geprüft (Lauf 1,
-16:30 bis 16:36 Uhr). Abschnitt 3 läuft (Durchgang an der Storefront), Abschnitt 4 wartet auf Leons Ja zu den 3 Beispielen.
+**Stand:** Mittwoch, 16.12.2026, 18:25 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Abschnitt 4 wartet auf Leons Ja zu den 3 Beispielen.
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Einmal, beim Veröffentlichen der Kollektion um
 16:31 Uhr, liefen Prüfung und Schreiben gleichzeitig statt nacheinander. Die Prüfung ergab „HeiPard“, es ist nichts
 passiert. Danach wieder strikt nacheinander. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`),
-Theme Check vor jedem Commit, Ergebnis jeweils gleich dem Grundstand `tc2`.
-**Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, ihr Lauf 18:00 bis
-18:15 Uhr. Nach Lauf 1 ging die Liste mit vorher, nachher und IDs an sie (16:40 Uhr).
+Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`).
+**Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, Lauf 2 17:20 bis 17:40 Uhr, ihr Lauf 18:00 bis
+18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
+Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr).
 
 ## Abschnitt 2: Favoriten, Anlässe, Momente
 
@@ -125,3 +126,123 @@ gleich.
 | Menü „Momente“, mobil | 5 von 5: Ziele wie in der Tabelle |
 | Hinweis im Mega-Menü Lichterketten | 5 von 5 in der Sprache, Ziel `/…/collections/favoriten` |
 | `/collections/favoriten` | 5 von 5: Status 200, Titel in der Sprache, 8 Produkte |
+
+## Abschnitt 3: Durchgang an der Storefront
+
+**Umfang:** Edge headless, angemeldet mit dem Storefront-Passwort, jede Seite bei 1440 und 390 px, Abrufe nacheinander
+mit Pause.
+
+| Durchgang | Seiten | Zeit |
+|---|---|---|
+| Alle 110 aktiven Produkte DE und EN | 220 | bis 16:21 Uhr (vor Lauf 1) |
+| Startseite, Übersicht `/collections`, alle verlinkten Kollektionen, Suche (Treffer, ohne Treffer, leer), Hilfe, Widerruf, Rechtstexte, 404, Warenkorb, je 5 Sprachen | 155 | 16:40 bis 16:58 Uhr (nach Lauf 1) |
+| Alle 110 aktiven Produkte ES, FR und IT | 330 | 16:58 bis 17:49 Uhr (ab 17:20 Uhr mit Lauf 2) |
+| Interne Links aus allen drei Durchgängen (Status nach Weiterleitung, Produktzahl je Kollektion) | 1244 | 17:54 bis 18:19 Uhr |
+
+**Gesucht:**
+- sichtbare Platzhalter und Rückfallbilder;
+- leere Überschriften, Akkordeons und Sektionen;
+- Marker (`TBD`, `[prüfen`, `Lorem`, `null`, `undefined`, `Translation missing`);
+- leere und tote Links, Links auf leere Kollektionen, Bildfehler;
+- Deutsch in EN/ES/FR/IT und Englisch in DE;
+- Gedankenstriche (ohne Rechtstexte), Preise trotz Showroom-Modus, Überlauf bei 390 px.
+
+**Admin:** Theme-Texte in allen Sprachen, Vorlagen und Sektionen im Repo ohne `TBD`, `[prüfen` und `Lorem`. Die
+Metaobjekte waren schon im Durchgang von Teil W sauber.
+
+### Ergebnis
+
+| Prüfung | Ergebnis |
+|---|---|
+| Status | alle Seiten 200, die 404-Seite 404 |
+| Platzhalter sichtbar | „Passt dazu“ mit 4 grauen Platzhalterkarten an 8 Produkten: hp-blm-100-eu, hp-bsm-002, hp-bsx-002, hp-dpm-300, hp-dpt-300, hp-rsp-180, pec-150g, pvc-150g (je nach Sprache). Behoben in Lauf 2. Sonst keine |
+| Platzhalter unsichtbar | im Durchgang DE/EN (vor Lauf 1) 8 graue Flächen je Seite im Menü „Momente“, seit Lauf 1 weg (Durchgänge danach: 0) |
+| Leere Überschriften, Akkordeons, Sektionen | Akkordeons und Sektionen: keine. Überschriften nur in den Rechtstexten (22 leere `h1`, 2 leere `h2`) und die Überschrift der mobilen Filter (Schublade zu, Text vorhanden) |
+| Marker | keine. Das „null“ in den englischen AGB ist Rechtstext („null and void“) |
+| Leere Links | nur die aktuelle Seitenzahl der Seitennavigation (Dawn, kein Link gewollt) |
+| Preise | keine an Produkten, Karten, Kollektionen oder Suche. Im Rechtstext Versand stehen 5,99 € und 13,99 €. Die übrigen Treffer sind Fehlalarme: französische Großbuchstaben-Kicker mit „EUR“ im Wort (EXTÉRIEUR, MINUTEUR, LONGUEUR) |
+| Bildfehler | keine |
+| Gedankenstriche | keine außerhalb der Rechtstexte |
+| Überlauf 390 px | Datenschutzerklärung 638 px (lange Links), behoben in Lauf 2. Widerrufsbelehrung 405 px (Punktreihen im Muster-Widerrufsformular), Lauf 3 |
+| Englisch in DE | Überschrift „Collections“ auf `/collections` (behoben in Lauf 2). Kollektionstitel „Outdoor“ und „Motif Lights“ (Frage an Leon). Bento „Camping & Outdoor“ ist übliches Deutsch, bleibt |
+| Deutsch in EN/ES/FR/IT | nur in Rechtstexten: Ortsnamen und Firmenzusätze (München, Schweden, Großbritannien, Zweigniederlassung, Sofortüberweisung) |
+| Uneinheitliche Begriffe | IT-Titel der Kollektion `lichterketten` „Catene di luci“, Menü sagt „Catene luminose“. Lauf 3 |
+| Übersicht `/collections` | Seite 2 leer, Seite 3 mit 5 Einträgen (die 55 Familien-Kollektionen fallen erst nach dem Blättern weg), dazu „Home page“ und „Outdoor“ (0 Produkte). Behoben in Lauf 2. Die Übersicht ist von keiner Seite verlinkt |
+| Suche | ohne Treffer und leer: Seite mit Hinweis, kein Fehler. Unsinnswörter (xqzvwk, qqqqqq, blablubb) liefern immer dieselben 5 Produkte (hp-uct-200-eu, hp-dpm-300, hp-dpt-300, hp-ucp-200, hp-rmp-180). EN „refrigerator“ 10 Treffer, ES „nevera“ 12, IT „frigorifero“ 6, DE „kühlschrank“ 0. In den Feldern dieser Produkte steht nichts dazu, es ist die Shopify-Suche nach Bedeutung. Frage an Leon |
+| 404 | Text und Links in der Sprache. Darunter steht das Formular der EU-Widerrufsbutton-App („Widerruf erklären …“). Frage an Leon |
+| Links | 1244 von 1244 mit Status 200, keine Weiterleitung, keine Passwortseite. Einziger Befund: `outdoor` (0 Produkte) in 5 Sprachen, verlinkt nur aus der Übersicht `/collections`, dort seit Lauf 2 ausgeblendet |
+
+### Lauf 2: Liste, Rückweg, Prüfung
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf2-liste.csv` (8 Zeilen).
+- **Rückweg:** `docs/data/teilx-lauf2-rueckweg.json`: `git revert 8800e88`, danach die 4 alten Übersetzungen gegen den Digest
+  von „Collections“.
+- **Ablauf:**
+  - Schreibzeit mit der Asset-Instanz 17:20 bis 17:40 Uhr. Theme Check vorher gleich dem Grundstand `tc21`. `tc21` ist
+    `tc2` ohne die alte Warnung `moduloResult` in `main-list-collections.liquid`, also ohne neuen Befund.
+  - Commit `8800e88`, gepusht 17:20 Uhr, alle 4 Dateien 17:20 Uhr live (MD5 gleich Git).
+  - 4 Theme-Übersetzungen (EN Collections, ES Colecciones, FR Collections, IT Collezioni) 17:21 Uhr, Digest von
+    „Kollektionen“ vorher im Theme gelesen.
+- **Änderungen:**
+  - `sections/heipard-related.liquid`: Quelle ist jetzt die erste Kollektion des Produkts mit mindestens einem weiteren
+    Produkt, nicht `favoriten`. Ohne verwandte Produkte entfällt die Sektion, es gibt keine Platzhalterkarten mehr.
+  - `templates/list-collections.json`: Überschrift DE „Kollektionen“.
+  - `sections/main-list-collections.liquid`: eine Seite mit bis zu 100 Einträgen, ohne `frontpage` und ohne Kollektionen
+    ohne Produkte.
+  - `assets/heipard-sections.css`: Links im Rechtstext brechen um.
+- **Prüfung an der Storefront** (17:22 Uhr kurz, 17:52 Uhr voll), DE, EN, ES, FR und IT:
+
+| Prüfung | Ergebnis |
+|---|---|
+| „Passt dazu“ an den 8 Produkten, dazu hp-ctl-180 und hp-olt-300-eu | 50 von 50 ohne Platzhalter. 45 mit echten Karten (Überschrift in der Sprache, kein Verweis auf das Produkt selbst), hp-bsm-002 in 5 Sprachen ohne Sektion (liegt nur in der eigenen Familie) |
+| Kartenzahl | meist 4. In IT bei hp-rsp-180, pec-150g und pvc-150g 2 Karten: IT sortiert die Kollektionen des Produkts nach italienischem Titel, die erste passende hat dort nur 3 Produkte |
+| `/collections` | 5 von 5: eine Seite, 14 Einträge, keine Seitennavigation, ohne „Home page“, ohne „Outdoor“, ohne Familien. Überschrift „Kollektionen“, „Collections“, „Colecciones“, „Collections“, „Collezioni“ |
+| Datenschutzerklärung 390 px | 5 von 5: 390 px breit (vorher 638) |
+| Übrige Rechtstexte 390 px | AGB, Versand, Impressum 390 px. Widerrufsbelehrung 405 px, siehe Lauf 3 |
+
+### Lauf 3: Liste, Rückweg, Prüfung
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf3-liste.csv` (2 Zeilen).
+- **Rückweg:** `docs/data/teilx-lauf3-rueckweg.json`: `git revert 41ee86b`, danach die IT-Übersetzung „Catene di luci“
+  gegen den Digest von „Lichterketten“.
+- **Ablauf:**
+  - Zeitfenster mit der Asset-Instanz 18:45 bis 18:55 Uhr. Sie hat nach ihrer Wache (ohne Befund) um 18:02 Uhr früher
+    freigegeben. Theme Check vorher gleich `tc21`.
+  - Commit `41ee86b`, gepusht 18:03 Uhr, `assets/heipard-sections.css` 18:04 Uhr live (MD5 gleich Git).
+  - IT-Titel der Kollektion `lichterketten` (`gid://shopify/Collection/667015577933`) 18:03 Uhr: „Catene luminose“ statt
+    „Catene di luci“. Grundlage ist Leons Entscheidung „catena luminosa“ überall. Der Menüpunkt hieß schon so, andere
+    IT-Stellen mit „di luci“ gibt es nicht (Theme-Texte, Menüs, Kollektionen gelesen).
+- **Änderung:** `.shopify-policy__body .rte` bricht lange Zeichenfolgen um. Die Punktreihen im Muster-Widerrufsformular
+  haben keine Umbruchstelle. Rechtstext unverändert.
+- **Prüfung an der Storefront** (18:20 Uhr):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Widerrufsbelehrung und Datenschutzerklärung 390 px | 10 von 10: 390 px breit (Widerruf vorher 405) |
+| IT „Catene di luci“ | 0 Treffer auf `/it/collections/lichterketten`, `/it/collections` und `/it` (Menü); Überschrift „Collezione: Catene luminose“ |
+| Stichprobe Schreiblauf der Asset-Instanz 18:00 Uhr | hp-fsf-120 „Lichtpunkte 120“, hp-ola-s14-30-eu „58 cm“, hp-csl-200-c „Innen“, hp-ols-s11-16 „50 cm“ und „Außen“, wie in ihrer Liste |
+
+## Abschnitt 4: Beschreibungen der 36 Produkte
+
+Die drei Beispiele (hp-csl-300-w, hp-rgb-200a, hp-olh-g40-25, je DE und EN mit Belegen) stehen in
+`docs/data/teilx-beispiele-abschnitt4.md`. Sie warten auf Leons Ja, vorher wird keine Beschreibung geschrieben.
+
+Vorbereitet: Die Felder der 36 Produkte sind gelesen. Bei hp-bsm-002, hp-bsx-002, hp-rpm-200, hp-tpm-400-eu-1,
+hp-wbf-210 und hp-fxf-001 sind die Daten dünn. Diese kommen auf eine Liste für Leon, statt Werte zu raten.
+
+## Offene Punkte
+
+| Wer | Punkt |
+|---|---|
+| Leon | 404-Seite zeigt das Formular der EU-Widerrufsbutton-App. So lassen oder App-Block dort ausblenden? |
+| Leon | Kollektion `outdoor` ist veröffentlicht und hat 0 Produkte. In der Übersicht seit Lauf 2 ausgeblendet, über die Adresse aber leer erreichbar. Füllen, aus dem Online Store nehmen oder lassen? |
+| Leon | DE-Titel „Outdoor“ und „Motif Lights“ sind Englisch. Deutscher Titel gewünscht, und welcher? |
+| Leon | Suche: Unsinnswörter zeigen immer dieselben 5 Produkte, „Kühlschrank“ findet in EN/ES/IT Lichterketten. Das ist die Shopify-Suche nach Bedeutung, Einstellung in Search & Discovery |
+| Leon | Rechtstexte (nicht angefasst): leere Überschriften, deutsche Ortsnamen in EN/ES/FR/IT, Versandpreise im Showroom-Modus. Die Zahlungsarten nennen giropay/paydirekt und Sofortüberweisung. giropay wurde nach meinem Stand Ende 2024 eingestellt, bitte mit dem Checkout abgleichen |
+| Leon | Abschnitt 4: Ja zu den 3 Beispielen. Dazu Titel der G40-Familie: „15 m“ ist bei hp-olh-g40-25 laut Feld die Gesamtlänge mit Zuleitung, nach dem Titelmuster gehört die beleuchtete Länge in den Titel (kein Feld vorhanden) |
+| Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
+| Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
+| Daniel | FR „rouleau“ oder „bobine“; Stichproben 4 C vom 16.12. (`docs/data/uebersetzung-stichprobe-2026-12-16.md`), dort auch IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |
+| Asset-Instanz | Variantenfelder hp-rpm-200: 20 m „Innen & Außen“ mit IP67 und 9 Leuchtmodi, 40 m nur „Außen“ ohne IP und Modi. Gewollt oder Lücke? Wichtig für die gemeinsame Beschreibung in Abschnitt 4 |
+| Bekannt | hp-bsm-002 liegt nur in `familie-bsm`, darum ohne „Passt dazu“. Schema-Sprachdateien weichen vom Dawn-Stand ab (Theme Check, Grundstand). 28 Metaobjekte ohne Übersetzung, alle Entwürfe oder nicht verwendet |
