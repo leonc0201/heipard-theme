@@ -56,7 +56,7 @@
         "one": "{{ count }} Produkt",
         "other": "{{ count }} Produkte"
       },
-      "highlight": "Bestseller entdecken",
+      "highlight": "Unsere Favoriten entdecken",
       "view_all": "Alle {{ title }} ansehen",
       "moment_1": "Lange Tafeln, warmes Licht",
       "moment_2": "Festlich von Baum bis Fenster",

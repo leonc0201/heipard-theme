@@ -18,8 +18,8 @@
         "subheading": "Lichterketten, Solarlaternen und Camping-Lichter für Momente, an die du dich noch lange erinnerst.",
         "button_primary_label": "Jetzt entdecken",
         "button_primary_link": "shopify://collections/all",
-        "button_secondary_label": "Bestseller ansehen",
-        "button_secondary_link": "#bestseller",
+        "button_secondary_label": "Unsere Favoriten",
+        "button_secondary_link": "#favoriten",
         "min_height": 600,
         "switch_mode": "clip_intro",
         "image": "shopify://shop_images/HOME-03_Bento_gross_Party_Terrasse.webp",
@@ -101,7 +101,7 @@
             "size": "feature",
             "kicker": "Stimmung für draußen",
             "title": "Party & Terrasse",
-            "link": "",
+            "link": "shopify://collections/led-string-lights",
             "image": "shopify://shop_images/OLS11_R2_01.webp"
           }
         },
@@ -111,7 +111,7 @@
             "size": "tall",
             "kicker": "Festlich am Fenster",
             "title": "Eiszapfen & Vorhang",
-            "link": "",
+            "link": "shopify://collections/curtain",
             "image": "shopify://shop_images/HOME-04_Bento_hoch_Eiszapfen_Vorhang.webp"
           }
         },
@@ -175,9 +175,10 @@
     "heipard_bestseller": {
       "type": "heipard-bestseller",
       "settings": {
-        "kicker": "Bestseller",
-        "heading": "Was unsere Kunden lieben",
-        "products_count": 4,
+        "kicker": "Für die Festtage",
+        "heading": "Unsere Favoriten",
+        "collection": "favoriten",
+        "products_count": 8,
         "color_scheme": "scheme-1"
       }
     },
@@ -189,7 +190,7 @@
           "settings": {
             "name": "Gartenparty",
             "subtitle": "Lange Tafeln, warmes Licht",
-            "link": "",
+            "link": "shopify://collections/led-string-lights",
             "image": "shopify://shop_images/HOME-07_Anlass_Gartenparty.webp"
           }
         },
@@ -207,7 +208,7 @@
           "settings": {
             "name": "Gemütlicher Abend",
             "subtitle": "Warmes Licht für drinnen",
-            "link": "",
+            "link": "shopify://collections/lichterketten",
             "image": "shopify://shop_images/HOME-09_Anlass_Gemuetlicher_Abend.webp"
           }
         },

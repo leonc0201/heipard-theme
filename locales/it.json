@@ -624,7 +624,7 @@
         "one": "{{ count }} prodotto",
         "other": "{{ count }} prodotti"
       },
-      "highlight": "Scopri i più venduti",
+      "highlight": "Scopri i nostri preferiti",
       "view_all": "Vedi tutto: {{ title }}",
       "moment_1": "Lunghi tavoli, luce calda",
       "moment_2": "Festivo dall'albero alla finestra",

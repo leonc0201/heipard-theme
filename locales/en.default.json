@@ -56,7 +56,7 @@
         "one": "{{ count }} product",
         "other": "{{ count }} products"
       },
-      "highlight": "Discover bestsellers",
+      "highlight": "Discover our favorites",
       "view_all": "View all {{ title }}",
       "moment_1": "Long tables, warm light",
       "moment_2": "Festive from tree to window",

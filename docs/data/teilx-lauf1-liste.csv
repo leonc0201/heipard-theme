@@ -1,0 +1,41 @@
+nr;art;ressource;feld;sprache;vorher;nachher
+1;Kollektion neu;favoriten (gid://shopify/Collection/676531994957);title;de;(gibt es nicht);Unsere Favoriten
+2;Kollektion neu;favoriten (gid://shopify/Collection/676531994957);Produkte, manuell;;;pec-150g, hp-isl-264, hp-fsf-120, hp-ctl-180, hp-dct-200, hp-dfm-400-eu-2, hp-npt-210, hp-olt-300-eu
+3;Kollektion neu;favoriten (gid://shopify/Collection/676531994957);Veröffentlichung;;;Online Store
+4;Übersetzung;favoriten (gid://shopify/Collection/676531994957);title;en;;Our Favorites
+5;Übersetzung;favoriten (gid://shopify/Collection/676531994957);title;es;;Nuestros favoritos
+6;Übersetzung;favoriten (gid://shopify/Collection/676531994957);title;fr;;Nos favoris
+7;Übersetzung;favoriten (gid://shopify/Collection/676531994957);title;it;;I nostri preferiti
+8;Menü;main-menu > Momente > Weihnachten (gid://shopify/MenuItem/774012010829);Ziel;;christmas-tree-lights (Collection 667015643469);weihnachten (Collection 674485141837)
+9;Menü;main-menu > Momente > Camping & Unterwegs (gid://shopify/MenuItem/774012076365);Ziel;;led-string-lights (Collection 667015610701);camping (Collection 663436656973)
+10;Theme;templates/index.json;heipard_hero.button_secondary_label;de;Bestseller ansehen;Unsere Favoriten
+11;Theme;templates/index.json;heipard_hero.button_secondary_link;de;#bestseller;#favoriten
+12;Theme;templates/index.json;heipard_bento.t1.link (Party & Terrasse);de;(leer, führte auf /collections/all);led-string-lights
+13;Theme;templates/index.json;heipard_bento.t2.link (Eiszapfen & Vorhang);de;(leer, führte auf /collections/all);curtain
+14;Theme;templates/index.json;heipard_bestseller.kicker;de;Bestseller;Für die Festtage
+15;Theme;templates/index.json;heipard_bestseller.heading;de;Was unsere Kunden lieben;Unsere Favoriten
+16;Theme;templates/index.json;heipard_bestseller.collection;de;(leer, 4 Platzhalter-Karten);favoriten
+17;Theme;templates/index.json;heipard_bestseller.products_count;de;4;8
+18;Theme;templates/index.json;heipard_occasions.o1.link (Gartenparty);de;(leer, führte auf /collections/all);led-string-lights
+19;Theme;templates/index.json;heipard_occasions.o3.link (Gemütlicher Abend);de;(leer, führte auf /collections/all);lichterketten
+20;Theme;sections/heipard-bestseller.liquid;section id, Schema-Name und Vorgaben;;bestseller, HeiPard Bestseller, Bestseller / Was unsere Kunden lieben;favoriten, HeiPard Favoriten, Für die Festtage / Unsere Favoriten
+21;Theme;sections/heipard-hero.liquid;Vorgabe button_secondary_label;;Bestseller ansehen;Unsere Favoriten
+22;Theme;locales/de.json;heipard.mega_menu.highlight;de;Bestseller entdecken;Unsere Favoriten entdecken
+23;Theme;locales/en.default.json;heipard.mega_menu.highlight;en;Discover bestsellers;Discover our favorites
+24;Theme;locales/es.json;heipard.mega_menu.highlight;es;Descubrir los más vendidos;Descubrir nuestros favoritos
+25;Theme;locales/fr.json;heipard.mega_menu.highlight;fr;Découvrir les best-sellers;Découvrir nos favoris
+26;Theme;locales/it.json;heipard.mega_menu.highlight;it;Scopri i più venduti;Scopri i nostri preferiti
+27;Theme;sections/header-group.json;moment_image_1 bis _4;;live nicht gesetzt (Sync vom 24.08. hat sie nicht übernommen);HOME-07 bis HOME-10 wie im Repo
+28;Theme;sections/header-group.json;mega_highlight_link;;(leer, führte auf Lichterketten);favoriten
+29;Theme-Übersetzung;section.index.json.heipard_bestseller.kicker;kicker;en;Bestseller;For the holidays
+30;Theme-Übersetzung;section.index.json.heipard_bestseller.kicker;kicker;es;Los más vendidos;Para las fiestas
+31;Theme-Übersetzung;section.index.json.heipard_bestseller.kicker;kicker;fr;Meilleure vente;Pour les fêtes
+32;Theme-Übersetzung;section.index.json.heipard_bestseller.kicker;kicker;it;I più venduti;Per le feste
+33;Theme-Übersetzung;section.index.json.heipard_bestseller.heading;heading;en;What Our Customers Love;Our Favorites
+34;Theme-Übersetzung;section.index.json.heipard_bestseller.heading;heading;es;Lo que aman nuestros clientes;Nuestros favoritos
+35;Theme-Übersetzung;section.index.json.heipard_bestseller.heading;heading;fr;Ce que nos clients aiment;Nos favoris
+36;Theme-Übersetzung;section.index.json.heipard_bestseller.heading;heading;it;Ciò che amano i nostri clienti;I nostri preferiti
+37;Theme-Übersetzung;section.index.json.heipard_hero.button_secondary_label;button;en;View bestsellers;Our Favorites
+38;Theme-Übersetzung;section.index.json.heipard_hero.button_secondary_label;button;es;Ver los más vendidos;Nuestros favoritos
+39;Theme-Übersetzung;section.index.json.heipard_hero.button_secondary_label;button;fr;Voir les best-sellers;Nos favoris
+40;Theme-Übersetzung;section.index.json.heipard_hero.button_secondary_label;button;it;Vedi i più venduti;I nostri preferiti

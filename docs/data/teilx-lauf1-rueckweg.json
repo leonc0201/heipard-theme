@@ -1,0 +1,213 @@
+{
+ "hinweis": "Teil X Lauf 1, Rückweg. Reihenfolge: 1 Theme per git revert des Lauf-Commits (stellt index.json, header-group.json, Sektionen und Sprachdateien her), 2 danach die Theme-Übersetzungen unten gegen die alten DE-Digests neu registrieren, 3 Menü mit menu_mutation, 4 Kollektion favoriten aus dem Online Store nehmen (im Admin) oder löschen.",
+ "theme_uebersetzungen_alt": [
+  {
+   "locale": "en",
+   "key": "section.index.json.heipard_bestseller.kicker:1ck2pb6wfl828",
+   "value": "Bestseller",
+   "translatableContentDigest": "ed12ffaf116a193b26948e7fef539468c413d7ab4da14c38581d9125a3701fe1"
+  },
+  {
+   "locale": "es",
+   "key": "section.index.json.heipard_bestseller.kicker:1ck2pb6wfl828",
+   "value": "Los más vendidos",
+   "translatableContentDigest": "ed12ffaf116a193b26948e7fef539468c413d7ab4da14c38581d9125a3701fe1"
+  },
+  {
+   "locale": "fr",
+   "key": "section.index.json.heipard_bestseller.kicker:1ck2pb6wfl828",
+   "value": "Meilleure vente",
+   "translatableContentDigest": "ed12ffaf116a193b26948e7fef539468c413d7ab4da14c38581d9125a3701fe1"
+  },
+  {
+   "locale": "it",
+   "key": "section.index.json.heipard_bestseller.kicker:1ck2pb6wfl828",
+   "value": "I più venduti",
+   "translatableContentDigest": "ed12ffaf116a193b26948e7fef539468c413d7ab4da14c38581d9125a3701fe1"
+  },
+  {
+   "locale": "en",
+   "key": "section.index.json.heipard_bestseller.heading:1or6zhfhj7yhx",
+   "value": "What Our Customers Love",
+   "translatableContentDigest": "fa307a5dd7840766ae903b5177d439460f9203d31f55f886a5bf48ecdc0a7930"
+  },
+  {
+   "locale": "es",
+   "key": "section.index.json.heipard_bestseller.heading:1or6zhfhj7yhx",
+   "value": "Lo que aman nuestros clientes",
+   "translatableContentDigest": "fa307a5dd7840766ae903b5177d439460f9203d31f55f886a5bf48ecdc0a7930"
+  },
+  {
+   "locale": "fr",
+   "key": "section.index.json.heipard_bestseller.heading:1or6zhfhj7yhx",
+   "value": "Ce que nos clients aiment",
+   "translatableContentDigest": "fa307a5dd7840766ae903b5177d439460f9203d31f55f886a5bf48ecdc0a7930"
+  },
+  {
+   "locale": "it",
+   "key": "section.index.json.heipard_bestseller.heading:1or6zhfhj7yhx",
+   "value": "Ciò che amano i nostri clienti",
+   "translatableContentDigest": "fa307a5dd7840766ae903b5177d439460f9203d31f55f886a5bf48ecdc0a7930"
+  },
+  {
+   "locale": "en",
+   "key": "section.index.json.heipard_hero.button_secondary_label:1rc051jvf4at2",
+   "value": "View bestsellers",
+   "translatableContentDigest": "090cc0c247ff902a62975dcfee6ac57b0779fd6c45d6942679bd6afbd5fedd53"
+  },
+  {
+   "locale": "es",
+   "key": "section.index.json.heipard_hero.button_secondary_label:1rc051jvf4at2",
+   "value": "Ver los más vendidos",
+   "translatableContentDigest": "090cc0c247ff902a62975dcfee6ac57b0779fd6c45d6942679bd6afbd5fedd53"
+  },
+  {
+   "locale": "fr",
+   "key": "section.index.json.heipard_hero.button_secondary_label:1rc051jvf4at2",
+   "value": "Voir les best-sellers",
+   "translatableContentDigest": "090cc0c247ff902a62975dcfee6ac57b0779fd6c45d6942679bd6afbd5fedd53"
+  },
+  {
+   "locale": "it",
+   "key": "section.index.json.heipard_hero.button_secondary_label:1rc051jvf4at2",
+   "value": "Vedi i più venduti",
+   "translatableContentDigest": "090cc0c247ff902a62975dcfee6ac57b0779fd6c45d6942679bd6afbd5fedd53"
+  }
+ ],
+ "sprachdateien_alt_highlight": {
+  "de": "Bestseller entdecken",
+  "en": "Discover bestsellers",
+  "es": "Descubrir los más vendidos",
+  "fr": "Découvrir les best-sellers",
+  "it": "Scopri i più venduti"
+ },
+ "menu_mutation": {
+  "query": "mutation($id: ID!, $title: String!, $items: [MenuItemUpdateInput!]!) { menuUpdate(id: $id, title: $title, items: $items) { menu { id items { id title url items { id title type resourceId url } } } userErrors { field message } } }",
+  "variables": {
+   "id": "gid://shopify/Menu/310521692493",
+   "title": "Main menu",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/774011683149",
+     "title": "Lichterketten",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/667015577933",
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/774011715917",
+       "title": "LED-Lichterketten",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015610701",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774011748685",
+       "title": "Für den Weihnachtsbaum",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015643469",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774011781453",
+       "title": "Lichtervorhänge",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015676237",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774011814221",
+       "title": "Eisregen",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015709005",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774011846989",
+       "title": "Cluster-Lichterketten",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015741773",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774011879757",
+       "title": "Lichternetze",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015774541",
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/774011912525",
+     "title": "Solar & Garten",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/667015807309",
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/774011945293",
+     "title": "Momente",
+     "type": "HTTP",
+     "url": "/#anlaesse",
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/774011978061",
+       "title": "Gartenparty",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015610701",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774012010829",
+       "title": "Weihnachten",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015643469",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774012043597",
+       "title": "Gemütlicher Abend",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015577933",
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/774012076365",
+       "title": "Camping & Unterwegs",
+       "type": "COLLECTION",
+       "resourceId": "gid://shopify/Collection/667015610701",
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/967465206093",
+     "title": "Hilfe",
+     "type": "PAGE",
+     "resourceId": "gid://shopify/Page/161497710925",
+     "items": []
+    }
+   ]
+  }
+ },
+ "menu_vorher": {
+  "Weihnachten (MenuItem/774012010829)": "christmas-tree-lights (Collection/667015643469)",
+  "Camping & Unterwegs (MenuItem/774012076365)": "led-string-lights (Collection/667015610701)"
+ },
+ "menu_uebersetzungen_vorher": {
+  "774012010829": {
+   "en": "Christmas",
+   "es": "Navidad",
+   "fr": "Noël",
+   "it": "Natale"
+  },
+  "774012076365": {
+   "en": "Camping & Travel",
+   "es": "Camping y viajes",
+   "fr": "Camping & Plein air",
+   "it": "Campeggio & Viaggi"
+  }
+ },
+ "kollektion": "favoriten gab es vorher nicht; Rückweg: unveröffentlichen oder löschen",
+ "header_group_live_vorher": "ohne moment_image_1 bis _4 und ohne mega_highlight_link (MD5 daa67b3254257fd0fe1c7bae22017419, Stand 24.08.)"
+}
