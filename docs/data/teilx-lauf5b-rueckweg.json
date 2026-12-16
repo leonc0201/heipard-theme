@@ -1,0 +1,52 @@
+{
+ "lauf": "Teil X lauf5b, 16.12.2026",
+ "hinweis": "Vorher war descriptionHtml leer und seo.description leer; seo.title bleibt wie vorher. Übersetzungen body_html und meta_description gab es vorher nicht.",
+ "schritte": [
+  {
+   "nr": 1,
+   "art": "productUpdate je Produkt",
+   "produkte": [
+    {
+     "handle": "hp-olh-g40-15",
+     "product": {
+      "id": "gid://shopify/Product/10812089139533",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olh-g40-25",
+     "product": {
+      "id": "gid://shopify/Product/10812089205069",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "art": "translationsRemove je Produkt",
+   "translationKeys": [
+    "body_html",
+    "meta_description"
+   ],
+   "locales": [
+    "en",
+    "es",
+    "fr",
+    "it"
+   ],
+   "resourceIds": [
+    "gid://shopify/Product/10812089139533",
+    "gid://shopify/Product/10812089205069"
+   ]
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 # Teil X: Bericht
 
-**Stand:** Mittwoch, 16.12.2026, 18:25 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
-in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Abschnitt 4 wartet auf Leons Ja zu den 3 Beispielen.
+**Stand:** Mittwoch, 16.12.2026, 21:45 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
+404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler).
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Einmal, beim Veröffentlichen der Kollektion um
 16:31 Uhr, liefen Prüfung und Schreiben gleichzeitig statt nacheinander. Die Prüfung ergab „HeiPard“, es ist nichts
@@ -9,7 +10,8 @@ passiert. Danach wieder strikt nacheinander. `git pull` vor der ersten Änderung
 Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`).
 **Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, Lauf 2 17:20 bis 17:40 Uhr, ihr Lauf 18:00 bis
 18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
-Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr).
+Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr). Lauf 4 um 20:29 Uhr und Lauf 5 von 21:13 bis 21:25 Uhr,
+Einzelheiten dort.
 
 ## Abschnitt 2: Favoriten, Anlässe, Momente
 
@@ -224,25 +226,123 @@ Metaobjekte waren schon im Durchgang von Teil W sauber.
 
 ## Abschnitt 4: Beschreibungen der 36 Produkte
 
-Die drei Beispiele (hp-csl-300-w, hp-rgb-200a, hp-olh-g40-25, je DE und EN mit Belegen) stehen in
-`docs/data/teilx-beispiele-abschnitt4.md`. Sie warten auf Leons Ja, vorher wird keine Beschreibung geschrieben.
+Grundlage: Leons Ja vom 16.12. zu den drei Beispielen (hp-csl-300-w, hp-rgb-200a, hp-olh-g40-25, in
+`docs/data/teilx-beispiele-abschnitt4.md`). Die Beispiele stehen wörtlich so im Shop. Bei hp-olh-g40-25 ist nur die
+beleuchtete Länge dazugekommen, wie von Leon verlangt.
 
-Vorbereitet: Die Felder der 36 Produkte sind gelesen. Bei hp-bsm-002, hp-bsx-002, hp-rpm-200, hp-tpm-400-eu-1,
-hp-wbf-210 und hp-fxf-001 sind die Daten dünn. Diese kommen auf eine Liste für Leon, statt Werte zu raten.
+**Stand:** 34 von 36 Produkten haben eine Beschreibung und eine SEO-Beschreibung in DE, EN, ES, FR und IT.
+
+- 32 Produkte in Lauf 5.
+- hp-olh-g40-15 und hp-olh-g40-25 in Lauf 5b, nach Lauf A der Asset-Instanz. Sie hat dort die beleuchtete Länge und den
+  Titel gesetzt.
+- **Zurückgehalten:** hp-ols-g40-25 und hp-ols-g40-35. Ohne Birnenabstand gibt es keine beleuchtete Länge, bei der -35
+  fehlt auch die Zuleitung. Titel und Felder bleiben, die Frage geht an Tyler.
+
+**Muster:** Szene, Maße, Lichtfarbe, Stromquelle, Funktionen. Die SEO-Beschreibung hat höchstens 160 Zeichen und beginnt
+mit „<Produktart> von HeiPard, …“ (EN „… by HeiPard“). ES, FR und IT folgen dem Glossar (`docs/data/glossar-es-fr-it.md`).
+Ein Netzteil wird nirgends genannt, weil kein Lieferumfang eins aufführt. Bei Netzbetrieb steht darum „wird an eine
+Steckdose angeschlossen“. Den SEO-Titel habe ich nicht angefasst: Wo er leer war, bleibt er leer.
+
+**Nur belegte Werte.** Diese Angaben fehlen bewusst, weil die Felder sie nicht oder widersprüchlich belegen:
+
+| Produkt | Was fehlt | Warum |
+|---|---|---|
+| hp-ol-25 | Fernbedienung | Feld `fernbedienung` ist an, der Lieferumfang nennt keine Fernbedienung |
+| hp-ols-s17-16-eu | Einsatzbereich | Feld „Innen & Außen“, Titel „für außen“ |
+| hp-rpm-200 | IP-Schutz, Einsatzbereich, Leuchtmodi | 20 m: IP67, „Innen & Außen“, 9 Modi. 40 m: nur „Außen“, ohne IP und Modi. FR ohne Wort für die Kabelrolle („rouleau“ oder „bobine“ wartet auf Daniel) |
+| hp-fxf-001 | Lichtfarbe | kein Feld belegt |
+| hp-wbf-180, hp-wbf-210 | Stromquelle | kein Feld belegt |
+| hp-bsm-002, hp-bsx-002 | alles außer Netz und warmweiß | sonst nichts belegt |
+| hp-tpm-400-eu-1 | Längen der Variante mit 300 LEDs | Variante ohne Längen |
+| hp-uct-200-eu | Kelvin, Zuleitung | nur an den Varianten 3 x 2 m belegt |
+| hp-scwl-10m2p-mc, hp-scwl-15m2p-mc | Solarpanel | nicht im Lieferumfang. Der Text sagt „die Sonne lädt den Akku“ |
+
+**Längen der G40-Familie:** Beleuchtete Länge plus Zuleitung ergibt nicht immer genau die Gesamtlänge aus dem Feld:
+-15 hat 7,4 + 2,5 = 9,9 m bei 10 m, -20 hat 9,9 + 3 = 12,9 m bei 13 m. Die Texte nennen die Feldwerte.
+
+**Befunde in bestehenden Übersetzungen** (nicht geändert, Titel und Produkttypen pflegt die Asset-Instanz):
+
+- hp-dgm-002, IT Titel und SEO-Titel: „Stacalozze“ ist kein italienisches Wort (DE „Gartenstecker Spirale“).
+- hp-rmp-180, Produkttyp: FR „Phare à LED“ und IT „Faro a LED“ heißen Scheinwerfer, DE ist „LED-Lichterturm“.
+- hp-vam-400l-eu-1, IT „colorata“ für „bunt“: Das Glossar sagt „multicolore“, so steht es an 22 Stellen im Shop.
+- Einige ES- und FR-Titel schreiben „LEDs“ statt „LED“.
+- EN-Titel der Kollektionen gemischt: „Series OL-G40“ neben „DCT Series“.
+
+**Lauf 5:**
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf5-liste.csv` (32 Produkte, 320 Zeilen) und
+  `docs/data/teilx-lauf5b-liste.csv` (2 Produkte, 20 Zeilen). Vorher war jedes dieser Felder leer.
+- **Rückweg:** `docs/data/teilx-lauf5-rueckweg.json` und `docs/data/teilx-lauf5b-rueckweg.json`. `productUpdate` leert
+  Beschreibung und SEO-Beschreibung und schickt den alten SEO-Titel mit, danach entfernt `translationsRemove`
+  `body_html` und `meta_description` in en, es, fr und it.
+- **Ablauf:**
+  - Zeitfenster mit der Asset-Instanz: Ihr Lauf A setzte um 21:10 Uhr Titel und beleuchtete Länge von hp-olh-g40-15
+    (7,4 m) und hp-olh-g40-25 (12 m). Danach hat sie Lauf 5 freigegeben. Ihr Lauf B ab 21:25 Uhr betrifft nur
+    Alt-Texte an Medien, also keine Felder aus Lauf 5.
+  - Frische-Lesung um 21:12 Uhr: alle 34 aktiv, Beschreibung und SEO-Beschreibung leer, SEO-Titel wie in der Liste.
+  - DE mit `productUpdate`, je 4 Produkte, von 21:13 bis 21:15 Uhr. Übersetzungen mit `translationsRegister`, je 2
+    Produkte mit 8 Einträgen, von 21:15 bis 21:25 Uhr. Vor jedem Paket war der Shop-Name als eigene Abfrage „HeiPard“.
+    Keine `userErrors`, alle Übersetzungen `outdated: false`.
+  - Um 21:25 Uhr gingen Liste, IDs und Rückweg an die Asset-Instanz, dazu die Befunde oben.
+- **Prüfung an der Storefront** (21:25 bis 21:30 Uhr, ohne Browser, jede Seite einzeln mit 1,1 s Abstand): Ich habe
+  jede Produktseite in DE, EN, ES, FR und IT abgerufen und dort drei Stellen mit dem geschriebenen Text verglichen:
+  den Beschreibungsblock, die Meta-Description und die Beschreibung im JSON-LD `Product`.
+
+| Prüfung | Ergebnis |
+|---|---|
+| Lauf 5, 32 Produkte × 5 Sprachen | 160 von 160 gleich, Status 200 |
+| Lauf 5b, hp-olh-g40-15 und -25 × 5 Sprachen | 10 von 10 gleich, Status 200 |
+| JSON-LD | Stichprobe hp-wbf-180 (DE) und hp-olh-g40-25 (FR): je ein Block `Organization` und ein Block `Product`, die Beschreibung im `Product` ist der neue Text |
+
+## Lauf 4: Kontaktformular, 404-Seite, Lichtfiguren
+
+Grundlage: Leons Entscheidungen vom 16.12., Punkte 3 bis 6.
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf4-liste.csv` (10 Zeilen).
+- **Rückweg:** `docs/data/teilx-lauf4-rueckweg.json`: `git revert 86772fe`, danach die Kollektion zurück auf „Motif
+  Lights“ und die vier alten Übersetzungen gegen den dann neuen Digest.
+- **Ablauf:**
+  - Zeitfenster mit der Asset-Instanz: vereinbart ab 20:45 Uhr, auf meine Frage auf 20:32 Uhr vorgezogen. Ich habe
+    direkt nach ihrer Zusage schon um 20:29 Uhr gepusht, drei Minuten vor der vereinbarten Zeit. Sie hat in der Zeit
+    nicht geschrieben, ihre Wache um 20:31 Uhr war ohne Befund.
+  - Theme Check vorher gleich `tc21`. Commit `86772fe`, gepusht 20:29 Uhr, alle 8 Theme-Dateien von 20:29:32 bis
+    20:29:37 Uhr live, MD5 gleich Git.
+  - Kollektion `motif-lights` (`gid://shopify/Collection/667015872845`) um 20:29:28 Uhr mit dem DE-Titel
+    „Lichtfiguren“, Handle unverändert. Um 20:29:39 Uhr kamen die Übersetzungen dazu: EN „Light Figures“, ES „Figuras
+    luminosas“, FR „Figurines lumineuses“, IT „Figure luminose“ (Glossar; EN wie „light figures“ in den Pflegetexten).
+- **Änderungen:**
+  - Kontaktformular: neues Thema „Händler werden“. Der Wert ist fest auf Deutsch, die Anzeige übersetzt: Become a
+    retailer, Hacerse distribuidor, Devenir revendeur, Diventare rivenditore. Unter dem Senden-Knopf steht der
+    Datenschutzhinweis ohne Häkchen. Er verlinkt `/policies/privacy-policy` in der Sprache der Seite. Sonst ist am
+    Formular nichts geändert.
+  - 404-Seite: Das Formular der EU-Widerrufsbutton-App war ein App-Block im Template `templates/404.json`, keine
+    globale App-Einbettung. Ich habe den Abschnitt dort herausgenommen. Sonst steckt die App nur in
+    `templates/page.vertrag-widerrufen.json`, der Link im Fuß bleibt.
+  - `outdoor` bleibt unsichtbar und wird nicht gelöscht. Die Suche nach Unsinnswörtern steht in
+    `docs/nach-dem-launch.md`, Abschnitt 9.
+- **Prüfung an der Storefront** (20:30 Uhr):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Kontaktseite, 5 Sprachen | Thema an dritter Stelle, Wert „Händler werden“, Anzeige übersetzt. Hinweis unter dem Knopf, kein Häkchen. Link je Sprache auf die Datenschutzerklärung, Antwort 200 |
+| Kontaktseite 390 px (DE, FR, IT) | 390 px breit, Hinweis 16 px unter dem Knopf, Schrift 14 px, Link unterstrichen |
+| 404, 5 Sprachen | Status 404, kein Widerrufsformular, keine App-Blöcke |
+| Seite `vertrag-widerrufen`, 5 Sprachen | App da, Link im Fuß da |
+| Lichtfiguren, 5 Sprachen | Überschrift, Seitentitel und Karte in `/collections` in der Sprache der Seite, „Motif Lights“ 0 Treffer |
 
 ## Offene Punkte
 
 | Wer | Punkt |
 |---|---|
-| Leon | 404-Seite zeigt das Formular der EU-Widerrufsbutton-App. So lassen oder App-Block dort ausblenden? |
-| Leon | Kollektion `outdoor` ist veröffentlicht und hat 0 Produkte. In der Übersicht seit Lauf 2 ausgeblendet, über die Adresse aber leer erreichbar. Füllen, aus dem Online Store nehmen oder lassen? |
-| Leon | DE-Titel „Outdoor“ und „Motif Lights“ sind Englisch. Deutscher Titel gewünscht, und welcher? |
-| Leon | Suche: Unsinnswörter zeigen immer dieselben 5 Produkte, „Kühlschrank“ findet in EN/ES/IT Lichterketten. Das ist die Shopify-Suche nach Bedeutung, Einstellung in Search & Discovery |
+| Leon | Drei Testmails über das Formular auf Hilfe & Kontakt, eine mit dem Thema „Händler werden“. Bitte im Postfach prüfen, ob alle drei mit Thema ankommen |
 | Leon | Rechtstexte (nicht angefasst): leere Überschriften, deutsche Ortsnamen in EN/ES/FR/IT, Versandpreise im Showroom-Modus. Die Zahlungsarten nennen giropay/paydirekt und Sofortüberweisung. giropay wurde nach meinem Stand Ende 2024 eingestellt, bitte mit dem Checkout abgleichen |
-| Leon | Abschnitt 4: Ja zu den 3 Beispielen. Dazu Titel der G40-Familie: „15 m“ ist bei hp-olh-g40-25 laut Feld die Gesamtlänge mit Zuleitung, nach dem Titelmuster gehört die beleuchtete Länge in den Titel (kein Feld vorhanden) |
+| Tyler | hp-ols-g40-25 und hp-ols-g40-35: Birnenabstand fehlt, bei der -35 auch die Zuleitung. Ohne diese Werte gibt es keine beleuchtete Länge, darum noch ohne Beschreibung |
 | Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
-| Daniel | FR „rouleau“ oder „bobine“; Stichproben 4 C vom 16.12. (`docs/data/uebersetzung-stichprobe-2026-12-16.md`), dort auch IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`), dort auch IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Asset-Instanz | Befunde aus Abschnitt 4, gemeldet um 21:25 Uhr: IT „Stacalozze“ (hp-dgm-002), Produkttyp FR/IT „Scheinwerfer“ bei hp-rmp-180, IT „colorata“ bei hp-vam-400l-eu-1, „LEDs“ in ES- und FR-Titeln, EN-Titel der Kollektionen gemischt |
+| Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
+| Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |
-| Asset-Instanz | Variantenfelder hp-rpm-200: 20 m „Innen & Außen“ mit IP67 und 9 Leuchtmodi, 40 m nur „Außen“ ohne IP und Modi. Gewollt oder Lücke? Wichtig für die gemeinsame Beschreibung in Abschnitt 4 |
+| Asset-Instanz | Variantenfelder hp-rpm-200: 20 m „Innen & Außen“ mit IP67 und 9 Leuchtmodi, 40 m nur „Außen“ ohne IP und Modi. Gewollt oder Lücke? Die Beschreibung lässt IP, Einsatzbereich und Modi darum weg |
 | Bekannt | hp-bsm-002 liegt nur in `familie-bsm`, darum ohne „Passt dazu“. Schema-Sprachdateien weichen vom Dawn-Stand ab (Theme Check, Grundstand). 28 Metaobjekte ohne Übersetzung, alle Entwürfe oder nicht verwendet |

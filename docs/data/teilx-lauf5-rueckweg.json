@@ -1,0 +1,412 @@
+{
+ "lauf": "Teil X lauf5, 16.12.2026",
+ "hinweis": "Vorher war descriptionHtml leer und seo.description leer; seo.title bleibt wie vorher. Übersetzungen body_html und meta_description gab es vorher nicht.",
+ "schritte": [
+  {
+   "nr": 1,
+   "art": "productUpdate je Produkt",
+   "produkte": [
+    {
+     "handle": "hp-bsl-100-1p",
+     "product": {
+      "id": "gid://shopify/Product/10812085535053",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Batterie-Lichterkette 10 m mit 100 LEDs, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-csl-300-c",
+     "product": {
+      "id": "gid://shopify/Product/10812085698893",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard LED-Lichtervorhang 3 x 3 m mit 300 LEDs, kaltweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-csl-300-w",
+     "product": {
+      "id": "gid://shopify/Product/10812085731661",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard LED-Lichtervorhang 3 x 3 m mit 300 LEDs, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ctl-360-eu",
+     "product": {
+      "id": "gid://shopify/Product/10812086223181",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Baum-Lichterkette 3 m mit 360 LEDs, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ol-25",
+     "product": {
+      "id": "gid://shopify/Product/10812086944077",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Lichterkette 12 m mit 25 Birnen, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ol-30",
+     "product": {
+      "id": "gid://shopify/Product/10812086976845",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Außenlichterkette G40, 16,8 m mit 30 Birnen, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olg-300-eu",
+     "product": {
+      "id": "gid://shopify/Product/10812089106765",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Lichterkette 30 bis 100 m, grünes Kabel",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olh-g40-20",
+     "product": {
+      "id": "gid://shopify/Product/10812089172301",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olh-g40-35",
+     "product": {
+      "id": "gid://shopify/Product/10812089237837",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olh-g40-50",
+     "product": {
+      "id": "gid://shopify/Product/10812089303373",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ols-a60-16-eu",
+     "product": {
+      "id": "gid://shopify/Product/10812089336141",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Solar-Lichterkette A60, 6,5 m mit 16 Birnen",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ols-g40-16",
+     "product": {
+      "id": "gid://shopify/Product/10812089663821",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Solar-Lichterkette G40, 7,5 m mit 16 Birnen, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ols-s17-16-eu",
+     "product": {
+      "id": "gid://shopify/Product/10812089794893",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Solar-Lichterkette S17, 8,5 m mit 16 Birnen",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olt-400",
+     "product": {
+      "id": "gid://shopify/Product/10812089925965",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Lichterkette 40 m mit 400 LEDs, transparentes Kabel",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olt-600",
+     "product": {
+      "id": "gid://shopify/Product/10812089958733",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Lichterkette 60 m mit 600 LEDs, transparentes Kabel",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-rgb-200a",
+     "product": {
+      "id": "gid://shopify/Product/10812090319181",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Smarte RGB-Lichterkette mit App, 20 m mit 200 LEDs",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-rgb-300a",
+     "product": {
+      "id": "gid://shopify/Product/10812090351949",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Smarte RGB-Lichterkette mit App, 30 m mit 300 LEDs",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-scwl-10m2p-mc",
+     "product": {
+      "id": "gid://shopify/Product/10812091531597",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Solar-Lichterkette 10 m mit 100 LEDs, 2er-Set",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-scwl-15m2p-mc",
+     "product": {
+      "id": "gid://shopify/Product/10812091564365",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Solar-Lichterkette 15 m mit 150 LEDs, 2er-Set",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-tpm-400-eu-1",
+     "product": {
+      "id": "gid://shopify/Product/10812091695437",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-uct-200-eu",
+     "product": {
+      "id": "gid://shopify/Product/10812091826509",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard LED-Lichtervorhang, warmweiß oder kaltweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-vam-400l-eu-1",
+     "product": {
+      "id": "gid://shopify/Product/10812092744013",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-olg-600",
+     "product": {
+      "id": "gid://shopify/Product/10929059266893",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Lichterkette 60 m mit 600 LEDs, grünes Kabel",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-rmp-180",
+     "product": {
+      "id": "gid://shopify/Product/10929059660109",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard LED-Lichterturm 1,8 m oder 2,5 m, warmweiß",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-rpm-200",
+     "product": {
+      "id": "gid://shopify/Product/10929059791181",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard Smarte RGB-Lichterkette mit App, 20 m oder 40 m",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-wbf-180",
+     "product": {
+      "id": "gid://shopify/Product/10929060610381",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-wbf-210",
+     "product": {
+      "id": "gid://shopify/Product/10929060806989",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-bsm-002",
+     "product": {
+      "id": "gid://shopify/Product/10929060970829",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-bsx-002",
+     "product": {
+      "id": "gid://shopify/Product/10929061069133",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-dgm-002",
+     "product": {
+      "id": "gid://shopify/Product/10929061790029",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "HeiPard LED-Gartenstecker Spirale mit 70 LEDs, bunt",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-fxf-001",
+     "product": {
+      "id": "gid://shopify/Product/10929061986637",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    },
+    {
+     "handle": "hp-ol-st38-50",
+     "product": {
+      "id": "gid://shopify/Product/10929062347085",
+      "descriptionHtml": "",
+      "seo": {
+       "title": "",
+       "description": ""
+      }
+     }
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "art": "translationsRemove je Produkt",
+   "translationKeys": [
+    "body_html",
+    "meta_description"
+   ],
+   "locales": [
+    "en",
+    "es",
+    "fr",
+    "it"
+   ],
+   "resourceIds": [
+    "gid://shopify/Product/10812085535053",
+    "gid://shopify/Product/10812085698893",
+    "gid://shopify/Product/10812085731661",
+    "gid://shopify/Product/10812086223181",
+    "gid://shopify/Product/10812086944077",
+    "gid://shopify/Product/10812086976845",
+    "gid://shopify/Product/10812089106765",
+    "gid://shopify/Product/10812089172301",
+    "gid://shopify/Product/10812089237837",
+    "gid://shopify/Product/10812089303373",
+    "gid://shopify/Product/10812089336141",
+    "gid://shopify/Product/10812089663821",
+    "gid://shopify/Product/10812089794893",
+    "gid://shopify/Product/10812089925965",
+    "gid://shopify/Product/10812089958733",
+    "gid://shopify/Product/10812090319181",
+    "gid://shopify/Product/10812090351949",
+    "gid://shopify/Product/10812091531597",
+    "gid://shopify/Product/10812091564365",
+    "gid://shopify/Product/10812091695437",
+    "gid://shopify/Product/10812091826509",
+    "gid://shopify/Product/10812092744013",
+    "gid://shopify/Product/10929059266893",
+    "gid://shopify/Product/10929059660109",
+    "gid://shopify/Product/10929059791181",
+    "gid://shopify/Product/10929060610381",
+    "gid://shopify/Product/10929060806989",
+    "gid://shopify/Product/10929060970829",
+    "gid://shopify/Product/10929061069133",
+    "gid://shopify/Product/10929061790029",
+    "gid://shopify/Product/10929061986637",
+    "gid://shopify/Product/10929062347085"
+   ]
+  }
+ ]
+}
