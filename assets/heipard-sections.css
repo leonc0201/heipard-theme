@@ -381,3 +381,9 @@
   overflow-wrap: anywhere;
   word-break: break-word;
 }
+
+/* Teil X Lauf 3 (16.12.2026): Punktreihen im Muster-Widerrufsformular brechen um.
+   Bei 390 px war die Widerrufsbelehrung sonst 405 px breit (Zeilen aus Punkten ohne Umbruchstelle). */
+.shopify-policy__body .rte {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,23 @@
+{
+  "lauf": "Teil X Lauf 3, 16.12.2026, 18:45 bis 18:55 Uhr",
+  "schritte": [
+    {
+      "nr": 1,
+      "art": "Theme",
+      "was": "git revert des Lauf-3-Commits (nur assets/heipard-sections.css), push, live-MD5 gegen git show HEAD:assets/heipard-sections.css prüfen"
+    },
+    {
+      "nr": 2,
+      "art": "translationsRegister",
+      "resourceId": "gid://shopify/Collection/667015577933",
+      "translations": [
+        {
+          "locale": "it",
+          "key": "title",
+          "value": "Catene di luci",
+          "translatableContentDigest": "fad87f9e1da02919283ee243f7cab86ed6f72633b5538ae460444160a19a75b1"
+        }
+      ]
+    }
+  ]
+}
