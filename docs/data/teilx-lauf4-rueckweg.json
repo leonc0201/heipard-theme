@@ -1,0 +1,27 @@
+{
+  "lauf": "Teil X Lauf 4, 16.12.2026, ab 20:45 Uhr",
+  "schritte": [
+    {
+      "nr": 1,
+      "art": "Theme",
+      "was": "git revert des Lauf-4-Commits (templates/404.json, sections/heipard-hilfe.liquid, assets/heipard-hilfe.css, 5 Locale-Dateien), push, live-MD5 gegen git show HEAD:<datei> prüfen"
+    },
+    {
+      "nr": 2,
+      "art": "collectionUpdate",
+      "collection": { "id": "gid://shopify/Collection/667015872845", "handle": "motif-lights", "title": "Motif Lights" }
+    },
+    {
+      "nr": 3,
+      "art": "translationsRegister",
+      "resourceId": "gid://shopify/Collection/667015872845",
+      "hinweis": "Digest nach Schritt 2 neu lesen; vor Lauf 4 war es 2ba2c6089205fcb9d3dea03e981599ec52baa60555d5801886b081ba5faa5ebe",
+      "translations": [
+        { "locale": "en", "key": "title", "value": "Motif Lights" },
+        { "locale": "es", "key": "title", "value": "Luces de motivos" },
+        { "locale": "fr", "key": "title", "value": "Lumières de motif" },
+        { "locale": "it", "key": "title", "value": "Luci decorative" }
+      ]
+    }
+  ]
+}

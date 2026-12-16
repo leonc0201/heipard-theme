@@ -137,6 +137,8 @@
 }
 .heipard-hilfe .heipard-hilfe__form { display: grid; gap: 1.6rem; }
 .heipard-hilfe .heipard-hilfe__hinweis { color: var(--muted-foreground); font-size: 1.4rem; }
+.heipard-hilfe .heipard-hilfe__datenschutz { margin: 1.2rem 0 0; }
+.heipard-hilfe .heipard-hilfe__datenschutz a { color: inherit; text-decoration: underline; text-underline-offset: 0.3rem; }
 .heipard-hilfe .heipard-hilfe__meldung {
   padding: 1.2rem 1.6rem;
   border-radius: var(--radius-md);

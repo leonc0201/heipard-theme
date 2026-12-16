@@ -1,0 +1,11 @@
+nr;art;ressource;feld;sprache;vorher;nachher
+1;Theme;templates/404.json;Abschnitt 1789037349c1fb5d67 (apps);;App-Block eu-widerruf-button form-inline auf der 404-Seite;Abschnitt entfernt, nur main-404
+2;Theme;sections/heipard-hilfe.liquid;select contact[Thema];;3 Themen (Hilfe zu einem Produkt, Frage zu Produkten oder zum Shop, Etwas anderes);4 Themen, neu „Händler werden“ vor „Etwas anderes“ (Wert fest auf Deutsch)
+3;Theme;sections/heipard-hilfe.liquid;Absatz unter dem Senden-Knopf;;(keiner);Datenschutzhinweis ohne Häkchen, Link auf {wurzel}/policies/privacy-policy
+4;Theme;assets/heipard-hilfe.css;.heipard-hilfe__datenschutz;;(keine Regel);Abstand 1,2rem, Link unterstrichen in Textfarbe
+5;Theme;locales/de.json, en.default.json, es.json, fr.json, it.json;heipard.hilfe.thema_haendler, datenschutz_html, datenschutz_link;de, en, es, fr, it;(keine);siehe Bericht Lauf 4
+6;Kollektion;gid://shopify/Collection/667015872845 (motif-lights);title;de;Motif Lights;Lichtfiguren (Handle bleibt motif-lights)
+7;Kollektions-Übersetzung;gid://shopify/Collection/667015872845;title;en;Motif Lights;Light Figures
+8;Kollektions-Übersetzung;gid://shopify/Collection/667015872845;title;es;Luces de motivos;Figuras luminosas
+9;Kollektions-Übersetzung;gid://shopify/Collection/667015872845;title;fr;Lumières de motif;Figurines lumineuses
+10;Kollektions-Übersetzung;gid://shopify/Collection/667015872845;title;it;Luci decorative;Figure luminose

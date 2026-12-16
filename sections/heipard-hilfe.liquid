@@ -90,6 +90,7 @@
         <select class="heipard-hilfe__input" id="HilfeThema" name="contact[Thema]">
           <option value="Hilfe zu einem Produkt">{{ 'heipard.hilfe.thema_produkt' | t }}</option>
           <option value="Frage zu Produkten oder zum Shop">{{ 'heipard.hilfe.thema_shop' | t }}</option>
+          <option value="Händler werden">{{ 'heipard.hilfe.thema_haendler' | t }}</option>
           <option value="Etwas anderes">{{ 'heipard.hilfe.thema_anderes' | t }}</option>
         </select>
       </div>
@@ -115,6 +116,9 @@
       </div>
       <p class="heipard-hilfe__hinweis">{{ 'heipard.hilfe.foto' | t }}</p>
       <button class="button heipard-hilfe__senden" type="submit">{{ 'heipard.hilfe.senden' | t }}</button>
+      {%- comment -%} Teil X: Datenschutzhinweis ohne Häkchen, Link auf die Datenschutzerklärung in der Sprache der Seite {%- endcomment -%}
+      {%- capture datenschutz_link -%}<a href="{{ wurzel }}/policies/privacy-policy">{{ 'heipard.hilfe.datenschutz_link' | t }}</a>{%- endcapture -%}
+      <p class="heipard-hilfe__hinweis heipard-hilfe__datenschutz">{{ 'heipard.hilfe.datenschutz_html' | t: link: datenschutz_link }}</p>
     {%- endform -%}
   </section>
 

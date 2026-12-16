@@ -1,6 +1,6 @@
 # Nach dem Launch
 
-**Stand:** Donnerstag, 10.12.2026, 12:20 Uhr (deutsche Zeit). Angelegt in Teil U, ergänzt mit Nachtrag 2 und Teil V (Abschnitt 8).
+**Stand:** Mittwoch, 16.12.2026, 20:40 Uhr (deutsche Zeit). Angelegt in Teil U, ergänzt mit Nachtrag 2, Teil V (Abschnitt 8) und Teil X (Abschnitt 9).
 
 **Wozu:** Im Launch-Modus (Teil U) mache ich nur, was im Auftrag steht. Alles andere, was mir dabei auffällt, steht
 hier, mit Fundstelle und Vorschlag. Nichts davon ist umgesetzt. Funde, die vor dem Launch wichtig sind, stehen
@@ -79,6 +79,7 @@ Lichtfarben-Option) bestimmen.
 
 - **Leere Kollektionen `outdoor` und `camping`:** keine Produkte, nicht verlinkt (Weiterleitungen führen woandershin).
   Löschen oder befüllen. Fundstelle: Teil U 5.
+  Leon am 16.12. (Teil X): `outdoor` bleibt unsichtbar und wird nicht gelöscht.
 - **Toter Link der alten Seite:** `/produkt/klimaanlage-ot-ac-9000H/` (Fremdprodukt, schon vor dem Wechsel 404). Keine
   Weiterleitung. Fundstelle: `docs/data/launch-weiterleitungen.csv`.
 - **`/shop` liefert Shopify selbst als Startseite aus:** Die Weiterleitung `/shop/` → `/collections/all` greift
@@ -139,3 +140,17 @@ registrieren. Gibt es dann schon ES, FR oder IT an diesen Feldern, gelten sie da
 
 **Weiterleitung:** `/products/hp-ol-15-g` zeigt vorübergehend auf `/products/hp-ol-25`. Zurück auf `/products/hp-ol-15`,
 sobald hp-ol-15 aktiv ist (UrlRedirect 1118212686157).
+
+## 9. Suche nach Bedeutung findet auch Unsinn
+
+**Fundstelle:** Teil X, Abschnitt 3 (Durchgang am 16.12.). Leon am 16.12. (Punkt 6): nach dem Launch.
+
+**Befund:** Die Suche im Shop zeigt auch bei Unsinnswörtern Produkte.
+- „xqzvwk“, „qqqqqq“ und „blablubb“ zeigen immer dieselben 5 Produkte: hp-uct-200-eu, hp-dpm-300, hp-dpt-300,
+  hp-ucp-200 und hp-rmp-180.
+- „refrigerator“ findet in EN 10 Produkte, „nevera“ in ES 12, „frigorifero“ in IT 6, „kühlschrank“ in DE keines.
+- In den Feldern dieser Produkte steht nichts dazu. Es ist Shopifys Suche nach Bedeutung, nicht das Theme.
+
+**Vorschlag:** In Search & Discovery nachsehen, ob sich die Suche nach Bedeutung abschalten oder enger stellen lässt.
+Danach dieselben Wörter in allen 5 Sprachen noch einmal suchen. Gibt es keine solche Einstellung, bleibt es bei
+Shopifys Verhalten: Die Suchseite zeigt dann Produkte statt „keine Treffer“.
