@@ -1,0 +1,9 @@
+{
+ "hinweis": "Teil X Lauf 2, Rückweg: 1 Theme per git revert des Lauf-2-Commits (heipard-related.liquid, main-list-collections.liquid, list-collections.json, heipard-sections.css). 2 Danach die vier Übersetzungen unten gegen den alten DE-Digest (Wert „Collections“) neu registrieren. Theme gid://shopify/OnlineStoreTheme/192437387597.",
+ "theme_uebersetzungen_alt": [
+  {"locale": "en", "key": "section.list-collections.json.main.title:1d0ti1c25d6dr", "value": "Collections", "translatableContentDigest": "9f9feade761d22f340a4de9c586f222aa74658351faadc8365335bc3c548ba71"},
+  {"locale": "es", "key": "section.list-collections.json.main.title:1d0ti1c25d6dr", "value": "Colecciones", "translatableContentDigest": "9f9feade761d22f340a4de9c586f222aa74658351faadc8365335bc3c548ba71"},
+  {"locale": "fr", "key": "section.list-collections.json.main.title:1d0ti1c25d6dr", "value": "Collections", "translatableContentDigest": "9f9feade761d22f340a4de9c586f222aa74658351faadc8365335bc3c548ba71"},
+  {"locale": "it", "key": "section.list-collections.json.main.title:1d0ti1c25d6dr", "value": "Collezioni", "translatableContentDigest": "9f9feade761d22f340a4de9c586f222aa74658351faadc8365335bc3c548ba71"}
+ ]
+}

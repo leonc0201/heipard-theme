@@ -2,18 +2,39 @@
   HeiPard "Passt dazu" — Cross-Sell auf der PDP (Lovable-Design)
   Kicker "Passt dazu" + Headline "Fuer eine noch schoenere Stimmung" + 4 Karten.
   Datenquelle: Produkte derselben Kollektion (ohne das aktuelle Produkt) bzw. eine
-  im Customizer waehlbare Kollektion. Solange keine verwandten Produkte da sind:
-  Skeleton-Platzhalter (kein Fake-Inhalt), damit die Section sichtbar bleibt.
+  im Customizer waehlbare Kollektion.
+  Teil X (16.12.2026): Ohne gewaehlte Kollektion nimmt die Section die erste Kollektion des
+  Produkts, in der noch mindestens ein weiteres Produkt liegt (nicht favoriten). Vorher war es
+  immer die erste Kollektion; das war oft die Familienkollektion mit nur diesem Produkt, dann
+  erschienen graue Platzhalterkarten. Gibt es keine verwandten Produkte, entfaellt die Section.
 {% endcomment %}
 
 {%- liquid
   assign source = section.settings.collection
   if source == blank
-    assign source = product.collections.first
+    for c in product.collections
+      if c.products_count > 1 and c.handle != 'favoriten'
+        assign source = c
+        break
+      endif
+    endfor
   endif
   assign count = section.settings.products_count
+  assign shown = 0
 -%}
 
+{%- capture related_cards -%}
+  {%- if source != blank -%}
+    {%- for p in source.products -%}
+      {%- if p.id != product.id and shown < count -%}
+        {% render 'heipard-product-card', product: p %}
+        {%- assign shown = shown | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endcapture -%}
+
+{%- if shown > 0 -%}
 <section class="heipard-section heipard-related color-{{ section.settings.color_scheme }}">
   <div class="page-width">
     <div class="heipard-section__head">
@@ -28,33 +49,11 @@
     </div>
 
     <div class="heipard-related__grid">
-      {%- assign shown = 0 -%}
-      {%- if source != blank -%}
-        {%- for p in source.products -%}
-          {%- if p.id != product.id and shown < count -%}
-            {% render 'heipard-product-card', product: p %}
-            {%- assign shown = shown | plus: 1 -%}
-          {%- endif -%}
-        {%- endfor -%}
-      {%- endif -%}
-
-      {%- if shown == 0 -%}
-        {%- for i in (1..count) -%}
-          <div class="heipard-card heipard-card--skeleton" aria-hidden="true">
-            <div class="heipard-card__media">
-              <span class="heipard-card__img heipard-card__fallback"></span>
-            </div>
-            <div class="heipard-card__row">
-              <span class="heipard-skel heipard-skel--name"></span>
-              {%- unless settings.showroom_mode -%}<span class="heipard-skel heipard-skel--price"></span>{%- endunless -%}
-            </div>
-            <span class="heipard-skel heipard-skel--sub"></span>
-          </div>
-        {%- endfor -%}
-      {%- endif -%}
+      {{- related_cards -}}
     </div>
   </div>
 </section>
+{%- endif -%}
 
 {% stylesheet %}
 .heipard-related__grid {

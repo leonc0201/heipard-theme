@@ -1,0 +1,9 @@
+nr;art;ressource;feld;sprache;vorher;nachher
+1;Theme;sections/heipard-related.liquid;Quelle von „Passt dazu“;;erste Kollektion des Produkts, ohne verwandte Produkte 4 graue Platzhalterkarten;erste Kollektion mit mindestens einem weiteren Produkt (nicht favoriten), sonst entfällt die Sektion
+2;Theme;templates/list-collections.json;main.title (Überschrift /collections);de;Collections;Kollektionen
+3;Theme;assets/heipard-sections.css;.shopify-policy__body a;;(keine Regel, Datenschutzerklärung bei 390 px 638 px breit);overflow-wrap anywhere, word-break break-word
+4;Theme-Übersetzung;section.list-collections.json.main.title:1d0ti1c25d6dr;title;en;Collections (Digest von „Collections“);Collections (Digest von „Kollektionen“ 5d7c7961d7cd68da1c593c59491c47dbf5c5aa5245bf6b6971cc644e408758fb)
+5;Theme-Übersetzung;section.list-collections.json.main.title:1d0ti1c25d6dr;title;es;Colecciones (Digest von „Collections“);Colecciones (neuer Digest)
+6;Theme-Übersetzung;section.list-collections.json.main.title:1d0ti1c25d6dr;title;fr;Collections (Digest von „Collections“);Collections (neuer Digest)
+7;Theme-Übersetzung;section.list-collections.json.main.title:1d0ti1c25d6dr;title;it;Collezioni (Digest von „Collections“);Collezioni (neuer Digest)
+8;Theme;sections/main-list-collections.liquid;Übersicht /collections;;28 oder 30 je Seite über alle 73 Kollektionen, Familien ausgeblendet: Seite 2 leer, Seite 3 mit 5 Einträgen; „Home page“ (frontpage) und „Outdoor“ (0 Produkte) sichtbar;100 je Seite (eine Seite), frontpage und Kollektionen ohne Produkte ausgeblendet

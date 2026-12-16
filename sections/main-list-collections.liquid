@@ -17,11 +17,9 @@
       assign collections = collections | reverse
     endif
 
-    assign moduloResult = 28 | modulo: section.settings.columns_desktop
-    assign paginate_by = 30
-    if moduloResult == 0
-      assign paginate_by = 28
-    endif
+    # HeiPard Teil X (16.12.2026): alle Kollektionen auf einer Seite. Die Liste blendet unten
+    # 55 Familien-Kollektionen aus; mit 28 oder 30 je Seite war Seite 2 leer und Seite 3 halb.
+    assign paginate_by = 100
   -%}
   {%- paginate collections by paginate_by -%}
     <ul
@@ -35,6 +33,8 @@
         {%- endcomment -%}
         {%- assign handle_prefix = collection.handle | slice: 0, 8 -%}
         {%- if handle_prefix == 'familie-' -%}{%- continue -%}{%- endif -%}
+        {%- comment -%} Teil X: Shopifys Startseiten-Kollektion und leere Kollektionen nicht zeigen {%- endcomment -%}
+        {%- if collection.handle == 'frontpage' or collection.products_count == 0 -%}{%- continue -%}{%- endif -%}
         <li
           class="collection-list__item grid__item{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
           {% if settings.animations_reveal_on_scroll %}

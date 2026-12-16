@@ -374,3 +374,10 @@
   border: 1px solid var(--border);
 }
 
+
+/* Teil X (16.12.2026): Lange Links in den Rechtstexten brechen um.
+   Bei 390 px war die Datenschutzerklaerung sonst 638 px breit (PayPal-, Klarna- und Mastercard-Links). */
+.shopify-policy__body a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
