@@ -1,6 +1,6 @@
 # Teil X: Bericht
 
-**Stand:** Mittwoch, 16.12.2026, 21:45 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+**Stand:** Mittwoch, 16.12.2026, 21:50 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
 in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
 404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler).
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
@@ -260,7 +260,9 @@ Steckdose angeschlossen“. Den SEO-Titel habe ich nicht angefasst: Wo er leer w
 **Längen der G40-Familie:** Beleuchtete Länge plus Zuleitung ergibt nicht immer genau die Gesamtlänge aus dem Feld:
 -15 hat 7,4 + 2,5 = 9,9 m bei 10 m, -20 hat 9,9 + 3 = 12,9 m bei 13 m. Die Texte nennen die Feldwerte.
 
-**Befunde in bestehenden Übersetzungen** (nicht geändert, Titel und Produkttypen pflegt die Asset-Instanz):
+**Befunde in bestehenden Übersetzungen** (nicht geändert). Die Produkttypen von hp-rmp-180 und „Stacalozze“ nimmt die
+Asset-Instanz in ihren Bericht für Leon auf. Die übrigen Titel liegen bei mir und folgen in einem abgestimmten Lauf nach
+Leons Wort (offene Punkte):
 
 - hp-dgm-002, IT Titel und SEO-Titel: „Stacalozze“ ist kein italienisches Wort (DE „Gartenstecker Spirale“).
 - hp-rmp-180, Produkttyp: FR „Phare à LED“ und IT „Faro a LED“ heißen Scheinwerfer, DE ist „LED-Lichterturm“.
@@ -284,6 +286,10 @@ Steckdose angeschlossen“. Den SEO-Titel habe ich nicht angefasst: Wo er leer w
     Produkte mit 8 Einträgen, von 21:15 bis 21:25 Uhr. Vor jedem Paket war der Shop-Name als eigene Abfrage „HeiPard“.
     Keine `userErrors`, alle Übersetzungen `outdated: false`.
   - Um 21:25 Uhr gingen Liste, IDs und Rückweg an die Asset-Instanz, dazu die Befunde oben.
+  - Ihre Wache w21 (21:34 bis 21:35 Uhr, nur Admin API) war ohne Befund. Alle 350 Änderungen seit ihrer Lesung von
+    15:51 Uhr sind zugeordnet: 320 aus Lauf 5, 20 aus Lauf 5b, 10 ihre G40-Titel. 165 davon weichen nur im Leerraum
+    ab, weil die CSV den Zeilenumbruch zwischen den Absätzen als Leerzeichen schreibt. Sonst ist nichts geändert, auch
+    Daniels IT-Produkttyp an hp-rpm-200 nicht.
 - **Prüfung an der Storefront** (21:25 bis 21:30 Uhr, ohne Browser, jede Seite einzeln mit 1,1 s Abstand): Ich habe
   jede Produktseite in DE, EN, ES, FR und IT abgerufen und dort drei Stellen mit dem geschriebenen Text verglichen:
   den Beschreibungsblock, die Meta-Description und die Beschreibung im JSON-LD `Product`.
@@ -293,6 +299,17 @@ Steckdose angeschlossen“. Den SEO-Titel habe ich nicht angefasst: Wo er leer w
 | Lauf 5, 32 Produkte × 5 Sprachen | 160 von 160 gleich, Status 200 |
 | Lauf 5b, hp-olh-g40-15 und -25 × 5 Sprachen | 10 von 10 gleich, Status 200 |
 | JSON-LD | Stichprobe hp-wbf-180 (DE) und hp-olh-g40-25 (FR): je ein Block `Organization` und ein Block `Product`, die Beschreibung im `Product` ist der neue Text |
+
+**Storefront-Prüfung für Lauf B der Asset-Instanz** (Alt-Texte an Bild 1, ihre Liste
+`Heipard Assets/reports/alt_position1_2026-12-16.csv`): Ich habe von 21:37 bis 21:46 Uhr 385 Seiten abgerufen, alle
+nacheinander, und dabei 400 Stellen geprüft. Verglichen wurde jeweils das `img alt` im Galerie-Eintrag mit der Media-ID
+aus der Liste, in 5 Sprachen. Alle 400 Alt-Texte stimmen. 380 Bilder stehen an Position 1. Die 20 übrigen stehen an
+Position 2, beides ist erklärt:
+
+- hp-olh-g40-15 und -25: 8127U5NieGL ist jetzt Bild 1 (geprüft, stimmt), das bisherige Bild 1 aus der Liste steht
+  dahinter.
+- hp-scwl-10m2p-mc und -15m2p-mc: Dawn zeigt das Bild der vorgewählten Variante „Multicolor“ (GAL_06, mit Alt) zuerst,
+  Bild 1 des Produkts folgt danach.
 
 ## Lauf 4: Kontaktformular, 404-Seite, Lichtfiguren
 
@@ -340,7 +357,8 @@ Grundlage: Leons Entscheidungen vom 16.12., Punkte 3 bis 6.
 | Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
 | Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`), dort auch IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
-| Asset-Instanz | Befunde aus Abschnitt 4, gemeldet um 21:25 Uhr: IT „Stacalozze“ (hp-dgm-002), Produkttyp FR/IT „Scheinwerfer“ bei hp-rmp-180, IT „colorata“ bei hp-vam-400l-eu-1, „LEDs“ in ES- und FR-Titeln, EN-Titel der Kollektionen gemischt |
+| Leon | Titel-Befunde aus Abschnitt 4: „LEDs“ in einigen ES- und FR-Titeln, IT „colorata“ statt „multicolore“ an hp-vam-400l-eu-1, EN-Titel der Kollektionen gemischt („Series OL-G40“ neben „DCT Series“). Soll ich sie in einem abgestimmten Lauf angleichen? |
+| Asset-Instanz | Produkttyp FR/IT „Scheinwerfer“ bei hp-rmp-180 und IT „Stacalozze“ an hp-dgm-002: in ihrem Bericht für Leon (Absprache 21:35 Uhr) |
 | Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
 | Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |
