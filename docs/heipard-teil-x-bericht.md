@@ -465,8 +465,10 @@ Grundlage: Leons Entscheidung vom 17.12., Punkt 2. Die Asset-Instanz hat feature
 Befund. Alle Änderungen an Produkten, Kollektionen, Menü, Anlass-Karte und Blöcken stammen aus den Listen und stimmen
 zeichengleich. Die Meta-Beschreibung von G40 und Daniels Wert an hp-rpm-200 sind unverändert. Dazu kommen 149 neue
 Checkout-Schlüssel (`shopify.checkout.*`), die Shopify selbst angelegt hat. Ihre Frage nach updatedAt 09:10 bis 09:14 Uhr
-an G40, hp-bsl-100-1p und hp-scwl-15m2p-mc: nicht von mir, mein erster Schreibzugriff heute war um 14:30 Uhr. Sie prüft
-ihr eigenes Protokoll und meldet es sonst Leon als ungeklärt.
+an hp-olh-g40-15, -20, -25, -35, -50, hp-bsl-100-1p und hp-scwl-15m2p-mc: Das kam weder von mir (erster Schreibzugriff
+heute 14:30 Uhr) noch von ihr (Protokolle des Tages beginnen erst um 13:42 Uhr). In ihrer Lesung um 14:52 Uhr trägt kein
+Metafeld, kein Medium, keine Variante und kein InventoryItem der sieben Produkte einen Zeitstempel von 09:1x Uhr,
+sichtbar geändert hat sich also nichts. Sie meldet es Leon als ungeklärt, vermutlich Admin oder App.
 
 ## Offene Punkte
 
