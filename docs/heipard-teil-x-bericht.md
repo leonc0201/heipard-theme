@@ -1,15 +1,18 @@
 # Teil X: Bericht
 
-**Stand:** Mittwoch, 16.12.2026, 21:50 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+**Stand:** Donnerstag, 17.12.2026, 14:55 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
 in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
-404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler).
+404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler). Leons Entscheidungen vom 17.12.: Titel-Lauf in Lauf 6,
+Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b.
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Einmal, beim Veröffentlichen der Kollektion um
 16:31 Uhr, liefen Prüfung und Schreiben gleichzeitig statt nacheinander. Die Prüfung ergab „HeiPard“, es ist nichts
-passiert. Danach wieder strikt nacheinander. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`),
+passiert. Danach wieder strikt nacheinander. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`, am 17.12. `6ea449e`),
 Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`).
 **Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, Lauf 2 17:20 bis 17:40 Uhr, ihr Lauf 18:00 bis
-18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
+18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Am
+17.12.: ihr Lauf A 14:05 bis 14:07 Uhr, Lauf 6 und 6b von mir 14:30 bis 14:38 Uhr (Fenster bis 15:15 Uhr), ihr Lauf B ab
+14:45 Uhr. Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
 Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr). Lauf 4 um 20:29 Uhr und Lauf 5 von 21:13 bis 21:25 Uhr,
 Einzelheiten dort.
 
@@ -347,6 +350,117 @@ Grundlage: Leons Entscheidungen vom 16.12., Punkte 3 bis 6.
 | Seite `vertrag-widerrufen`, 5 Sprachen | App da, Link im Fuß da |
 | Lichtfiguren, 5 Sprachen | Überschrift, Seitentitel und Karte in `/collections` in der Sprache der Seite, „Motif Lights“ 0 Treffer |
 
+## Lauf 6: Titel, Produkttyp, SEO-Titel, EN-Kollektionen
+
+Grundlage: Leons Entscheidung vom 17.12., Punkt 1.
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf6-liste.csv` (58 Zeilen mit IDs).
+- **Rückweg:** `docs/data/teilx-lauf6-rueckweg.json`: zuerst die alten Übersetzungen (Produkte, Kollektionen, Menü,
+  Anlass-Karte), dann bei G40 die meta_title-Übersetzungen entfernen und `seo.title` leeren, die Meta-Beschreibung
+  unverändert mitschicken.
+- **Schreibzeit** mit der Asset-Instanz abgestimmt: 14:30 bis 15:15 Uhr. Ihr Lauf A (neue feature_b2-Bilder) lag
+  davor, von 14:05 bis 14:07 Uhr. Geschrieben habe ich von 14:30 bis 14:34 Uhr, der Nachtrag folgte um 14:38 Uhr. Die
+  Abschlussmeldung mit Listen und IDs ging gegen 14:40 Uhr an sie, ihr Lauf B und die Wache folgen ab 14:45 Uhr.
+
+**So habe ich die Stellen gefunden:**
+
+- Titel und Produkttyp aller 110 Produkte und Titel aller 73 Kollektionen in 5 Sprachen, aus `products.json` und
+  `collections.json` der Storefront (13:42 Uhr).
+- Seitentitel aller 110 Produktseiten in ES, FR und IT (13:46 bis 13:55 Uhr). Der Seitentitel ist der SEO-Titel, sonst
+  der Produkttitel. Dazu die EN-Seitentitel aller G40-, S11- und ST38-Produkte und die EN-Startseite (Menü).
+- Danach jede Stelle über die Admin API gelesen: Wert, `outdated` und Digest des deutschen Werts.
+
+**Geändert:**
+
+| Was | Wo | Neu |
+|---|---|---|
+| „LEDs“ → „LED“ im Titel | ES hp-fxf-001, hp-rfm-600, hp-rgb-200a, hp-rgb-300a, hp-rnm-200; FR hp-bsl-100-1p, hp-wbf-180 | Glossar Abschnitt 2 und 5 |
+| „LEDs“ → „LED“ im SEO-Titel | ES hp-rgb-200a, hp-rgb-300a, hp-dgm-001; FR hp-ctl-180m, hp-olg-200, hp-olt-200 | wie oben, gefunden im Seitentitel |
+| IT „colorata“ → „multicolore“ | hp-vam-400l-eu-1 (Titel), hp-vlm-100l (Titel und SEO-Titel) | Glossar „bunt, Multicolor“ |
+| IT-Titel und IT-SEO-Titel hp-dgm-002 | statt „Stacalozze da giardino a spirale HeiPard LED …“ | „Picchetto da giardino a LED a spirale HeiPard con 70 LED, multicolore, per esterni“. Der SEO-Titel ohne „per esterni“, wie im DE |
+| Produkttyp hp-rmp-180 | FR „Phare à LED“, IT „Faro a LED“ | „Colonne lumineuse LED“, „Torre luminosa a LED“, gleich dem Wort im Titel. ES war schon richtig („Torre de luces LED“) |
+| SEO-Titel hp-olh-g40-15 und -25 | DE war leer (es galt der Titel), Übersetzungen gab es keine | siehe unten |
+| EN-Kollektionstitel | 23 × „Series XY“ | „XY Series“, wie die übrigen 34 der 57 Familien |
+| EN-Kollektionstitel | `lichterketten` „Fairy lights“, `weihnachtsbaeume` „Christmas trees“ | „String Lights“ (US-Begriff, so seit Teil K/L in Produkttypen, Bento und Hero), „Christmas Trees“ |
+| EN-Menüpunkte (main-menu) | „Fairy lights“ (Lichterketten), „Cozy evening“ (Gemütlicher Abend) | „String Lights“, „Cozy Evening“ (Title Case wie „Garden Party“) |
+| EN-Anlass-Karte auf der Startseite | `heipard_occasions` o3 „Cozy evening“ | „Cozy Evening“, wie Menüpunkt und Mega-Menü |
+
+**Bei hp-rfm-600** habe ich im selben ES-Titel „con App“ zu „con app“ gemacht, wie im SEO-Titel und bei den
+RGB-Geschwistern.
+
+**Über Leons Liste hinaus** habe ich Stellen mit demselben Fehler nach derselben Regel geändert:
+
+- hp-vlm-100l (IT „colorata“).
+- Die sechs SEO-Titel mit „LEDs“.
+- Die zwei EN-Menüpunkte. Sonst stünde im Menü „Fairy lights“ neben der Kollektion „String Lights“.
+- Die Anlass-Karte. Die Storefront-Prüfung fand dort um 14:36 Uhr noch „Cozy evening“. Ich habe die Karte um 14:38
+  Uhr angeglichen. Danach kam „Cozy evening“ auf der EN-Startseite nicht mehr vor (vorher einmal).
+
+**SEO-Titel G40** (höchstens 60 Zeichen, nach dem Titelmuster):
+
+| Sprache | hp-olh-g40-15 | hp-olh-g40-25 |
+|---|---|---|
+| DE | HeiPard Außenlichterkette G40, 7,4 m, warmweiß (46) | HeiPard Außenlichterkette G40, 12 m, warmweiß (45) |
+| EN | HeiPard Outdoor String Lights G40, 7.4 m, Warm White (52) | HeiPard Outdoor String Lights G40, 12 m, Warm White (51) |
+| ES | Guirnalda de luces de exterior HeiPard G40, 7,4 m (49) | Guirnalda de luces de exterior HeiPard G40, 12 m (48) |
+| FR | Guirlande lumineuse extérieure HeiPard G40, 7,4 m (49) | Guirlande lumineuse extérieure HeiPard G40, 12 m (48) |
+| IT | Catena luminosa da esterno HeiPard G40, 7,4 m, bianco caldo (59) | Catena luminosa da esterno HeiPard G40, 12 m, bianco caldo (58) |
+
+- **Alle fünf Sprachen ohne Birnenzahl** (Regel aus Teil K 2.1: Kürzen beginnt bei der Anzahl). Mein erster Plan war
+  der volle Titel als DE-SEO-Titel, weil er mit 60 und 59 Zeichen passt. Shopify speichert aber keinen `seo.title`,
+  der gleich dem Produkttitel ist: Mein `productUpdate` um 14:30 Uhr kam ohne Fehler zurück, `seo.title` blieb leer
+  und nichts änderte sich. Ohne deutschen SEO-Titel gibt es auch kein übersetzbares Feld `meta_title`. Darum ist DE
+  jetzt ebenfalls ohne Anzahl, wie EN und IT. Der zweite Versuch kurz danach wurde gespeichert, die
+  Meta-Beschreibung blieb gleich.
+- **ES und FR** wären auch ohne Anzahl noch 61 bis 64 Zeichen lang. Hätte ich als Nächstes das Maß gestrichen, wären
+  -15 und -25 gleich gewesen. Darum fällt dort die Lichtfarbe weg, die bei beiden gleich ist.
+- **Kein SEO-Titel ist danach doppelt.** Geprüft gegen alle Seitentitel in ES, FR und IT und gegen die EN-Seitentitel
+  der G40-, S11- und ST38-Produkte.
+
+**Länge der übrigen SEO-Titel:** Die Übersetzungen folgen dem deutschen SEO-Titel. Gekürzt habe ich nur bei G40, wie
+Leon es vorgegeben hat. Sieben der übrigen geänderten SEO-Titel waren schon vorher über 60 Zeichen und sind es noch.
+Beispiele: ES hp-rgb-200a 68, FR hp-ctl-180m 70. Zwei sind etwas länger geworden, weil „multicolore“ länger ist als
+„colorata“: IT hp-vlm-100l von 61 auf 64, IT hp-dgm-002 von 68 auf 69. Das bleibt ein Befund.
+
+**Nicht geändert, nur Befund:**
+
+- „LEDs“ steht noch in den ES-Beschreibungen von hp-rgb-500a, hp-rnm-200 und hp-rit-280 und in den
+  ES-Meta-Beschreibungen von hp-olg-200 und hp-olt-200. Leons Entscheidung betraf die Titel.
+- FR hp-wbf-180: Titel und Produkttyp sagen „Sapin lumineux“ (Tanne), obwohl es eine Birke ist. Die
+  Meta-Beschreibung sagt „Arbre lumineux“.
+- FR-Produkttyp von hp-dgm-001 und hp-dgm-002 ist „Pic de jardin“. Titel und Glossar sagen „Piquet de jardin“.
+- Der FR-Titel von hp-rmp-180 hat einen geraden Apostroph („l'extérieur“). Das Glossar verlangt den typografischen.
+- Der ES-Titel von hp-fxf-001 beginnt mit „HeiPard reno LED …“. Die übrigen ES-Titel beginnen mit der Produktart.
+
+## Lauf 6b: Alt-Texte der B2-Blöcke bei CL und BSL
+
+Grundlage: Leons Entscheidung vom 17.12., Punkt 2. Die Asset-Instanz hat feature_b2 in ihrem Lauf A ersetzt, von
+14:05 bis 14:07 Uhr: OLH-G40 mit OLHG40_B2_02, CL mit CL_B2_03, BSL mit BSL_B2_03. Der Alt-Text kommt aus dem Feld
+`alt` des Block-Metaobjekts (`feature_block`).
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf6b-liste.csv` (10 Zeilen).
+- **Rückweg:** `docs/data/teilx-lauf6b-rueckweg.json`. Zuerst `metaobjectUpdate` mit dem alten DE-Alt, danach die
+  alten Übersetzungen mit dem dann wieder alten Digest.
+- **Geschrieben:** DE per `metaobjectUpdate` um 14:33:31 Uhr, danach EN, ES, FR und IT (8 Übersetzungen, alle
+  `outdated` false). DE und EN sind Leons Texte. ES, FR und IT folgen dem Glossar und den Datei-Alts der
+  Asset-Instanz („ante una tienda“, „su un comodino“):
+
+| Block | ES | FR | IT |
+|---|---|---|---|
+| cl-b2 | Farol de camping HeiPard de borde verde oliva y guirnalda de luces LED en una mesa de madera ante una tienda. | Lanterne de camping HeiPard cerclée de vert olive sur une table en bois devant une tente, avec une guirlande lumineuse LED. | Lanterna da campeggio HeiPard con bordo verde oliva e catena luminosa LED su un tavolo di legno davanti a una tenda. |
+| bsl-b2 | Primer plano: guirnalda de luces micro LED HeiPard blanco cálido, cable plateado, sobre marco y libro en mesita de noche. | Gros plan : guirlande lumineuse micro LED HeiPard blanc chaud sur fil argenté, cadre et livre sur une table de nuit. | Primo piano: catena luminosa micro LED HeiPard bianco caldo su filo argentato, cornice e libro su un comodino. |
+
+- olh-g40-b2 bleibt, wie Leon es entschieden hat. Laut Asset-Instanz passt der Text zum neuen Bild. Eine kleine
+  Abweichung im EN-Text steht als Befund in ihrem Bericht.
+
+**Prüfung an der Storefront** (alle Abrufe nacheinander, 1,2 s Pause):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Lauf 6: Titel (`.js` und Überschrift), Produkttyp, Seitentitel, G40 DE (SEO-Titel und Meta-Beschreibung), Kollektionen (`collections.json`, Überschrift, Seitentitel), EN-Menü. 14:34 bis 14:36 Uhr | 118 von 119. Abweichung: „Cozy evening“ noch einmal auf der EN-Startseite, an der Anlass-Karte. Nach dem Nachtrag um 14:38 Uhr 119 von 119 (alte Schreibweise 0, „Fairy lights“ 0) |
+| Lauf 6b: Familien OLH-G40 (5 Produkte), CL (2), BSL (4) × 5 Sprachen, 14:36 bis 14:37 Uhr | 55 von 55: neues B2-Bild mit dem Block-Alt, kein B2_01 mehr |
+| Vorlauf vor dem Schreiben (14:09 und 14:20 Uhr) | Alle Abweichungen erklärt: die „vorher“-Werte der Listen, dazu die G40-Felder, die es noch nicht gab, und „Cozy Evening“, das noch fehlte. Das versteckte „Collection:“ vor der Kollektionsüberschrift lässt die Prüfung seitdem weg. OLH-G40 stimmte schon (25 von 25) |
+
 ## Offene Punkte
 
 | Wer | Punkt |
@@ -356,9 +470,8 @@ Grundlage: Leons Entscheidungen vom 16.12., Punkte 3 bis 6.
 | Tyler | hp-ols-g40-25 und hp-ols-g40-35: Birnenabstand fehlt, bei der -35 auch die Zuleitung. Ohne diese Werte gibt es keine beleuchtete Länge, darum noch ohne Beschreibung |
 | Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
-| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`), dort auch IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
-| Leon | Titel-Befunde aus Abschnitt 4: „LEDs“ in einigen ES- und FR-Titeln, IT „colorata“ statt „multicolore“ an hp-vam-400l-eu-1, EN-Titel der Kollektionen gemischt („Series OL-G40“ neben „DCT Series“). Soll ich sie in einem abgestimmten Lauf angleichen? |
-| Asset-Instanz | Produkttyp FR/IT „Scheinwerfer“ bei hp-rmp-180 und IT „Stacalozze“ an hp-dgm-002: in ihrem Bericht für Leon (Absprache 21:35 Uhr) |
+| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) und vom 17.12. zu Lauf 6 und 6b (`docs/data/uebersetzung-stichprobe-2026-12-17.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Leon | Befunde aus Lauf 6, nicht geändert: „LEDs“ in drei ES-Beschreibungen und zwei ES-Meta-Beschreibungen, FR hp-wbf-180 „Sapin“ (Tanne) für die Birke, FR-Produkttyp „Pic de jardin“ bei hp-dgm-001 und -002 (Glossar „Piquet“), gerader Apostroph im FR-Titel von hp-rmp-180, Wortstellung im ES-Titel von hp-fxf-001, sieben SEO-Titel über 60 Zeichen. Soll ich sie in einem abgestimmten Lauf angleichen? |
 | Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
 | Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |

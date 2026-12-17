@@ -1,0 +1,87 @@
+{
+ "hinweis": "Teil X Lauf 6b, Rückweg. 1 metaobjectUpdate alt = alter DE-Wert, 2 translationsRegister alt en/es/fr/it mit den alten Werten und dem Digest des alten DE-Werts. Vor jedem Schritt Shop-Name prüfen.",
+ "metaobjectUpdate": [
+  {
+   "id": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "fields": [
+    {
+     "key": "alt",
+     "value": "Eine olivgrüne HeiPard-Campinglaterne liegt auf einem Holztisch, aus der eine LED-Lichterkette herausläuft."
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "fields": [
+    {
+     "key": "alt",
+     "value": "Nahaufnahme einer warmweißen HeiPard Mikro-LED-Lichterkette auf Kupferdraht über Bilderrahmen und Buch auf einem Nachttisch."
+    }
+   ]
+  }
+ ],
+ "translationsRegister": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "translations": [
+    {
+     "locale": "en",
+     "key": "alt",
+     "value": "An olive green HeiPard camping lantern lies on a wooden table with an LED string light unspooling from it.",
+     "translatableContentDigest": "23946c641c38f35513daf7b5cf101e4c5c13e4f3315fa4a3fca90d6cf849d4f9"
+    },
+    {
+     "locale": "es",
+     "key": "alt",
+     "value": "Farol de camping HeiPard verde oliva sobre una mesa de madera, del que sale una guirnalda de luces LED.",
+     "translatableContentDigest": "23946c641c38f35513daf7b5cf101e4c5c13e4f3315fa4a3fca90d6cf849d4f9"
+    },
+    {
+     "locale": "fr",
+     "key": "alt",
+     "value": "Lanterne de camping HeiPard vert olive posée sur une table en bois, d’où sort une guirlande lumineuse LED.",
+     "translatableContentDigest": "23946c641c38f35513daf7b5cf101e4c5c13e4f3315fa4a3fca90d6cf849d4f9"
+    },
+    {
+     "locale": "it",
+     "key": "alt",
+     "value": "Lanterna da campeggio HeiPard verde oliva su un tavolo di legno, da cui esce una catena luminosa LED.",
+     "translatableContentDigest": "23946c641c38f35513daf7b5cf101e4c5c13e4f3315fa4a3fca90d6cf849d4f9"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "translations": [
+    {
+     "locale": "en",
+     "key": "alt",
+     "value": "Close-up of a warm white HeiPard micro LED string light on copper wire over a picture frame and a book on a nightstand.",
+     "translatableContentDigest": "3b04f32e8a45af17dcecbefdd0f9a9d8a6e8c664eca76e70b4bfb4563419120a"
+    },
+    {
+     "locale": "es",
+     "key": "alt",
+     "value": "Primer plano: guirnalda de luces micro LED HeiPard blanco cálido, cable de cobre, sobre marco y libro en mesita de noche.",
+     "translatableContentDigest": "3b04f32e8a45af17dcecbefdd0f9a9d8a6e8c664eca76e70b4bfb4563419120a"
+    },
+    {
+     "locale": "fr",
+     "key": "alt",
+     "value": "Gros plan : guirlande lumineuse micro LED HeiPard blanc chaud sur fil de cuivre, cadre et livre sur une table de nuit.",
+     "translatableContentDigest": "3b04f32e8a45af17dcecbefdd0f9a9d8a6e8c664eca76e70b4bfb4563419120a"
+    },
+    {
+     "locale": "it",
+     "key": "alt",
+     "value": "Primo piano: catena luminosa micro LED HeiPard bianco caldo su filo di rame, cornice e libro su un tavolino da notte.",
+     "translatableContentDigest": "3b04f32e8a45af17dcecbefdd0f9a9d8a6e8c664eca76e70b4bfb4563419120a"
+    }
+   ]
+  }
+ ]
+}

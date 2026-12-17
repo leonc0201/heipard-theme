@@ -1,0 +1,439 @@
+{
+  "hinweis": "Teil X Lauf 6, Rückweg. Reihenfolge: 1 translationsRegister mit den alten Werten (Produkte und Kollektionen), 2 G40: translationsRemove meta_title en/es/fr/it, 3 G40: productUpdate seo.title leer mit unveränderter seo.description. Vor jedem Schritt Shop-Name prüfen.",
+  "translationsRegister_alt": [
+    {
+      "resourceId": "gid://shopify/Product/10929061986637",
+      "handle": "hp-fxf-001",
+      "locale": "es",
+      "key": "title",
+      "value": "HeiPard reno LED con trineo y 180 LEDs",
+      "translatableContentDigest": "babc2b69b684132eea4da3950a7f2c048549bdc03619f504a0fff62b810a9484"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090286413",
+      "handle": "hp-rfm-600",
+      "locale": "es",
+      "key": "title",
+      "value": "Guirnalda de luces RGB inteligente HeiPard con App, 9 m con 600 LEDs, para interior y exterior",
+      "translatableContentDigest": "1aa93173afa6e88a4fce297360835f14615d97c85b9c8432d08efc4a57e4e718"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090319181",
+      "handle": "hp-rgb-200a",
+      "locale": "es",
+      "key": "title",
+      "value": "Guirnalda de luces RGB inteligente HeiPard con app, 20 m con 200 LEDs, para interior y exterior",
+      "translatableContentDigest": "c6c5d478a95726a59242f8e1b847eaa95128c5107778e2d668a8798eb00b01cf"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090319181",
+      "handle": "hp-rgb-200a",
+      "locale": "es",
+      "key": "meta_title",
+      "value": "Guirnalda de luces RGB inteligente HeiPard con app, 20 m con 200 LEDs",
+      "translatableContentDigest": "3c42d665030eb8efc124baacfe965adc7ea4e6496ca2205225ac1c51736af038"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090351949",
+      "handle": "hp-rgb-300a",
+      "locale": "es",
+      "key": "title",
+      "value": "Guirnalda de luces RGB inteligente HeiPard con app, 30 m con 300 LEDs, para interior y exterior",
+      "translatableContentDigest": "4ac519ee5bef3802d51c1c2b2ceb566711f16f950c8b6f4e1fc97958b4d9b308"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090351949",
+      "handle": "hp-rgb-300a",
+      "locale": "es",
+      "key": "meta_title",
+      "value": "Guirnalda de luces RGB inteligente HeiPard con app, 30 m con 300 LEDs",
+      "translatableContentDigest": "41447c53fcf556a0cb42167fd0d4f7b3c0a10bf7a42768747c033db8d7433981"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812090417485",
+      "handle": "hp-rnm-200",
+      "locale": "es",
+      "key": "title",
+      "value": "Red de luces RGB inteligente HeiPard con app, 3 x 2 m con 200 LEDs, para interior y exterior",
+      "translatableContentDigest": "f96f74885f45691a7048af10d674ac7dee90497e568923d77e259e4b6c8e745f"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812085535053",
+      "handle": "hp-bsl-100-1p",
+      "locale": "fr",
+      "key": "title",
+      "value": "Guirlande lumineuse sur piles HeiPard 10 m avec 100 LEDs, blanc chaud, pour intérieur",
+      "translatableContentDigest": "344b3a98238306e5a85fea1984af3875f7e5a6b06f41e0f20b81828d8608bb41"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929060610381",
+      "handle": "hp-wbf-180",
+      "locale": "fr",
+      "key": "title",
+      "value": "Sapin lumineux LED HeiPard Bouleau 1,8 m avec 128 LEDs, blanc chaud",
+      "translatableContentDigest": "3f782e6346e7374b95d255c0de1a960e44f96127955dd435888d430ba830501b"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812092744013",
+      "handle": "hp-vam-400l-eu-1",
+      "locale": "it",
+      "key": "title",
+      "value": "Catena luminosa HeiPard 40 m, bianco caldo e colorata, per esterni",
+      "translatableContentDigest": "41aa7cc5b7ef2f5eed8e385b59371b14514d5dcd7f103b9427cc74604494b6d6"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812092842317",
+      "handle": "hp-vlm-100l",
+      "locale": "it",
+      "key": "title",
+      "value": "Catena luminosa HeiPard da 10 a 30 m, bianco caldo e colorata, per interni ed esterni",
+      "translatableContentDigest": "06a2144c6bd07ea4c3954e2e31c56a2c661bb2b862be8ba99b870e46beaaccea"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812092842317",
+      "handle": "hp-vlm-100l",
+      "locale": "it",
+      "key": "meta_title",
+      "value": "Catena luminosa HeiPard da 10 a 30 m, bianco caldo e colorata",
+      "translatableContentDigest": "f5ba57ef7e513007bd2ff93e3150814859dff4ec52c5f5a2417fc3166bc320e9"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929061790029",
+      "handle": "hp-dgm-002",
+      "locale": "it",
+      "key": "title",
+      "value": "Stacalozze da giardino a spirale HeiPard LED con 70 LED, multicolore, per esterni",
+      "translatableContentDigest": "54e55b7516a12b20d37a582ec16e06a1221b98a92a3f9cca1cf3e93b47a58673"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929061790029",
+      "handle": "hp-dgm-002",
+      "locale": "it",
+      "key": "meta_title",
+      "value": "Stacalozze da giardino a spirale HeiPard LED con 70 LED, multicolore",
+      "translatableContentDigest": "b5f3c09c70fdf6d64696d0ac939989910859197b93ecabd3c207d190e561bc2e"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929061626189",
+      "handle": "hp-dgm-001",
+      "locale": "es",
+      "key": "meta_title",
+      "value": "Estaca de jardín LED HeiPard Estrella con 120 LEDs, blanco cálido",
+      "translatableContentDigest": "d7ed82c673cf9ff68b847d35b60838498186c8bbd7c8d87a8347bb3624d62fe1"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929058218317",
+      "handle": "hp-ctl-180m",
+      "locale": "fr",
+      "key": "meta_title",
+      "value": "Guirlande lumineuse pour arbre HeiPard 1,5 m avec 180 LEDs, multicolore",
+      "translatableContentDigest": "a8d86ebaeb6b1cfb9e7d25fdcc21ac1822fd515c986ba98644987f1c3053f839"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812089041229",
+      "handle": "hp-olg-200",
+      "locale": "fr",
+      "key": "meta_title",
+      "value": "Guirlande lumineuse HeiPard 20 m avec 200 LEDs, câble vert",
+      "translatableContentDigest": "cba60bbc5300079abe4aee751fd26ba5d9bf976917e2eae670fc8ae9c1c3b7da"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812089893197",
+      "handle": "hp-olt-200",
+      "locale": "fr",
+      "key": "meta_title",
+      "value": "Guirlande lumineuse HeiPard 20 m avec 200 LEDs, câble transparent",
+      "translatableContentDigest": "685f7d2e43fe241037f6221323763d0574921f6225de6ada41cbe929f506f336"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929059660109",
+      "handle": "hp-rmp-180",
+      "locale": "fr",
+      "key": "product_type",
+      "value": "Phare à LED",
+      "translatableContentDigest": "862c71a70811ba87eeffd8256563cf19d8f83f66f3a4e994e887f2a165ba4e47"
+    },
+    {
+      "resourceId": "gid://shopify/Product/10929059660109",
+      "handle": "hp-rmp-180",
+      "locale": "it",
+      "key": "product_type",
+      "value": "Faro a LED",
+      "translatableContentDigest": "862c71a70811ba87eeffd8256563cf19d8f83f66f3a4e994e887f2a165ba4e47"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/670193320269",
+      "handle": "familie-ol-g40",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OL-G40",
+      "translatableContentDigest": "5cc4cd5904f4767ad4cc9df74c6d41e5282ad477228d10146f4189ec379dce62"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/671771328845",
+      "handle": "familie-olas14",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLAS14",
+      "translatableContentDigest": "d01e42452d65d1f175c885119ee86fb2fce00c78d4a6aa7d8f94c4b145bb82a4"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/671771427149",
+      "handle": "familie-sblb",
+      "locale": "en",
+      "key": "title",
+      "value": "Series SBLB",
+      "translatableContentDigest": "9166772025350456d984cd3bc01a2635b60fb3deb4df741e74672ecec1f3012e"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672903856461",
+      "handle": "familie-olg",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLG",
+      "translatableContentDigest": "80b0a7beb861efc00f1071a293ccf954192a6611b72f2c9738c364ccfc2a4666"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904085837",
+      "handle": "familie-ol",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OL",
+      "translatableContentDigest": "a4c65c9a35f89faf441956f2463f70a6839e6b253a666c5cae5423844ccf1850"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904118605",
+      "handle": "familie-olh-g40",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLH-G40",
+      "translatableContentDigest": "c81b47f2d6effe25d6939baa5d7d32834eb569f634c164c6e536d298b299d027"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904151373",
+      "handle": "familie-bsl",
+      "locale": "en",
+      "key": "title",
+      "value": "Series BSL",
+      "translatableContentDigest": "3c6c9e1f057b7efda1262f126501460b680c401fb3d83c4868dba4dcf2f315ad"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904216909",
+      "handle": "familie-ol-s11",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OL-S11",
+      "translatableContentDigest": "e69b881a44753bab4d76bf6283d635cca30ed9de9c4e11e2fb90908bb7f60f7d"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904249677",
+      "handle": "familie-ol-st38",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OL-ST38",
+      "translatableContentDigest": "0a770dce598b45ec732a06d92508d2258b63a8ab029541398063bb55a124c6ea"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904315213",
+      "handle": "familie-ola-g40",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLA-G40",
+      "translatableContentDigest": "3d53a405832e4beb8a1e01e247f42ccaad4dd80393476d5e52796e88b556b529"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904347981",
+      "handle": "familie-ols-g40",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLS-G40",
+      "translatableContentDigest": "237fb6e90a70a19952c7fc1838dc85c27bd385e246b2d769eaa090926a51f9ea"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904413517",
+      "handle": "familie-cl",
+      "locale": "en",
+      "key": "title",
+      "value": "Series CL",
+      "translatableContentDigest": "667790b5dac59d6b50e8d44cc2ba90e3c1262c144342059acd2bc7f20ac1785d"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904446285",
+      "handle": "familie-ols-s17",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLS-S17",
+      "translatableContentDigest": "5fa457edf94d98a7c959243988d173ecdb0bec7926b1efdfc8b0a982fb93e8fd"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904479053",
+      "handle": "familie-scwl",
+      "locale": "en",
+      "key": "title",
+      "value": "Series SCWL",
+      "translatableContentDigest": "e5391ae4caf4490042e8e9b8c1a5dec12c237a5bd2a571f1465809aac64c6ff6"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904511821",
+      "handle": "familie-wbf",
+      "locale": "en",
+      "key": "title",
+      "value": "Series WBF",
+      "translatableContentDigest": "d082772908952a0a97f8b29463b5700e97e38126db8d32e201d4a2563da87efe"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904544589",
+      "handle": "familie-baum-pec",
+      "locale": "en",
+      "key": "title",
+      "value": "Series BAUM-PEC",
+      "translatableContentDigest": "b29a9cc90c7ea03c2e140f30e0176920d46c6cb1ddd9f06178a29474c5d62843"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904577357",
+      "handle": "familie-baum-pvc",
+      "locale": "en",
+      "key": "title",
+      "value": "Series BAUM-PVC",
+      "translatableContentDigest": "92ac01f3a0be3648e881daa840489f898395ae55aff9197fa0f7020c38334aed"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904610125",
+      "handle": "familie-bsm",
+      "locale": "en",
+      "key": "title",
+      "value": "Series BSM",
+      "translatableContentDigest": "0f3d48633f4c2577c3fa3869092e2921b83f56d5cb423c980c7e22b96f10dcda"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904675661",
+      "handle": "familie-dlm",
+      "locale": "en",
+      "key": "title",
+      "value": "Series DLM",
+      "translatableContentDigest": "c74ff170be498ac1988a40ff7c518030a45bc215133bdcba25af08d2c44102a1"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904806733",
+      "handle": "familie-fsf",
+      "locale": "en",
+      "key": "title",
+      "value": "Series FSF",
+      "translatableContentDigest": "8c9b071096ef13dc3b2d043a8a9340897267a55ac9a6ecc40a11746d820a9c86"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904872269",
+      "handle": "familie-ols-a60",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLS-A60",
+      "translatableContentDigest": "779c6c04c1d0143aa3eb98759f098458f9987a0e16a3838a1cf866297a266a98"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904905037",
+      "handle": "familie-ols-s11",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLS-S11",
+      "translatableContentDigest": "0ab3e1ecf3617ca5000f439670c9cc7804d68cbe101c48c0771c2a382094504f"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/672904937805",
+      "handle": "familie-ols-st38",
+      "locale": "en",
+      "key": "title",
+      "value": "Series OLS-ST38",
+      "translatableContentDigest": "acc87022cf726c5f369db2a71c446642302625e9fda940299256f441e0408bf9"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/667015577933",
+      "handle": "lichterketten",
+      "locale": "en",
+      "key": "title",
+      "value": "Fairy lights",
+      "translatableContentDigest": "fad87f9e1da02919283ee243f7cab86ed6f72633b5538ae460444160a19a75b1"
+    },
+    {
+      "resourceId": "gid://shopify/Collection/667015905613",
+      "handle": "weihnachtsbaeume",
+      "locale": "en",
+      "key": "title",
+      "value": "Christmas trees",
+      "translatableContentDigest": "59ccd169e2b9121030a0256b89126048209059a18088d60ca87335271e98e601"
+    },
+    {
+      "resourceId": "gid://shopify/Link/774011683149",
+      "handle": "main-menu Lichterketten",
+      "locale": "en",
+      "key": "title",
+      "value": "Fairy lights",
+      "translatableContentDigest": "fad87f9e1da02919283ee243f7cab86ed6f72633b5538ae460444160a19a75b1"
+    },
+    {
+      "resourceId": "gid://shopify/Link/774012043597",
+      "handle": "main-menu Gemütlicher Abend",
+      "locale": "en",
+      "key": "title",
+      "value": "Cozy evening",
+      "translatableContentDigest": "7ef6534d7711edc5ad44478ce34567fbde1d507a934407958cde14866cc92b57"
+    }
+  ],
+  "g40_translationsRemove": [
+    {
+      "resourceId": "gid://shopify/Product/10812089139533",
+      "handle": "hp-olh-g40-15",
+      "translationKeys": [
+        "meta_title"
+      ],
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "it"
+      ]
+    },
+    {
+      "resourceId": "gid://shopify/Product/10812089205069",
+      "handle": "hp-olh-g40-25",
+      "translationKeys": [
+        "meta_title"
+      ],
+      "locales": [
+        "en",
+        "es",
+        "fr",
+        "it"
+      ]
+    }
+  ],
+  "g40_productUpdate": [
+    {
+      "id": "gid://shopify/Product/10812089139533",
+      "handle": "hp-olh-g40-15",
+      "seo": {
+        "title": "",
+        "description": "Außenlichterkette von HeiPard mit 15 warmweißen G40-Birnen, 7,4 m beleuchtet, 10 m gesamt, für innen und außen. Mit 2200 Kelvin und einer Ersatzbirne."
+      }
+    },
+    {
+      "id": "gid://shopify/Product/10812089205069",
+      "handle": "hp-olh-g40-25",
+      "seo": {
+        "title": "",
+        "description": "Außenlichterkette von HeiPard mit 25 warmweißen G40-Birnen, 12 m beleuchtet, 15 m gesamt, für innen und außen. Mit 2200 Kelvin, koppelbar bis 20 Ketten."
+      }
+    }
+  ],
+  "anlass_karte_translationsRegister_alt": {
+    "resourceId": "gid://shopify/OnlineStoreTheme/192437387597",
+    "translations": [
+      {
+        "locale": "en",
+        "key": "section.index.json.heipard_occasions.o3.name:34k78owojv8ju",
+        "value": "Cozy evening",
+        "translatableContentDigest": "7ef6534d7711edc5ad44478ce34567fbde1d507a934407958cde14866cc92b57"
+      }
+    ],
+    "hinweis": "Nachtrag 14:38: Anlass-Karte der Startseite an Menüpunkt angeglichen. Theme-ID kann sich nach Theme-Wechsel ändern, vorher themes(roles:[MAIN]) prüfen."
+  }
+}
