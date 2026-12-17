@@ -1,18 +1,20 @@
 # Teil X: Bericht
 
-**Stand:** Donnerstag, 17.12.2026, 14:55 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+**Stand:** Donnerstag, 17.12.2026, 22:45 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
 in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
 404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler). Leons Entscheidungen vom 17.12.: Titel-Lauf in Lauf 6,
-Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b.
+Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b, am Abend die Restfunde aus Lauf 6 in Lauf 7.
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Einmal, beim Veröffentlichen der Kollektion um
 16:31 Uhr, liefen Prüfung und Schreiben gleichzeitig statt nacheinander. Die Prüfung ergab „HeiPard“, es ist nichts
-passiert. Danach wieder strikt nacheinander. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`, am 17.12. `6ea449e`),
+passiert. Danach wieder strikt nacheinander. In Lauf 7 fehlte die Prüfung vor zwei der drei
+Übersetzungspakete, Einzelheiten dort. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`, am 17.12. `6ea449e`, abends `efe9cab`),
 Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`).
 **Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, Lauf 2 17:20 bis 17:40 Uhr, ihr Lauf 18:00 bis
 18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Am
 17.12.: ihr Lauf A 14:05 bis 14:07 Uhr, Lauf 6 und 6b von mir 14:30 bis 14:38 Uhr (Fenster bis 15:15 Uhr), ihr Lauf B ab
-14:45 Uhr. Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
+14:45 Uhr. Abends ihr Lauf 22:20 bis 22:21 Uhr, Lauf 7 von mir 22:21 bis 22:23 Uhr. Nach jedem Lauf ging die Liste mit
+vorher, nachher und IDs an sie.
 Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr). Lauf 4 um 20:29 Uhr und Lauf 5 von 21:13 bis 21:25 Uhr,
 Einzelheiten dort.
 
@@ -470,6 +472,107 @@ heute 14:30 Uhr) noch von ihr (Protokolle des Tages beginnen erst um 13:42 Uhr).
 Metafeld, kein Medium, keine Variante und kein InventoryItem der sieben Produkte einen Zeitstempel von 09:1x Uhr,
 sichtbar geändert hat sich also nichts. Sie meldet es Leon als ungeklärt, vermutlich Admin oder App.
 
+## Lauf 7: Restfunde aus Lauf 6
+
+Grundlage: Leons Entscheidung vom 17.12. (nach der Abnahme von Lauf 6 und 6b). Das betrifft „LEDs“ in den drei
+ES-Beschreibungen und zwei ES-Meta-Beschreibungen, die Birke in FR bei hp-wbf-180 und „Piquet“ im FR-Produkttyp von
+hp-dgm-001 und -002. Dazu kommen das Kürzen der sieben SEO-Titel über 60 Zeichen und der Block-Alt cl-b2 mit „steht“
+statt „liegt“.
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf7-liste.csv` (35 Zeilen, mit Spalte `grund`).
+- **Rückweg:** `docs/data/teilx-lauf7-rueckweg.json`. Zuerst die alten Produkt-Übersetzungen, dann `metaobjectUpdate`
+  mit den alten DE-Alts. Danach die alten Block-Übersetzungen mit dem dann wieder alten Digest.
+- **Vorlauf an der Storefront** um 22:08 Uhr: Alle 31 „vorher“-Werte der Produkte sind zeichengleich mit der
+  Storefront.
+- **Schreibzeit** mit der Asset-Instanz abgestimmt: ihr Lauf (Datei-Alts CL_B2_03 und BSL_B2_03) 22:20 bis 22:21 Uhr,
+  danach ihre Freigabe.
+- **Geschrieben** von 22:21 bis 22:23 Uhr: 25 Produkt-Übersetzungen an 18 Produkten in drei Paketen, dann zwei
+  `metaobjectUpdate` (alt DE) und acht Block-Übersetzungen mit dem neuen Digest. Alle `outdated` false, keine
+  `userErrors`. Keine Medien, keine DE-Felder an Produkten.
+- **Fehler beim Schreiben, sofort behoben:** Im ersten `metaobjectUpdate` an cl-b2 stand durch einen Abschreibfehler
+  ein weiches Trennzeichen (U+00AD) in „olivgrünem“. Ich habe es Sekunden später mit einem zweiten `metaobjectUpdate`
+  korrigiert, noch vor den Block-Übersetzungen. Danach waren beide DE-Digests gleich denen der Liste (cl-b2 `5059ba40…`,
+  gleich dem Datei-Digest der Asset-Instanz; bsl-b2 `072448db…`). Die Storefront-Prüfung danach fand in allen fünf
+  Sprachen den richtigen Text.
+- **Shop-Name** geprüft vor dem ersten der drei Übersetzungspakete. Vor dem zweiten und dritten Paket habe ich die
+  Prüfung nicht wiederholt, alle drei liefen innerhalb einer Minute. Vor jedem Block-Schreibzugriff habe ich wieder
+  einzeln geprüft, auch vor der Korrektur.
+
+**Zusätze, die Leon nicht genannt hat.** Sie stehen in der Liste mit „Zusatz“, als eindeutige Glossarfehler nach Auftrag
+§5. Gefunden habe ich sie beim Lesen und bei einer Suche über alle 220 ES- und FR-Produktseiten (21:58 bis 22:03 Uhr):
+
+- „LEDs“ in weiteren ES-Meta-Beschreibungen: hp-rit-280, hp-dfm-750-eu, hp-olg-200m, hp-olg-200w, hp-olg-800,
+  hp-u20-200. Mein Befund aus Lauf 6 nannte sie nicht, er war unvollständig. Die Nachsuche nach dem Lauf fand in
+  ES und FR kein „LEDs“ mehr in übersetzten Texten.
+- hp-wbf-210, die Schwester von hp-wbf-180: FR-Titel und FR-Produkttyp „Sapin lumineux“ → „Arbre lumineux“, wie bei
+  -180.
+- FR-Beschreibung von hp-dgm-001: „le pic de jardin“ → „le piquet de jardin“.
+
+**SEO-Titel:** Gekürzt nach dem Titelmuster (`docs/projektstand.md`): Zuerst fällt die Anzahl weg, dann das Maß.
+
+| Produkt | Sprache | vorher | nachher |
+|---|---|---|---|
+| hp-rgb-200a | ES | Guirnalda de luces RGB inteligente HeiPard con app, 20 m con 200 LED (68) | Guirnalda de luces RGB inteligente HeiPard con app, 20 m (56) |
+| hp-rgb-300a | ES | … 30 m con 300 LED (68) | … 30 m (56) |
+| hp-dgm-001 | ES | Estaca de jardín LED HeiPard Estrella con 120 LED, blanco cálido (64) | Estaca de jardín LED HeiPard Estrella, blanco cálido (52) |
+| hp-ctl-180m | FR | Guirlande lumineuse pour arbre HeiPard 1,5 m avec 180 LED, multicolore (70) | Guirlande lumineuse pour arbre HeiPard 1,5 m, multicolore (57) |
+| hp-olt-200 | FR | Guirlande lumineuse HeiPard 20 m avec 200 LED, câble transparent (64) | Guirlande lumineuse HeiPard 20 m, câble transparent (51) |
+| hp-vlm-100l | IT | Catena luminosa HeiPard da 10 a 30 m, bianco caldo e multicolore (64) | Catena luminosa HeiPard, bianco caldo e multicolore (51) |
+| hp-dgm-002 | IT | Picchetto da giardino a LED a spirale HeiPard con 70 LED, multicolore (69) | Picchetto da giardino a LED a spirale HeiPard, multicolore (58) |
+
+- hp-vlm-100l hat keine Anzahl im Titel, darum fiel nach der Regel das Maß weg. Ohne „da “ wären es noch 61 Zeichen.
+- Kein neuer SEO-Titel ist doppelt, geprüft gegen alle 330 Seitentitel in ES, FR und IT.
+
+**FR-Produkttypen und Titel:**
+
+- hp-wbf-180 und -210: Titel „Arbre lumineux LED HeiPard Bouleau …“, Produkttyp „Arbre lumineux LED bouleau“. Das
+  Glossar sagt „arbre lumineux (LED) bouleau“, die Meta-Beschreibungen sagten es schon.
+- hp-dgm-001 und -002: Produkttyp „Piquet de jardin LED étoile“ und „Piquet de jardin LED en spirale“. Das Glossar
+  sagt „piquet de jardin“, Titel und Meta-Beschreibungen sagten es schon.
+
+**Block-Alts cl-b2 und bsl-b2, höchstens 125 Zeichen.** Die Asset-Instanz hatte im Bericht A49 gefragt, ob sie
+CL EN und BSL DE kürzen soll: „Dann gilt das auch für den Block (Theme-Instanz).“ Leons Antwort zu A49 war, beide auf
+höchstens 125 Zeichen zu kürzen, ohne Inhalt zu verlieren, und ES/FR/IT mitzuprüfen. Darum gilt die Grenze auch hier.
+Leons DE-Text mit „steht“ hat mit Punkt 126 Zeichen.
+
+- **cl-b2:** Alle fünf Sprachen sind wortgleich mit den neuen Datei-Alts von CL_B2_03 (Asset-Instanz, A50), ohne
+  Schlusspunkt: DE 125, EN 125, ES 119, FR 125, IT 125. In ES, FR und IT steht jetzt auch das Stehen („de pie sobre“,
+  „debout sur“, „in piedi su“).
+- **bsl-b2:** DE ist jetzt „Nahaufnahme: warmweiße HeiPard Mikro-LED-Lichterkette auf silbernem Draht über
+  Bilderrahmen und Buch auf einem Nachttisch.“ Das ist der neue Datei-Alt von BSL_B2_03 plus Punkt, 122 Zeichen statt
+  128. EN, ES, FR und IT sind im Wortlaut gleich (110 bis 121 Zeichen) und mit dem neuen Digest neu registriert.
+
+**Prüfung an der Storefront** (alle Abrufe nacheinander, 1,2 s Pause):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Vorlauf 22:07 bis 22:08 Uhr | 16 von 61 schon richtig (bsl-b2 EN/ES/FR/IT, Wortlaut gleich). Alle 31 Produktwerte zeigten den „vorher“-Wert der Liste |
+| Lauf 7, 22:23 bis 22:25 Uhr: Titel (`.js` und Überschrift), Produkttyp (`.js` und Zeile über dem Titel), Seitentitel, Meta-Beschreibung, Beschreibung (`.js`), Block-Alts an CL (2 Produkte) und BSL (4) in 5 Sprachen | 61 von 61 zeichengleich |
+| Nachsuche über alle 220 ES- und FR-Produktseiten, 22:26 bis 22:31 Uhr, 41 Seiten einzeln nachgeholt 22:33 bis 22:35 Uhr | Kein „LEDs“ und kein „Pic de jardin“ mehr. „Sapin lumineux“ noch bei hp-wwf-180 (siehe unten). Die übrigen „sapin“ meinen den Tannenbaum und sind richtig |
+
+**Fehler bei der Nachsuche:** Ich habe sie ein zweites Mal gestartet, während die erste noch lief. Deren Ausgabedatei
+war noch leer, und ich hielt den Lauf für gescheitert. Von etwa 22:28 bis 22:31 Uhr liefen darum zwei Abrufreihen
+gleichzeitig, gegen die Regel. 41 Seiten der ersten Reihe kamen mit Status 429 (zu viele Anfragen) zurück. Die zweite
+Reihe habe ich gestoppt und geprüft, dass kein Prozess mehr läuft. Nach 90 Sekunden Pause habe ich die 41 Seiten einzeln
+nachgeholt, mit 2 s Abstand, alle mit Status 200.
+
+**hp-wwf-180, nicht mehr geändert:** Auch das ist eine Birke („LED-Lichterbaum Birke 1,8 m oder 2,1 m“). FR sagt in
+Titel, SEO-Titel, Meta-Beschreibung und Produkttyp noch „Sapin lumineux“. Gefunden habe ich es erst bei der Nachsuche,
+da lief die Wache der Asset-Instanz schon. Darum habe ich heute nicht mehr geschrieben. Vorschlag: im nächsten
+abgestimmten Schreibfenster angleichen wie bei -180 und -210.
+
+**Nicht geändert, weil nicht Teil der Entscheidung:** der gerade Apostroph im FR-Titel von hp-rmp-180 und die
+Wortstellung im ES-Titel von hp-fxf-001.
+
+**Neue Befunde, nicht geändert:**
+
+- ES-Beschreibung von hp-dgm-001: „el estaca de jardín“, „Colocado …“ und „Está diseñado“. „Estaca“ ist weiblich,
+  richtig wäre „la estaca“, „Colocada“ und „diseñada“.
+- Seitentitel über 60 Zeichen gibt es in ES, FR und IT noch viele. In der Lesung um 13:50 Uhr waren es 224 von 330
+  (ES 78, FR 82, IT 64), meist übersetzte SEO-Titel, die dem langen deutschen SEO-Titel folgen. Lauf 6 und 7 haben nur
+  die Fälle aus Leons Entscheidung gekürzt. Vorschlag für die Zeit nach dem Launch: ein eigener Lauf nach dem
+  Titelmuster, Liste vorher.
+
 ## Offene Punkte
 
 | Wer | Punkt |
@@ -479,8 +582,10 @@ sichtbar geändert hat sich also nichts. Sie meldet es Leon als ungeklärt, verm
 | Tyler | hp-ols-g40-25 und hp-ols-g40-35: Birnenabstand fehlt, bei der -35 auch die Zuleitung. Ohne diese Werte gibt es keine beleuchtete Länge, darum noch ohne Beschreibung |
 | Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
-| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) und vom 17.12. zu Lauf 6 und 6b (`docs/data/uebersetzung-stichprobe-2026-12-17.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
-| Leon | Befunde aus Lauf 6, nicht geändert: „LEDs“ in drei ES-Beschreibungen und zwei ES-Meta-Beschreibungen, FR hp-wbf-180 „Sapin“ (Tanne) für die Birke, FR-Produkttyp „Pic de jardin“ bei hp-dgm-001 und -002 (Glossar „Piquet“), gerader Apostroph im FR-Titel von hp-rmp-180, Wortstellung im ES-Titel von hp-fxf-001, sieben SEO-Titel über 60 Zeichen. Soll ich sie in einem abgestimmten Lauf angleichen? |
+| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) und vom 17.12. zu Lauf 6, 6b und 7 (`docs/data/uebersetzung-stichprobe-2026-12-17.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Leon | Lauf 7: Sechs ES-Meta-Beschreibungen, hp-wbf-210 und die FR-Beschreibung von hp-dgm-001 habe ich als Zusatz nach §5 mitgenommen (Liste mit „Zusatz“). Bitte kurz bestätigen oder zurücknehmen lassen, der Rückweg liegt bereit |
+| Leon | hp-wwf-180 (auch Birke): FR sagt in Titel, SEO-Titel, Meta-Beschreibung und Produkttyp noch „Sapin lumineux“. Erst nach Lauf 7 gefunden. Soll ich es im nächsten abgestimmten Schreibfenster angleichen wie bei -180 und -210? |
+| Leon | Neue Befunde aus Lauf 7, nicht geändert: ES-Beschreibung von hp-dgm-001 mit falschem Geschlecht („el estaca“, richtig „la estaca“). 224 von 330 Seitentiteln in ES, FR und IT sind länger als 60 Zeichen. Vorschlag: eigener Lauf nach dem Launch. Weiter offen aus Lauf 6, nicht Teil deiner Entscheidung: gerader Apostroph im FR-Titel von hp-rmp-180, Wortstellung im ES-Titel von hp-fxf-001 |
 | Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
 | Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |

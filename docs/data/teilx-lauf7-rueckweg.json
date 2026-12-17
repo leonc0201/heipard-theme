@@ -1,0 +1,293 @@
+{
+ "hinweis": "Teil X Lauf 7, Rückweg. Reihenfolge: 1 translationsRegister Produkte mit den alten Werten, 2 metaobjectUpdate alt = alter DE-Wert je Block, 3 translationsRegister Blöcke mit den alten Werten und dem Digest des alten DE-Werts. Vor jedem Schritt Shop-Name prüfen.",
+ "translationsRegister_alt": [
+  {
+   "resourceId": "gid://shopify/Product/10929059561805",
+   "handle": "hp-rgb-500a",
+   "locale": "es",
+   "key": "body_html",
+   "value": "<p>Envuelta alrededor del pasamanos, a lo largo de la viga de madera de la pérgola o en el salón, la cadena crea coloridos puntos de luz separados por 10 cm. En 50 m brillan 500 LEDs RGB.</p>\n<p>Controlas la cadena mediante la aplicación o el mando a distancia, y a través del micrófono de tu móvil, las luces de la aplicación siguen el ritmo de la música. La fuente de alimentación está incluida, y con el cable de alimentación de 3 m, la cadena mide 53 m. Con protección IP44, es resistente a las salpicaduras y está diseñada para interiores y exteriores.</p>",
+   "translatableContentDigest": "9494988a703f5c7d0835aae1c217f8e0d6ba8d9a2b1affa31db7c94686594445"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090417485",
+   "handle": "hp-rnm-200",
+   "locale": "es",
+   "key": "body_html",
+   "value": "<p>En el jardín delantero, colocas la red sobre el arbusto y la ajustas, o la fijas plana contra la pared de madera de la caseta de jardín, y toda la superficie brilla de color. En 3 x 2 m se distribuyen 200 LEDs RGB muy juntos, a una distancia de 8 cm.</p>\n<p>Controlas la red mediante la aplicación o con el mando a distancia que viene incluido. La red se conecta a una toma de corriente, el cable de alimentación mide 3 m. Con clasificación IP44, la red está protegida contra salpicaduras de agua y está pensada para interiores y exteriores.</p>",
+   "translatableContentDigest": "dfad912ae2ab549b9743ef8aa6c4734a83775aac4ffe08221d0f08fd7ecfb7a5"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090384717",
+   "handle": "hp-rit-280",
+   "locale": "es",
+   "key": "body_html",
+   "value": "<p>Por la noche, las tiras cuelgan del canalón o del borde del techo de la pérgola, y el borde del techo se ilumina de color. En 8,25 m se distribuyen 280 LEDs RGB.</p>\n<p>Controlas la tira mediante la aplicación o con el mando a distancia incluido, y el temporizador la apaga después de 8 horas. La tira se conecta a una toma de corriente y mide 13,25 m con el cable de alimentación de 5 m. Con clasificación IP44, la tira está protegida contra salpicaduras y está pensada para interiores y exteriores.</p>",
+   "translatableContentDigest": "a155f2fe3680973ca611dd493320bec5ec0f4e407a569094d905d980de1526e8"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089041229",
+   "handle": "hp-olg-200",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces de HeiPard, 20 m con 200 LEDs de luz blanca cálida en cable verde, para interior y exterior. Con 8 modos de iluminación, mando a distancia y protección IP44.",
+   "translatableContentDigest": "33c0810bd24d75c3eb8a323c264045933e2bad9ab1633ddfc0ebc21d90499db0"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089893197",
+   "handle": "hp-olt-200",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces de HeiPard, 20 m con 200 LEDs de luz blanca cálida en cable transparente, para interior y exterior. Con 8 modos de iluminación, mando a distancia y protección IP44.",
+   "translatableContentDigest": "284f7e24f5c5b460e0b803c6ae14a067d03e1e32924404bda86ecf24be458ecb"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090384717",
+   "handle": "hp-rit-280",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces inteligente RGB efecto lluvia de hielo de HeiPard, 8,25 m con 280 LEDs, para interior y exterior. Control por app o mando a distancia, con temporizador e IP44.",
+   "translatableContentDigest": "c63c0c92606e79f1f85cabbf52eb14f067ede6ef072cd94d2dfc4b05e5db16e6"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060610381",
+   "handle": "hp-wbf-180",
+   "locale": "fr",
+   "key": "title",
+   "value": "Sapin lumineux LED HeiPard Bouleau 1,8 m avec 128 LED, blanc chaud",
+   "translatableContentDigest": "3f782e6346e7374b95d255c0de1a960e44f96127955dd435888d430ba830501b"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060610381",
+   "handle": "hp-wbf-180",
+   "locale": "fr",
+   "key": "product_type",
+   "value": "Sapin lumineux LED bouleau",
+   "translatableContentDigest": "0dfa0a4232705b9e6200b747759e9dadb5fe9dc6fe87bbb99a3cef09c9c7bb30"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061626189",
+   "handle": "hp-dgm-001",
+   "locale": "fr",
+   "key": "product_type",
+   "value": "Pic de jardin LED étoile",
+   "translatableContentDigest": "3629bda7498e8bffab6c8860206b4e842bb74a188ddf7476de4b4d3fd801e64b"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061790029",
+   "handle": "hp-dgm-002",
+   "locale": "fr",
+   "key": "product_type",
+   "value": "Pic de jardin LED en spirale",
+   "translatableContentDigest": "797e0f9c2616c945448df9bfa1f6b2b8d55ea22076770d68a8f893a8458c99d7"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061626189",
+   "handle": "hp-dgm-001",
+   "locale": "fr",
+   "key": "body_html",
+   "value": "<p>Placé dans une plate-bande, le long d’un chemin ou devant la porte d’entrée, le pic de jardin diffuse des points lumineux chaleureux dans le jardin en soirée. Il est doté de 120 LED en forme d’étoile et se plante directement dans la terre.</p><p>Conçu pour une utilisation en extérieur, il offre une protection contre les projections d’eau conforme à l’indice IP44.</p>",
+   "translatableContentDigest": "394388c0cdd34d999e39145d614fa3d86d3988082a23dc7198997733a09a45a9"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812086387021",
+   "handle": "hp-dfm-750-eu",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces tipo racimo de HeiPard, de 11,25 m con 750 o de 22,5 m con 1500 LEDs, en blanco cálido o multicolor, para interiores y exteriores. Regulable en cuatro niveles.",
+   "translatableContentDigest": "e1b2f15a8a53ba175032d313abc58fb393172de98cf7fa39ba809441e6524c45"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059103053",
+   "handle": "hp-olg-200m",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces de HeiPard, 20 m con 200 LEDs, multicolor, cable verde, para interior y exterior. Con 8 modos de iluminación, cuatro niveles de intensidad, mando a distancia e IP44.",
+   "translatableContentDigest": "de3660b8d4971e295c0de0efe41f4c9156edd53582f39445dbf7e24635f306fc"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059201357",
+   "handle": "hp-olg-200w",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces de HeiPard, 20 m con 200 LEDs, blanco frío, cable verde, para interior y exterior. Con 8 modos de iluminación, cuatro niveles de intensidad, mando a distancia e IP44.",
+   "translatableContentDigest": "10626084576e337da11e5bec324bd05bee78ffc831d450098f5b301becfa7d10"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059332429",
+   "handle": "hp-olg-800",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Guirnalda de luces de HeiPard, 80 m con 800 LEDs, blanco cálido, cable verde, para interior y exterior. Con 8 modos de iluminación, cuatro niveles de intensidad, mando a distancia e IP44.",
+   "translatableContentDigest": "c1945095f4754071403552a79f44ad4064058f1ef60f2a9fc0227e253f930665"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059955021",
+   "handle": "hp-u20-200",
+   "locale": "es",
+   "key": "meta_description",
+   "value": "Tira de luces LED de HeiPard, 10 m con 200 o 20 m con 400 LEDs, blanco cálido. Regulable en cuatro niveles, con mando a distancia y protección IP68.",
+   "translatableContentDigest": "27fc820396c6081275cffe974a4a39e6124685dcb578295c4d0e678515ed74f4"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060806989",
+   "handle": "hp-wbf-210",
+   "locale": "fr",
+   "key": "title",
+   "value": "Sapin lumineux LED HeiPard Bouleau 2,1 m, blanc chaud",
+   "translatableContentDigest": "85d842453167c6bae8d93c81414a6c7c3ab0c28943890f35d7fc43bbd70c0f72"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929060806989",
+   "handle": "hp-wbf-210",
+   "locale": "fr",
+   "key": "product_type",
+   "value": "Sapin lumineux LED bouleau",
+   "translatableContentDigest": "0dfa0a4232705b9e6200b747759e9dadb5fe9dc6fe87bbb99a3cef09c9c7bb30"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090319181",
+   "handle": "hp-rgb-200a",
+   "locale": "es",
+   "key": "meta_title",
+   "value": "Guirnalda de luces RGB inteligente HeiPard con app, 20 m con 200 LED",
+   "translatableContentDigest": "3c42d665030eb8efc124baacfe965adc7ea4e6496ca2205225ac1c51736af038"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812090351949",
+   "handle": "hp-rgb-300a",
+   "locale": "es",
+   "key": "meta_title",
+   "value": "Guirnalda de luces RGB inteligente HeiPard con app, 30 m con 300 LED",
+   "translatableContentDigest": "41447c53fcf556a0cb42167fd0d4f7b3c0a10bf7a42768747c033db8d7433981"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061626189",
+   "handle": "hp-dgm-001",
+   "locale": "es",
+   "key": "meta_title",
+   "value": "Estaca de jardín LED HeiPard Estrella con 120 LED, blanco cálido",
+   "translatableContentDigest": "d7ed82c673cf9ff68b847d35b60838498186c8bbd7c8d87a8347bb3624d62fe1"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929058218317",
+   "handle": "hp-ctl-180m",
+   "locale": "fr",
+   "key": "meta_title",
+   "value": "Guirlande lumineuse pour arbre HeiPard 1,5 m avec 180 LED, multicolore",
+   "translatableContentDigest": "a8d86ebaeb6b1cfb9e7d25fdcc21ac1822fd515c986ba98644987f1c3053f839"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812089893197",
+   "handle": "hp-olt-200",
+   "locale": "fr",
+   "key": "meta_title",
+   "value": "Guirlande lumineuse HeiPard 20 m avec 200 LED, câble transparent",
+   "translatableContentDigest": "685f7d2e43fe241037f6221323763d0574921f6225de6ada41cbe929f506f336"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10812092842317",
+   "handle": "hp-vlm-100l",
+   "locale": "it",
+   "key": "meta_title",
+   "value": "Catena luminosa HeiPard da 10 a 30 m, bianco caldo e multicolore",
+   "translatableContentDigest": "f5ba57ef7e513007bd2ff93e3150814859dff4ec52c5f5a2417fc3166bc320e9"
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061790029",
+   "handle": "hp-dgm-002",
+   "locale": "it",
+   "key": "meta_title",
+   "value": "Picchetto da giardino a LED a spirale HeiPard con 70 LED, multicolore",
+   "translatableContentDigest": "b5f3c09c70fdf6d64696d0ac939989910859197b93ecabd3c207d190e561bc2e"
+  }
+ ],
+ "metaobjectUpdate": [
+  {
+   "id": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "fields": [
+    {
+     "key": "alt",
+     "value": "Eine HeiPard-Campinglaterne mit olivgrünem Rand liegt auf einem Holztisch vor einem Zelt, aus ihr läuft eine LED-Lichterkette."
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "fields": [
+    {
+     "key": "alt",
+     "value": "Nahaufnahme einer warmweißen HeiPard Mikro-LED-Lichterkette auf silbernem Draht über Bilderrahmen und Buch auf einem Nachttisch."
+    }
+   ]
+  }
+ ],
+ "translationsRegister_block_alt": [
+  {
+   "resourceId": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "locale": "en",
+   "key": "alt",
+   "value": "A HeiPard camping lantern with an olive green rim lies on a wooden table in front of a tent, with an LED string light running out of it.",
+   "translatableContentDigest": "036d7f4f2bbe869d773658a29652b8a696cd6e2e3f9c9b852b00c461b27c15e1"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "locale": "es",
+   "key": "alt",
+   "value": "Farol de camping HeiPard de borde verde oliva y guirnalda de luces LED en una mesa de madera ante una tienda.",
+   "translatableContentDigest": "036d7f4f2bbe869d773658a29652b8a696cd6e2e3f9c9b852b00c461b27c15e1"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "locale": "fr",
+   "key": "alt",
+   "value": "Lanterne de camping HeiPard cerclée de vert olive sur une table en bois devant une tente, avec une guirlande lumineuse LED.",
+   "translatableContentDigest": "036d7f4f2bbe869d773658a29652b8a696cd6e2e3f9c9b852b00c461b27c15e1"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481776173389",
+   "handle": "cl-b2",
+   "locale": "it",
+   "key": "alt",
+   "value": "Lanterna da campeggio HeiPard con bordo verde oliva e catena luminosa LED su un tavolo di legno davanti a una tenda.",
+   "translatableContentDigest": "036d7f4f2bbe869d773658a29652b8a696cd6e2e3f9c9b852b00c461b27c15e1"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "locale": "en",
+   "key": "alt",
+   "value": "Close-up of a warm white HeiPard micro LED string light on silver wire over a picture frame and a book on a nightstand.",
+   "translatableContentDigest": "d7e6bd784ab2355840b44b81e71b01338327dc0970562e912d4a3f8aec941ba9"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "locale": "es",
+   "key": "alt",
+   "value": "Primer plano: guirnalda de luces micro LED HeiPard blanco cálido, cable plateado, sobre marco y libro en mesita de noche.",
+   "translatableContentDigest": "d7e6bd784ab2355840b44b81e71b01338327dc0970562e912d4a3f8aec941ba9"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "locale": "fr",
+   "key": "alt",
+   "value": "Gros plan : guirlande lumineuse micro LED HeiPard blanc chaud sur fil argenté, cadre et livre sur une table de nuit.",
+   "translatableContentDigest": "d7e6bd784ab2355840b44b81e71b01338327dc0970562e912d4a3f8aec941ba9"
+  },
+  {
+   "resourceId": "gid://shopify/Metaobject/481775288653",
+   "handle": "bsl-b2",
+   "locale": "it",
+   "key": "alt",
+   "value": "Primo piano: catena luminosa micro LED HeiPard bianco caldo su filo argentato, cornice e libro su un comodino.",
+   "translatableContentDigest": "d7e6bd784ab2355840b44b81e71b01338327dc0970562e912d4a3f8aec941ba9"
+  }
+ ]
+}

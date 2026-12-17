@@ -1,6 +1,6 @@
 # Übersetzung ES, FR, IT: Stichprobe vom 17.12.2026
 
-**Stand:** Donnerstag, 17.12.2026, 14:50 Uhr (deutsche Zeit). Für Daniel (Teil X, Lauf 6 und 6b; Regel aus Teil W: Stichprobe nur an
+**Stand:** Donnerstag, 17.12.2026, 22:40 Uhr (deutsche Zeit), Nachtrag zu Lauf 7. Für Daniel (Teil X, Lauf 6, 6b und 7; Regel aus Teil W: Stichprobe nur an
 Tagen mit Schreibläufen, sie sammelt sich bis zu Daniels Rückkehr).
 
 Tageswerk am 17.12. (Leons Entscheidungen vom selben Tag): ES und FR „LED“ ohne „s“ in Titeln und SEO-Titeln, IT
@@ -43,3 +43,22 @@ Anmerkungen bitte direkt hier oder im Glossar.
 
 Hinweis zu hp-olh-g40-15: Den SEO-Titel gab es vorher in keiner Sprache, es galt der Produkttitel. Die ES- und
 FR-Fassung lässt „warmweiß“ weg, damit sie unter 60 Zeichen bleibt.
+
+## Nachtrag 22:40 Uhr: Lauf 7 (Restfunde aus Lauf 6)
+
+Geschrieben von 22:21 bis 22:23 Uhr, live seit 22:25 Uhr. „LEDs“ ohne „s“ in ES-Beschreibungen und ES-Meta-Beschreibungen,
+die Birke in FR (vorher „Sapin“), „Piquet de jardin“ im FR-Produkttyp, sieben SEO-Titel auf höchstens 60 Zeichen
+gekürzt und die Alt-Texte der Blöcke `cl-b2` und `bsl-b2` auf höchstens 125 Zeichen. Vollständig in
+`teilx-lauf7-liste.csv` (35 Zeilen). „unverändert“ heißt: in dieser Sprache nicht Teil des Laufs.
+
+| Nr. | Stelle | DE | ES | FR | IT |
+|---|---|---|---|---|---|
+| 7 | hp-wbf-210, Titel (FR vorher „Sapin lumineux LED HeiPard Bouleau 2,1 m, blanc chaud“) | HeiPard LED-Lichterbaum Birke 2,1 m, warmweiß | unverändert | Arbre lumineux LED HeiPard Bouleau 2,1 m, blanc chaud | unverändert |
+| 8 | hp-dgm-001, Produkttyp (FR vorher „Pic de jardin LED étoile“) | LED-Gartenstecker Stern | unverändert | Piquet de jardin LED étoile | unverändert |
+| 9 | hp-rgb-200a, SEO-Titel (ES vorher „… 20 m con 200 LED“) | HeiPard Smarte RGB-Lichterkette mit App, 20 m mit 200 LEDs | Guirnalda de luces RGB inteligente HeiPard con app, 20 m | unverändert | unverändert |
+| 10 | hp-ctl-180m, SEO-Titel (FR vorher „… 1,5 m avec 180 LED, multicolore“) | HeiPard Baum-Lichterkette 1,5 m mit 180 LEDs, bunt | unverändert | Guirlande lumineuse pour arbre HeiPard 1,5 m, multicolore | unverändert |
+| 11 | hp-vlm-100l, SEO-Titel (IT vorher „Catena luminosa HeiPard da 10 a 30 m, bianco caldo e multicolore“) | HeiPard Lichterkette 10 bis 30 m, warmweiß und bunt | unverändert | unverändert | Catena luminosa HeiPard, bianco caldo e multicolore |
+| 12 | Block `cl-b2`, Alt-Text (DE von Leon, alle Sprachen wortgleich mit dem Datei-Alt der Asset-Instanz) | Eine HeiPard-Campinglaterne mit olivgrünem Rand steht auf einem Holztisch vor einem Zelt, aus ihr läuft eine LED-Lichterkette | Farol de camping HeiPard de borde verde oliva y guirnalda de luces LED, de pie sobre una mesa de madera ante una tienda | Lanterne de camping HeiPard cerclée de vert olive avec guirlande lumineuse LED, debout sur une table en bois devant une tente | Lanterna da campeggio HeiPard con bordo verde oliva e catena luminosa LED, in piedi su un tavolo di legno davanti a una tenda |
+
+Hinweis zu Nr. 9 bis 11: Gekürzt nach dem Titelmuster, zuerst fällt die Anzahl weg, dann das Maß. hp-vlm-100l hat
+keine Anzahl, darum fiel dort das Maß weg. Die SEO-Titel folgen sonst dem deutschen SEO-Titel, der länger ist.
