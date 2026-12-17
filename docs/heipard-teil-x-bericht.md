@@ -461,6 +461,13 @@ Grundlage: Leons Entscheidung vom 17.12., Punkt 2. Die Asset-Instanz hat feature
 | Lauf 6b: Familien OLH-G40 (5 Produkte), CL (2), BSL (4) × 5 Sprachen, 14:36 bis 14:37 Uhr | 55 von 55: neues B2-Bild mit dem Block-Alt, kein B2_01 mehr |
 | Vorlauf vor dem Schreiben (14:09 und 14:20 Uhr) | Alle Abweichungen erklärt: die „vorher“-Werte der Listen, dazu die G40-Felder, die es noch nicht gab, und „Cozy Evening“, das noch fehlte. Das versteckte „Collection:“ vor der Kollektionsüberschrift lässt die Prüfung seitdem weg. OLH-G40 stimmte schon (25 von 25) |
 
+**Wache der Asset-Instanz** (w22 gegen w21, 14:46 bis 14:48 Uhr, nach ihrem Lauf B von 14:45 bis 14:46 Uhr): ohne
+Befund. Alle Änderungen an Produkten, Kollektionen, Menü, Anlass-Karte und Blöcken stammen aus den Listen und stimmen
+zeichengleich. Die Meta-Beschreibung von G40 und Daniels Wert an hp-rpm-200 sind unverändert. Dazu kommen 149 neue
+Checkout-Schlüssel (`shopify.checkout.*`), die Shopify selbst angelegt hat. Ihre Frage nach updatedAt 09:10 bis 09:14 Uhr
+an G40, hp-bsl-100-1p und hp-scwl-15m2p-mc: nicht von mir, mein erster Schreibzugriff heute war um 14:30 Uhr. Sie prüft
+ihr eigenes Protokoll und meldet es sonst Leon als ungeklärt.
+
 ## Offene Punkte
 
 | Wer | Punkt |
