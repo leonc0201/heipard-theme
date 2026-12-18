@@ -102,6 +102,11 @@
         <label class="heipard-hilfe__label" for="HilfeEmail">{{ 'heipard.hilfe.email' | t }} <span class="heipard-hilfe__pflicht">({{ 'heipard.hilfe.pflicht' | t }})</span></label>
         <input class="heipard-hilfe__input" type="email" id="HilfeEmail" name="contact[email]" autocomplete="email" spellcheck="false" autocapitalize="off" required aria-required="true" value="{{ form.email }}"{% if form.errors contains 'email' %} aria-invalid="true"{% endif %}>
       </div>
+      {%- comment -%} Teil X (Leon 18.12.): Telefon freiwillig, ohne pattern, damit Plus, Leerzeichen, Klammern und Schrägstriche gehen {%- endcomment -%}
+      <div class="heipard-hilfe__feld">
+        <label class="heipard-hilfe__label" for="HilfeTelefon">{{ 'heipard.hilfe.telefonnummer' | t }} <span class="heipard-hilfe__freiwillig">({{ 'heipard.hilfe.freiwillig' | t }})</span></label>
+        <input class="heipard-hilfe__input" type="tel" id="HilfeTelefon" name="contact[Telefonnummer]" autocomplete="tel">
+      </div>
       <div class="heipard-hilfe__feld">
         <label class="heipard-hilfe__label" for="HilfeProdukt">{{ 'heipard.hilfe.produkt' | t }}</label>
         <input class="heipard-hilfe__input" type="text" id="HilfeProdukt" name="contact[Produkt oder Artikelnummer]">
@@ -179,6 +184,16 @@
             return;
           }
         }
+      }
+    } catch (e) {}
+
+    // Teil X (Leon 18.12.): Link „Frage zu diesem Produkt?“ füllt „Produkt oder Artikelnummer“ über ?produkt= vor.
+    // Nur als Text über .value, nie als HTML, höchstens 200 Zeichen. Ohne Parameter bleibt das Feld leer.
+    try {
+      var vorgabe = new URLSearchParams(location.search).get('produkt');
+      var produkt_feld = document.getElementById('HilfeProdukt');
+      if (vorgabe && produkt_feld && !produkt_feld.value) {
+        produkt_feld.value = vorgabe.trim().slice(0, 200);
       }
     } catch (e) {}
 

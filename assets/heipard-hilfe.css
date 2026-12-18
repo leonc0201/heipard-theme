@@ -89,7 +89,8 @@
   font-size: 1.5rem;
   font-weight: 600;
 }
-.heipard-hilfe .heipard-hilfe__pflicht { font-weight: 400; color: var(--muted-foreground); }
+.heipard-hilfe .heipard-hilfe__pflicht,
+.heipard-hilfe .heipard-hilfe__freiwillig { font-weight: 400; color: var(--muted-foreground); }
 .heipard-hilfe .heipard-hilfe__input {
   display: block;
   width: 100%;

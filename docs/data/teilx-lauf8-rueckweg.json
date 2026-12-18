@@ -1,0 +1,75 @@
+{
+ "stand": "18.12.2026, vor dem Schreiben von Lauf 8",
+ "reihenfolge": [
+  "1. Theme: git revert des Commits „Teil X Lauf 8: Telefonfeld und Produktlink“ auf main, pushen, MD5 der Dateien gegen Git prüfen",
+  "2. Übersetzungen: translationsRegister mit den alten Werten unten (Digests gelten, solange sich der DE-Wert nicht ändert)"
+ ],
+ "translationsRegister_alt": [
+  {
+   "resourceId": "gid://shopify/Product/10929060086093",
+   "handle": "hp-wwf-180",
+   "translations": [
+    {
+     "locale": "fr",
+     "key": "title",
+     "value": "Sapin lumineux LED HeiPard Bouleau 1,8 m ou 2,1 m, blanc chaud, pour intérieur et extérieur",
+     "translatableContentDigest": "6b315ebf26e927ddb97f5091b8a2c782be8e90384851caf1d5e74dc88dd83cda"
+    },
+    {
+     "locale": "fr",
+     "key": "product_type",
+     "value": "Sapin lumineux LED bouleau",
+     "translatableContentDigest": "0dfa0a4232705b9e6200b747759e9dadb5fe9dc6fe87bbb99a3cef09c9c7bb30"
+    },
+    {
+     "locale": "fr",
+     "key": "meta_title",
+     "value": "Sapin lumineux LED HeiPard bouleau 1,8 m ou 2,1 m, blanc chaud",
+     "translatableContentDigest": "75848d55ac6771229c53b8a86507366bbd12727d2267fc9f9d87ded93dd4a597"
+    },
+    {
+     "locale": "fr",
+     "key": "meta_description",
+     "value": "Sapin lumineux LED bouleau de HeiPard, 1,8 m avec 144 ou 2,1 m avec 176 LED, blanc chaud, pour intérieur et extérieur. Avec protection IP44 et câble d’alimentation de 3 m.",
+     "translatableContentDigest": "8adee5df2b3d79aecf05b0d67135dfbe5b4d8656cd87f7a6805bbdeb58fb5d6c"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061626189",
+   "handle": "hp-dgm-001",
+   "translations": [
+    {
+     "locale": "es",
+     "key": "body_html",
+     "value": "<p>Colocado en el parterre, junto al camino o frente a la puerta de entrada, el estaca de jardín crea puntos de luz cálida en el jardín por la noche. Tiene 120 LED en forma de estrella y se clava directamente en la tierra.</p><p>Está diseñado para exteriores y cuenta con protección contra salpicaduras de agua según la clasificación IP44.</p>",
+     "translatableContentDigest": "394388c0cdd34d999e39145d614fa3d86d3988082a23dc7198997733a09a45a9"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929059660109",
+   "handle": "hp-rmp-180",
+   "translations": [
+    {
+     "locale": "fr",
+     "key": "title",
+     "value": "Colonne lumineuse LED HeiPard 1,8 m ou 2,5 m, blanc chaud, pour l'extérieur",
+     "translatableContentDigest": "28da33fbc8da763925163b4a6f7483bac18758e1f171a0dc8409b6f4041a3a2b"
+    }
+   ]
+  },
+  {
+   "resourceId": "gid://shopify/Product/10929061986637",
+   "handle": "hp-fxf-001",
+   "translations": [
+    {
+     "locale": "es",
+     "key": "title",
+     "value": "HeiPard reno LED con trineo y 180 LED",
+     "translatableContentDigest": "babc2b69b684132eea4da3950a7f2c048549bdc03619f504a0fff62b810a9484"
+    }
+   ]
+  }
+ ]
+}

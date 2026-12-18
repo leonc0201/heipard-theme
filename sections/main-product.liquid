@@ -540,6 +540,8 @@
                   show_pickup_availability: true
                 -%}
                 {%- endif -%}
+                {%- comment -%} Teil X (Leon 18.12.): Link „Frage zu diesem Produkt?“ auf Hilfe & Kontakt {%- endcomment -%}
+                {%- render 'heipard-produkt-frage', product: product -%}
               {%- when 'rating' -%}
                 {%- if product.metafields.reviews.rating.value != blank -%}
                   <div class="rating-wrapper">

@@ -195,6 +195,7 @@
         "shipping_costs": "Frais de port",
         "shipping_at_checkout": "seront calculés lors du paiement",
         "delivery_time": "Délai de livraison",
+        "frage": "Une question sur ce produit ?",
         "guarantee_tab": {
           "heading": "Garantie légale UE",
           "image_alt": "Information sur la garantie légale dans l'UE",
@@ -599,6 +600,8 @@
       "thema_anderes": "Autre chose",
       "name": "Nom",
       "email": "E-mail",
+      "telefonnummer": "Numéro de téléphone",
+      "freiwillig": "facultatif",
       "produkt": "Produit ou référence de l’article",
       "bestellung": "Numéro de commande et lieu d’achat",
       "nachricht": "Message",

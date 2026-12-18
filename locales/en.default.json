@@ -31,6 +31,8 @@
       "thema_anderes": "Something else",
       "name": "Name",
       "email": "Email",
+      "telefonnummer": "Phone number",
+      "freiwillig": "optional",
       "produkt": "Product or item number",
       "bestellung": "Order number and where you bought it",
       "nachricht": "Message",
@@ -509,6 +511,7 @@
         "shipping_costs": "Shipping",
         "shipping_at_checkout": "calculated at checkout",
         "delivery_time": "Delivery time",
+        "frage": "Question about this product?",
         "guarantee_tab": {
           "heading": "EU legal guarantee",
           "image_alt": "Notice on the statutory legal guarantee in the EU",

@@ -1,0 +1,30 @@
+{%- comment -%}
+  Link „Frage zu diesem Produkt?“ auf der Produktseite (Teil X, Leon 18.12., Punkt 5).
+  Führt auf Hilfe & Kontakt in der Sprache der Seite und springt zum Formular (#nachricht).
+  Der Parameter produkt füllt dort das Feld „Produkt oder Artikelnummer“ vor: Produkttitel und Artikelnummer der
+  gewählten Variante, höchstens 200 Zeichen. Gesetzt wird der Wert auf der Hilfe-Seite nur als Text
+  (sections/heipard-hilfe.liquid). Beim Variantenwechsel tauscht heipard-variant.js den Absatz aus der neu
+  gerenderten Sektion (data-heipard-vswap), so passt die Artikelnummer zur gewählten Variante.
+  Parameter: product
+{%- endcomment -%}
+{%- liquid
+  assign frage_variante = product.selected_or_first_available_variant
+  assign frage_wurzel = routes.root_url
+  if frage_wurzel == '/'
+    assign frage_wurzel = ''
+  endif
+  assign frage_wert = product.title | strip | slice: 0, 200
+  if frage_variante.sku != blank
+    assign frage_sku = ' (' | append: frage_variante.sku | append: ')'
+    assign frage_max = 200 | minus: frage_sku.size
+    if frage_max > 0
+      assign frage_wert = product.title | strip | slice: 0, frage_max | append: frage_sku
+    endif
+  endif
+-%}
+<p class="heipard-frage" data-heipard-vswap="frage">
+  <span class="heipard-frage__icon" aria-hidden="true">{{- 'icon-chat-bubble.svg' | inline_asset_content -}}</span>
+  <a class="heipard-frage__link" href="{{ frage_wurzel }}/pages/contact?produkt={{ frage_wert | url_encode }}#nachricht">
+    {{- 'products.product.heipard.frage' | t -}}
+  </a>
+</p>

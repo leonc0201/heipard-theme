@@ -195,6 +195,7 @@
         "shipping_costs": "Gastos de envío",
         "shipping_at_checkout": "Se calcularán al finalizar la compra",
         "delivery_time": "Plazo de entrega",
+        "frage": "¿Tienes una pregunta sobre este producto?",
         "guarantee_tab": {
           "heading": "Garantía legal de la UE",
           "image_alt": "Aviso sobre la garantía legal en la UE",
@@ -599,6 +600,8 @@
       "thema_anderes": "Otra cosa",
       "name": "Nombre",
       "email": "Correo electrónico",
+      "telefonnummer": "Número de teléfono",
+      "freiwillig": "opcional",
       "produkt": "Producto o número de artículo",
       "bestellung": "Número de pedido y dónde lo compraste",
       "nachricht": "Mensaje",

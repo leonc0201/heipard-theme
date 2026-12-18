@@ -31,6 +31,8 @@
       "thema_anderes": "Etwas anderes",
       "name": "Name",
       "email": "E-Mail",
+      "telefonnummer": "Telefonnummer",
+      "freiwillig": "freiwillig",
       "produkt": "Produkt oder Artikelnummer",
       "bestellung": "Bestellnummer und wo gekauft",
       "nachricht": "Nachricht",
@@ -509,6 +511,7 @@
         "shipping_costs": "Versandkosten",
         "shipping_at_checkout": "werden im Checkout berechnet",
         "delivery_time": "Lieferzeit",
+        "frage": "Frage zu diesem Produkt?",
         "guarantee_tab": {
           "heading": "EU-Gewährleistungsrecht",
           "image_alt": "Hinweis zum gesetzlichen Gewährleistungsrecht in der EU",
