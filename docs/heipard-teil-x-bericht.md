@@ -1,6 +1,6 @@
 # Teil X: Bericht
 
-**Stand:** Freitag, 18.12.2026, 13:05 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+**Stand:** Freitag, 18.12.2026, 13:10 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
 in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
 404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler). Leons Entscheidungen vom 17.12.: Titel-Lauf in Lauf 6,
 Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b, am Abend die Restfunde aus Lauf 6 in Lauf 7. Leons Entscheidungen vom
@@ -593,7 +593,14 @@ Punkt 3, die langen Seitentitel, steht in `docs/nach-dem-launch.md`.
     `userErrors`. Storefront direkt danach: 11 von 11.
   - Theme: Theme Check gleich `tc33`, Commit `600a2b7`, gepusht um 12:55:00 Uhr, wie der Asset-Instanz angesagt. Alle 10
     Dateien waren von 12:55:14 bis 12:55:17 Uhr live, MD5 gleich Git. `templates/product.json` ist unverändert.
-  - Die Liste mit IDs ging gegen 13:00 Uhr an die Asset-Instanz. Ihre Wache steht noch aus.
+  - Die Liste mit IDs ging gegen 13:00 Uhr an die Asset-Instanz. Ihre Wache w24 war ohne Befund zu Lauf 8: genau die
+    7 Übersetzungen der Liste, sonst keine Produktänderung, Daniels Wert an hp-rpm-200 unverändert. Die drei neuen
+    Schlüssel sind in allen fünf Sprachen da. Blöcke und Datei-Alts von CL und BSL sind unverändert, hp-vlm-100l hat 0
+    Abweichungen.
+  - Nebenbefund der Wache, ohne Bezug zu Lauf 8: Seit 11:23 Uhr sind alle 110 aktiven Produkte im Kanal „Shopify
+    Catalog“ veröffentlicht (Publication 358399803725, autoPublish an), die 74 Kollektionen schon seit 17.12., 10:19 Uhr.
+    Daher kommt das updatedAt 11:23 Uhr an allen Produkten. Inhalte und Online Store sind unverändert. Die
+    Asset-Instanz meldet es Leon, geändert wird nichts.
 - **Mein Fehler:** Im Schreibaufruf standen die Werte mit `\u`-Escapes. Genau das soll ich seit dem U+00AD-Fehler
   vermeiden. Die Storefront-Prüfung gegen die Werte aus der Datei ergab 11 von 11 gleich, verfälscht ist nichts.
 
@@ -689,7 +696,6 @@ siehe Tyler in den offenen Punkten.
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
 | Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) vom 17.12. zu Lauf 6, 6b und 7 (`docs/data/uebersetzung-stichprobe-2026-12-17.md`) und vom 18.12. zu Lauf 8 (`docs/data/uebersetzung-stichprobe-2026-12-18.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
 | Leon | Gerader Apostroph in weiteren FR-Titeln (Befund Lauf 8, nicht geändert): hp-dlm-100h, hp-isl-264, hp-isl-360-eu, hp-isl-486, hp-sblb-100l-ww-new. Bei Bedarf im nächsten abgestimmten Fenster wie hp-rmp-180? Die Beschreibungen und `fr.json` gehören eher zu Daniels FR-Runde |
-| Asset-Instanz | Wache über Lauf 8 (Liste mit IDs ging gegen 13:00 Uhr an sie) |
 | Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
 | Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |
