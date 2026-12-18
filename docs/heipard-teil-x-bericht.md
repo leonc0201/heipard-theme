@@ -1,20 +1,23 @@
 # Teil X: Bericht
 
-**Stand:** Donnerstag, 17.12.2026, 22:45 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
+**Stand:** Freitag, 18.12.2026, 13:05 Uhr (deutsche Zeit). Abschnitt 2 erledigt (Lauf 1). Abschnitt 3 erledigt: Durchgang
 in 5 Sprachen, Linkprüfung, Befunde behoben in Lauf 2 und 3. Leons Entscheidungen vom 16.12. umgesetzt: Kontaktformular,
 404-Seite und Lichtfiguren in Lauf 4, Beschreibungen in Lauf 5 (34 von 36, 2 warten auf Tyler). Leons Entscheidungen vom 17.12.: Titel-Lauf in Lauf 6,
-Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b, am Abend die Restfunde aus Lauf 6 in Lauf 7.
+Alt-Texte der B2-Blöcke bei CL und BSL in Lauf 6b, am Abend die Restfunde aus Lauf 6 in Lauf 7. Leons Entscheidungen vom
+18.12.: Restfunde aus Lauf 7, Telefonfeld und Produktlink in Lauf 8.
 **Auftrag:** `heipard-theme-auftrag-teil-x.md`.
 **Vor jedem Schreibzugriff:** Shop-Name geprüft, jedes Mal „HeiPard“. Einmal, beim Veröffentlichen der Kollektion um
 16:31 Uhr, liefen Prüfung und Schreiben gleichzeitig statt nacheinander. Die Prüfung ergab „HeiPard“, es ist nichts
 passiert. Danach wieder strikt nacheinander. In Lauf 7 fehlte die Prüfung vor zwei der drei
-Übersetzungspakete, Einzelheiten dort. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`, am 17.12. `6ea449e`, abends `efe9cab`),
-Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`).
+Übersetzungspakete, Einzelheiten dort. `git pull` vor der ersten Änderung und vor jedem Commit (Stand `7f1a1ca`, am 17.12. `6ea449e`, abends `efe9cab`,
+am 18.12. `1dc91f3`), Theme Check vor jedem Commit, Ergebnis gleich dem Grundstand (`tc2`, ab Lauf 2 `tc21`, ab Lauf 8
+`tc33`: dieselben 14 Meldungen, zwei davon in `main-product.liquid` um zwei Zeilen verschoben).
 **Schreibzeiten** mit der Asset-Instanz abgestimmt (Auftrag 47): Lauf 1 von mir 16:30 bis 16:50 Uhr, Lauf 2 17:20 bis 17:40 Uhr, ihr Lauf 18:00 bis
 18:15 Uhr, Lauf 3 nach ihrer Freigabe um 18:03 Uhr. Am
 17.12.: ihr Lauf A 14:05 bis 14:07 Uhr, Lauf 6 und 6b von mir 14:30 bis 14:38 Uhr (Fenster bis 15:15 Uhr), ihr Lauf B ab
-14:45 Uhr. Abends ihr Lauf 22:20 bis 22:21 Uhr, Lauf 7 von mir 22:21 bis 22:23 Uhr. Nach jedem Lauf ging die Liste mit
-vorher, nachher und IDs an sie.
+14:45 Uhr. Abends ihr Lauf 22:20 bis 22:21 Uhr, Lauf 7 von mir 22:21 bis 22:23 Uhr. Am 18.12.: ihr Lauf an
+hp-vlm-100l 12:45 bis 12:46 Uhr, Lauf 8 von mir 12:47 Uhr (Übersetzungen) und 12:55 Uhr (Theme-Push, Minute vorher
+angesagt). Nach jedem Lauf ging die Liste mit vorher, nachher und IDs an sie.
 Ihre Wache über Lauf 1 und 2 war ohne Befund (18:02 Uhr). Lauf 4 um 20:29 Uhr und Lauf 5 von 21:13 bis 21:25 Uhr,
 Einzelheiten dort.
 
@@ -573,19 +576,120 @@ Wortstellung im ES-Titel von hp-fxf-001.
   die Fälle aus Leons Entscheidung gekürzt. Vorschlag für die Zeit nach dem Launch: ein eigener Lauf nach dem
   Titelmuster, Liste vorher.
 
+## Lauf 8: Restfunde aus Lauf 7, Telefonfeld und Produktlink
+
+Grundlage: Leons Antwort vom 18.12. Lauf 7 ist abgenommen, die Zusätze bleiben, die Grenze von 125 Zeichen gilt auch
+für die Blöcke. Umgesetzt sind die Punkte 2a bis 2d (Übersetzungen) und 4 bis 6 (Kontaktformular, Produktlink).
+Punkt 3, die langen Seitentitel, steht in `docs/nach-dem-launch.md`.
+
+- **Liste vorher und nachher:** `docs/data/teilx-lauf8-liste.csv` (13 Zeilen: 7 Übersetzungen, 6 Theme-Zeilen).
+- **Rückweg:** `docs/data/teilx-lauf8-rueckweg.json`: `git revert 600a2b7`, danach `translationsRegister` mit den alten
+  Werten (die Digests gelten, solange sich der DE-Wert nicht ändert).
+- **Ablauf:**
+  - Die Asset-Instanz wusste vorab von der Theme-Änderung (Nachricht gegen 12:30 Uhr). Ihr Lauf an hp-vlm-100l ging
+    von 12:45 bis 12:46 Uhr, ihr „fertig“ kam um 12:46 Uhr.
+  - Vorlauf 12:37 Uhr: Alle 11 alten Werte stimmen an der Storefront Zeichen für Zeichen mit der Liste.
+  - 12:47 Uhr: Shop-Name „HeiPard“, danach ein einziges Paket `translationsRegister` (4 Produkte, 7 Werte), ohne
+    `userErrors`. Storefront direkt danach: 11 von 11.
+  - Theme: Theme Check gleich `tc33`, Commit `600a2b7`, gepusht um 12:55:00 Uhr, wie der Asset-Instanz angesagt. Alle 10
+    Dateien waren von 12:55:14 bis 12:55:17 Uhr live, MD5 gleich Git. `templates/product.json` ist unverändert.
+  - Die Liste mit IDs ging gegen 13:00 Uhr an die Asset-Instanz. Ihre Wache steht noch aus.
+- **Mein Fehler:** Im Schreibaufruf standen die Werte mit `\u`-Escapes. Genau das soll ich seit dem U+00AD-Fehler
+  vermeiden. Die Storefront-Prüfung gegen die Werte aus der Datei ergab 11 von 11 gleich, verfälscht ist nichts.
+
+**Übersetzungen:**
+
+| Punkt | Produkt | Feld | vorher | nachher |
+|---|---|---|---|---|
+| 2a | hp-wwf-180 | FR Titel, Produkttyp, SEO-Titel, Meta-Beschreibung | „Sapin lumineux …“ | „Arbre lumineux …“, sonst unverändert (beide Wörter männlich) |
+| 2b | hp-dgm-001 | ES Beschreibung | „Colocado …, el estaca …“, „Está diseñado …“ | „Colocada …, la estaca …“, „Está diseñada …“ |
+| 2c | hp-rmp-180 | FR Titel | „… pour l'extérieur“ | „… pour l’extérieur“ |
+| 2d | hp-fxf-001 | ES Titel | „HeiPard reno LED con trineo y 180 LED“ | „Reno LED HeiPard con trineo y 180 LED“ |
+
+- **2a:** Der FR-Titel von hp-wwf-180 hat 91 Zeichen (Grenze 90), der SEO-Titel 62. Das war schon vorher so und gehört
+  zu den langen Titeln für die Zeit nach dem Launch.
+- **2b:** Titel, Produkttyp, SEO-Titel und Meta-Beschreibung in ES haben keinen Artikel und kein Wort, das sich auf
+  „estaca“ bezieht. Sie bleiben, wie sie sind.
+- **2c, Zählung:** Gezählt am 18.12. von 12:30 bis 12:34 Uhr. Gezählt habe ich Apostrophe zwischen zwei Buchstaben,
+  ohne den Titel von hp-rmp-180. Quellen: `products.json` und `collections.json` der FR-Storefront, die 110
+  FR-Produktseiten (Seitentitel und Meta-Beschreibung) und `locales/fr.json`.
+
+| Quelle | typografisch ’ | gerade ' |
+|---|---|---|
+| Produkte (Titel, Typ, Beschreibung, Varianten) | 538 | 89 |
+| Seitentitel und Meta-Beschreibungen | 108 | 9 |
+| Kollektionen | 0 | 1 |
+| Theme `fr.json` | 60 | 49 |
+| **Summe** | **706** | **148** |
+
+- **2d:** 109 von 110 ES-Titeln beginnen mit der Produktart, hp-fxf-001 war der einzige mit „HeiPard“ vorn. Der neue
+  Titel folgt dem Aufbau von hp-dgm-001 („Estaca de jardín LED HeiPard con estrella …“).
+
+**Kontaktformular und Produktlink:**
+
+- **Telefonfeld:** „Telefonnummer (freiwillig)“ steht zwischen E-Mail und „Produkt oder Artikelnummer“, mit
+  `name="contact[Telefonnummer]"`, `type="tel"` und `autocomplete="tel"`. Es ist kein Pflichtfeld und hat kein
+  `pattern`. Der Zusatz „(freiwillig)“ ist so gestaltet wie „(Pflichtfeld)“. Beschriftung: EN „Phone number
+  (optional)“, ES „Número de teléfono (opcional)“, FR „Numéro de téléphone (facultatif)“, IT „Numero di telefono
+  (facoltativo)“.
+- **Produktlink:** Er steht unter den Kaufknöpfen (`snippets/heipard-produkt-frage.liquid`, aufgerufen in
+  `sections/main-product.liquid`). Er führt auf `/pages/contact?produkt=…#nachricht` in der Sprache der Seite. Der Wert
+  ist der Produkttitel in der Sprache der Seite und dahinter in Klammern die SKU der gewählten Variante, höchstens 200
+  Zeichen. Nach einem Variantenwechsel tauscht `heipard-variant.js` den Absatz aus der neu gerenderten Sektion
+  (`data-heipard-vswap`, wie bei den Technik-Kacheln). Auf der Hilfe-Seite setzt ein Skript den Wert nur über `.value`,
+  höchstens 200 Zeichen. Ohne Parameter bleibt das Feld leer.
+- **Linktext:** EN „Question about this product?“, ES „¿Tienes una pregunta sobre este producto?“, FR „Une question
+  sur ce produit ?“ (geschütztes Leerzeichen), IT „Hai una domanda su questo prodotto?“. ES und IT stehen in der
+  Du-Form wie die übrigen Texte dort.
+- **Gestaltung:** Sprechblase in Terracotta, Text halbfett in der Schriftfarbe, Unterstrich in Terracotta. Terracotta
+  als Textfarbe hätte auf Creme nur etwa 3,4:1 Kontrast.
+- **Erst über product.json, dann im Code:** Zuerst stand der Link als eigener Block in `templates/product.json`. Theme
+  Check meldete das Snippet dann als unbenutzt, wie schon `heipard-gpsr` und `heipard-product-specs`. Darum ruft
+  jetzt `main-product.liquid` das Snippet auf, und das Template bleibt unverändert.
+
+**Prüfung im Browser** (headless Edge, 12:58 bis 12:59 Uhr, `hp-wwf-180` mit 1,8 m und 2,1 m):
+
+| Prüfung | Ergebnis |
+|---|---|
+| Kontaktseite, 5 Sprachen, 1440 und 390 px | Telefonfeld zwischen E-Mail und Produkt, Attribute wie oben, Beschriftung je Sprache, Produktfeld ohne Parameter leer, kein Querscrollen |
+| Produktseite, 5 Sprachen, 1440 und 390 px | Link sichtbar, Text je Sprache, Ziel `/<Sprache>/pages/contact#nachricht`, Wert gleich Titel und SKU der gewählten Variante, kein Querscrollen |
+| Variantenwechsel auf 2,1 m | Wert wechselt auf die SKU der neuen Variante, in allen 10 Durchläufen |
+| Klick auf den Link | Kontaktseite in derselben Sprache, Feld vorgefüllt, Formular oben im Blick |
+| `?produkt=` mit HTML und Skript | steht als Text im Feld, kein Bild, kein Skript ausgeführt |
+| `?produkt=` mit 250 Zeichen | im Feld 200 Zeichen |
+| **Summe** | **164 von 164** |
+
+- Mobil lag beim Klick das Cookie-Banner über dem Link. Bis zur Einwilligung ist das normal. Am Desktop sitzt das
+  Banner rechts unten und verdeckt den Link nicht.
+- **Showroom-Modus:** Er ist im Theme standardmäßig an (`showroom_mode`). Darum steht auf der Produktseite zurzeit
+  „Bald im Shop erhältlich“ mit dem Knopf „Bei Fragen schreiben“ (auf `/pages/contact`, ohne Vorfüllen) und direkt
+  darunter der neue Link. Mit dem Launch fällt der Knopf weg. Bis dahin sind es zwei Wege übereinander, Frage an Leon
+  in den offenen Punkten.
+
+**Für die Asset-Instanz geprüft** (12:48 bis 12:51 Uhr, vor dem Push, DE und FR): hp-vlm-100l zeigt als Bild 1 und bei
+10, 20 und 30 m die Retusche `HP-VLM-100L_91npxAPUuxL_retusche.jpg`. Auf der Fernbedienung unten links (Ausschnitt aus
+dem Original, 2000 × 2000) sind weder GP-Zeichen noch Herstellerschrift zu sehen. „6639H“ auf der Timer-Taste ist echt,
+siehe Tyler in den offenen Punkten.
+
+**Neue Befunde, nicht geändert:**
+
+- Gerader Apostroph in weiteren FR-Titeln: hp-dlm-100h („d'Halloween“, auch im Produkttyp und im SEO-Titel), hp-isl-264,
+  hp-isl-360-eu, hp-isl-486 und hp-sblb-100l-ww-new („pour l'extérieur“). Dazu 83 Stellen in 22 FR-Beschreibungen,
+  8 Meta-Beschreibungen, der Kollektionstitel „Page d'accueil“ und 49 Texte in `locales/fr.json`.
+
 ## Offene Punkte
 
 | Wer | Punkt |
 |---|---|
-| Leon | Drei Testmails über das Formular auf Hilfe & Kontakt, eine mit dem Thema „Händler werden“. Bitte im Postfach prüfen, ob alle drei mit Thema ankommen |
+| Leon | Drei Testmails über das Formular auf Hilfe & Kontakt, eine davon über den Link „Frage zu diesem Produkt?“ auf einer Produktseite. Bitte im Postfach prüfen, ob Thema, Telefonnummer (wenn ausgefüllt) und „Produkt oder Artikelnummer“ ankommen. Aus Lauf 4 noch offen: eine Mail mit dem Thema „Händler werden“ |
+| Leon | Showroom-Modus: Bis zum Launch stehen auf der Produktseite der Knopf „Bei Fragen schreiben“ und darunter der neue Link. So lassen, den Link im Showroom-Modus ausblenden, oder den Knopf ebenfalls mit Titel und SKU vorfüllen? |
 | Leon | Rechtstexte (nicht angefasst): leere Überschriften, deutsche Ortsnamen in EN/ES/FR/IT, Versandpreise im Showroom-Modus. Die Zahlungsarten nennen giropay/paydirekt und Sofortüberweisung. giropay wurde nach meinem Stand Ende 2024 eingestellt, bitte mit dem Checkout abgleichen |
 | Tyler | hp-ols-g40-25 und hp-ols-g40-35: Birnenabstand fehlt, bei der -35 auch die Zuleitung. Ohne diese Werte gibt es keine beleuchtete Länge, darum noch ohne Beschreibung |
 | Tyler | Timer: Die Fernbedienung trägt „6639 H“ (hp-olt-300-eu nennt es so), die Beschreibung von hp-dpt-300 deutet es als „6 an, 6 aus, 3 an und 9 aus“. Was macht der Timer genau? |
 | Tyler | Kettenplan ohne Längen bei HP-TPM-300 (G63) und hp-ol-s11-50 (G06), Befund der Asset-Instanz |
-| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) und vom 17.12. zu Lauf 6, 6b und 7 (`docs/data/uebersetzung-stichprobe-2026-12-17.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
-| Leon | Lauf 7: Sechs ES-Meta-Beschreibungen, hp-wbf-210 und die FR-Beschreibung von hp-dgm-001 habe ich als Zusatz nach §5 mitgenommen (Liste mit „Zusatz“). Bitte kurz bestätigen oder zurücknehmen lassen, der Rückweg liegt bereit |
-| Leon | hp-wwf-180 (auch Birke): FR sagt in Titel, SEO-Titel, Meta-Beschreibung und Produkttyp noch „Sapin lumineux“. Erst nach Lauf 7 gefunden. Soll ich es im nächsten abgestimmten Schreibfenster angleichen wie bei -180 und -210? |
-| Leon | Neue Befunde aus Lauf 7, nicht geändert: ES-Beschreibung von hp-dgm-001 mit falschem Geschlecht („el estaca“, richtig „la estaca“). 224 von 330 Seitentiteln in ES, FR und IT sind länger als 60 Zeichen. Vorschlag: eigener Lauf nach dem Launch. Weiter offen aus Lauf 6, nicht Teil deiner Entscheidung: gerader Apostroph im FR-Titel von hp-rmp-180, Wortstellung im ES-Titel von hp-fxf-001 |
+| Daniel | FR „rouleau“ oder „bobine“ (in der FR-Beschreibung von hp-rpm-200 fehlt das Wort darum). Stichproben 4 C vom 16.12. mit den Nachträgen zu Lauf 4 und 5 (`docs/data/uebersetzung-stichprobe-2026-12-16.md`) vom 17.12. zu Lauf 6, 6b und 7 (`docs/data/uebersetzung-stichprobe-2026-12-17.md`) und vom 18.12. zu Lauf 8 (`docs/data/uebersetzung-stichprobe-2026-12-18.md`). Im Teil vom 16.12. steht auch der IT-Hero-Knopf mit der Alternative „I nostri prodotti preferiti“ |
+| Leon | Gerader Apostroph in weiteren FR-Titeln (Befund Lauf 8, nicht geändert): hp-dlm-100h, hp-isl-264, hp-isl-360-eu, hp-isl-486, hp-sblb-100l-ww-new. Bei Bedarf im nächsten abgestimmten Fenster wie hp-rmp-180? Die Beschreibungen und `fr.json` gehören eher zu Daniels FR-Runde |
+| Asset-Instanz | Wache über Lauf 8 (Liste mit IDs ging gegen 13:00 Uhr an sie) |
 | Asset-Instanz | Angaben, die in Abschnitt 4 fehlen, weil Felder sie nicht oder widersprüchlich belegen (Tabelle dort), z. B. Fernbedienung bei hp-ol-25, Einsatzbereich bei hp-ols-s17-16-eu. Wird ein Feld nachgetragen, ergänze ich den Text |
 | Asset-Instanz | G40-Längen: Beleuchtete Länge plus Zuleitung ist bei -15 und -20 um 0,1 m kürzer als die Gesamtlänge im Feld. Die Texte nennen die Feldwerte |
 | Asset-Instanz | 8 offene Optionsnamen (z. B. hp-tpm-400-eu-1 „LED-Anzahl“, hp-uct-200-eu „Ausführung“), ihr Befund, sie klärt |

@@ -154,3 +154,16 @@ sobald hp-ol-15 aktiv ist (UrlRedirect 1118212686157).
 **Vorschlag:** In Search & Discovery nachsehen, ob sich die Suche nach Bedeutung abschalten oder enger stellen lässt.
 Danach dieselben Wörter in allen 5 Sprachen noch einmal suchen. Gibt es keine solche Einstellung, bleibt es bei
 Shopifys Verhalten: Die Suchseite zeigt dann Produkte statt „keine Treffer“.
+
+## 10. Lange Seitentitel in ES, FR und IT
+
+**Fundstelle:** Teil X, Lauf 7 (17.12.). Leon am 18.12. (Punkt 3): eigener Lauf nach dem Launch, vorher nichts ändern.
+
+**Befund:** In der Lesung vom 17.12. um 13:50 Uhr waren 224 von 330 Seitentiteln in ES, FR und IT länger als
+60 Zeichen (ES 78, FR 82, IT 64). Meist sind es übersetzte SEO-Titel, die dem langen deutschen SEO-Titel folgen. Lauf 6
+und 7 haben nur die Fälle aus Leons Entscheidungen gekürzt. Auch der FR-Titel von hp-wwf-180 hat 91 Zeichen
+(Grenze 90).
+
+**Vorschlag:** Ein eigener Lauf nach dem Titelmuster in `docs/projektstand.md`: zuerst fällt die Anzahl weg, dann das
+Maß. Liste vorher mit allen Titeln und Längen, Rückweg, Schreibzeit mit der Asset-Instanz abstimmen. Beim Schreiben
+von `seo.title` die Meta-Beschreibung mitschicken, sonst wird sie geleert.
